@@ -1,0 +1,697 @@
+format: 0
+start:
+  room: room:foot
+  at: [0, -144]
+  facing: n
+doors:
+- id: door:barrel
+  opening: open:foot_sneak
+  kind: slide_left
+  thickness: 16
+  surface:
+    texture: d1wcntr
+    size: [128, 256]
+  secret: true
+- id: door:w
+  opening: open:dice_cross
+  kind: slide_up
+  thickness: 16
+  surface:
+    texture: the__dice
+    size: [128, 256]
+    fit: true
+- id: door:e
+  opening: open:cross_fence
+  kind: slide_up
+  thickness: 16
+  surface:
+    texture: the__scale
+    size: [128, 256]
+    fit: true
+- id: door:n
+  opening: open:cross_gallery
+  kind: slide_up
+  thickness: 16
+  surface:
+    texture: the__ear
+    size: [128, 256]
+    fit: true
+- id: door:box
+  opening: open:strong_hall
+  kind: slide_left
+  thickness: 16
+  surface:
+    texture: BeemDorC
+    size: [128, 128]
+- id: door:slab
+  opening: open:strong_stair
+  kind: slide_up
+  thickness: 16
+  surface:
+    texture: d1wcntr
+    size: [128, 256]
+  secret: true
+- id: door:vault
+  opening: open:trophy_oath
+  kind: slide_up
+  thickness: 16
+  surface:
+    texture: the__faces
+    size: [128, 256]
+    fit: true
+- id: door:chute
+  opening: open:dice_chute
+  kind: slide_up
+  thickness: 16
+  surface:
+    texture: d2wlbctr
+    size: [128, 256]
+  secret: true
+- id: door:book
+  opening: open:hall_back
+  kind: slide_up
+  thickness: 16
+  surface:
+    texture: bookcas2
+    size: [128, 200]
+switches:
+- {id: 'sw:left', room: 'room:cross', kind: lever, wall: south, along: 0.18}
+- {id: 'sw:right', room: 'room:cross', kind: lever, wall: south, along: 0.82}
+- {id: 'sw:crank', room: 'room:strong', kind: lever, wall: south, along: 0.8}
+chests:
+- id: chest:dice
+  room: room:dice
+  at: [-704, 1664]
+  kind: ch1
+  treasure_level: 3
+  random_items: 3
+  gold: 200
+- id: chest:fence
+  room: room:fence
+  at: [1120, 1456]
+  kind: ch1
+  treasure_level: 3
+  random_items: 4
+  trap_level: 2
+  gold: 150
+- id: chest:strong_a
+  room: room:strong
+  at: [-1480, 3472]
+  kind: ch1
+  treasure_level: 4
+  random_items: 4
+  gold: 500
+  items: [14140]
+- id: chest:strong_b
+  room: room:strong
+  at: [-1472, 3648]
+  kind: ch1
+  treasure_level: 4
+  random_items: 3
+  gold: 300
+  trap_level: 2
+monsters:
+- id: mon:den_a
+  room: room:cross
+  monster: 407
+  at: [-320, 1504]
+  hostile: true
+  group: 10
+- id: mon:den_b
+  room: room:cross
+  monster: 638
+  at: [0, 1504]
+  hostile: true
+  group: 10
+- id: mon:den_c
+  room: room:cross
+  monster: 638
+  at: [-160, 1664]
+  hostile: true
+  group: 10
+- id: mon:dice_a
+  room: room:dice
+  monster: 539
+  at: [-1248, 1568]
+  hostile: true
+  group: 11
+- id: mon:dice_b
+  room: room:dice
+  monster: 407
+  at: [-880, 1568]
+  hostile: true
+  group: 11
+- id: mon:dice_c
+  room: room:dice
+  monster: 638
+  at: [-1064, 1216]
+  hostile: true
+  group: 11
+- id: mon:fence_a
+  room: room:fence
+  monster: 539
+  at: [744, 1440]
+  hostile: true
+  group: 12
+- id: mon:fence_b
+  room: room:fence
+  monster: 612
+  at: [960, 1552]
+  hostile: true
+  group: 12
+- id: mon:fence_c
+  room: room:fence
+  monster: 638
+  at: [528, 1552]
+  hostile: true
+  group: 12
+- id: mon:scout
+  room: room:cells
+  monster: 608
+  at: [784, 2080]
+  hostile: false
+  group: 24
+  npc: 7140
+  immobile: true
+  facing: 270
+- id: mon:cell_a
+  room: room:cells
+  monster: 539
+  at: [896, 1888]
+  hostile: true
+  group: 13
+- id: mon:ear_a
+  room: room:alcove
+  monster: 539
+  at: [-544, 2368]
+  hostile: true
+  group: 14
+  dormant: true
+- id: mon:ear_b
+  room: room:alcove
+  monster: 407
+  at: [-608, 2496]
+  hostile: true
+  group: 14
+  dormant: true
+- id: mon:ear_c
+  room: room:alcove
+  monster: 638
+  at: [-480, 2496]
+  hostile: true
+  group: 14
+  dormant: true
+- id: mon:ratc_0
+  room: room:foot
+  monster: 620
+  at: [-96, 120]
+  hostile: true
+  group: 18
+- id: mon:ratc_1
+  room: room:foot
+  monster: 621
+  at: [96, -120]
+  hostile: true
+  group: 18
+- id: mon:dice2_0
+  room: room:dice
+  monster: 638
+  at: [-1320, 1270]
+  hostile: true
+  group: 11
+- id: mon:dice2_1
+  room: room:dice
+  monster: 407
+  at: [-752, 1216]
+  hostile: true
+  group: 11
+- id: mon:fence2_0
+  room: room:fence
+  monster: 407
+  at: [432, 1216]
+  hostile: true
+  group: 12
+- id: mon:gal_0
+  room: room:gallery
+  monster: 407
+  at: [-256, 2816]
+  hostile: true
+  group: 19
+- id: mon:gal_1
+  room: room:gallery
+  monster: 638
+  at: [-64, 2816]
+  hostile: true
+  group: 19
+- id: mon:hall2_0
+  room: room:hall
+  monster: 638
+  at: [-416, 3392]
+  hostile: true
+  group: 16
+- id: mon:hall2_1
+  room: room:hall
+  monster: 407
+  at: [96, 3392]
+  hostile: true
+  group: 16
+- id: mon:strong_0
+  room: room:strong
+  monster: 539
+  at: [-960, 3424]
+  hostile: true
+  group: 20
+- id: mon:strong_1
+  room: room:strong
+  monster: 539
+  at: [-960, 3648]
+  hostile: true
+  group: 20
+- id: mon:first2_0
+  room: room:oath
+  monster: 628
+  at: [-2560, 4736]
+  hostile: true
+  group: 17
+- id: mon:first2_1
+  room: room:oath
+  monster: 628
+  at: [-1840, 4736]
+  hostile: true
+  group: 17
+- id: mon:first2_2
+  room: room:oath
+  monster: 628
+  at: [-2208, 4400]
+  hostile: true
+  group: 17
+- id: mon:port_0
+  room: room:port
+  monster: 629
+  at: [-2416, 5296]
+  hostile: true
+  group: 21
+- id: mon:port_1
+  room: room:port
+  monster: 629
+  at: [-2000, 5296]
+  hostile: true
+  group: 21
+- id: mon:boss
+  room: room:hall
+  monster: 20503
+  at: [-160, 3904]
+  hostile: true
+  group: 15
+  name: The Guildmaster
+  facing: 270
+  carries: 14114
+- id: mon:boss_g1
+  room: room:hall
+  monster: 539
+  at: [-384, 3616]
+  hostile: true
+  group: 16
+- id: mon:boss_g2
+  room: room:hall
+  monster: 539
+  at: [64, 3616]
+  hostile: true
+  group: 16
+- id: mon:boss_g3
+  room: room:hall
+  monster: 612
+  at: [-160, 3328]
+  hostile: true
+  group: 16
+- id: mon:first_0
+  room: room:oath
+  monster: 629
+  at: [-2400, 4640]
+  hostile: true
+  group: 17
+- id: mon:first_1
+  room: room:oath
+  monster: 630
+  at: [-2208, 4880]
+  hostile: true
+  group: 17
+- id: mon:first_2
+  room: room:oath
+  monster: 629
+  at: [-2016, 4640]
+  hostile: true
+  group: 17
+- id: mon:chrat_0
+  room: room:chute
+  monster: 621
+  at: [-1240, 2300]
+  hostile: true
+  group: 18
+- id: mon:chrat_1
+  room: room:chute
+  monster: 620
+  at: [-1400, 3000]
+  hostile: true
+  group: 18
+- id: mon:back_0
+  room: room:back
+  monster: 407
+  at: [640, 2700]
+  hostile: true
+  group: 13
+decorations:
+- {id: 'deco:t_foot0', room: 'room:foot', decoration: 6torch01, wall: west, along: 0.5, height: 130}
+- {id: 'deco:t_dice0', room: 'room:dice', decoration: 6torch01, wall: west, along: 0.3, height: 130}
+- {id: 'deco:t_dice1', room: 'room:dice', decoration: 6torch01, wall: north, along: 0.5, height: 130}
+- {id: 'deco:t_dice2', room: 'room:dice', decoration: 6torch01, wall: south, along: 0.5, height: 130}
+- {id: 'deco:t_fence0', room: 'room:fence', decoration: 6torch01, wall: north, along: 0.29, height: 130}
+- {id: 'deco:t_fence1', room: 'room:fence', decoration: 6torch01, wall: south, along: 0.5, height: 130}
+- {id: 'deco:t_fence2', room: 'room:fence', decoration: 6torch01, wall: east, along: 0.5, height: 130}
+- {id: 'deco:t_gallery0', room: 'room:gallery', decoration: 6torch01, wall: west, along: 0.12, height: 130}
+- {id: 'deco:t_gallery1', room: 'room:gallery', decoration: 6torch01, wall: east, along: 0.5, height: 130}
+- {id: 'deco:t_gallery2', room: 'room:gallery', decoration: 6torch01, wall: west, along: 0.9, height: 130}
+- {id: 'deco:t_hall0', room: 'room:hall', decoration: 6torch01, wall: 1, along: 0.5, height: 130}
+- {id: 'deco:t_hall1', room: 'room:hall', decoration: 6torch01, wall: 3, along: 0.5, height: 130}
+- {id: 'deco:t_hall2', room: 'room:hall', decoration: 6torch01, wall: 5, along: 0.5, height: 130}
+- {id: 'deco:t_hall3', room: 'room:hall', decoration: 6torch01, wall: 7, along: 0.5, height: 130}
+- {id: 'deco:t_strong0', room: 'room:strong', decoration: 6torch01, wall: west, along: 0.5, height: 130}
+- {id: 'deco:t_oath0', room: 'room:oath', decoration: 6torch01, wall: 1, along: 0.5, height: 130}
+- {id: 'deco:t_oath1', room: 'room:oath', decoration: 6torch01, wall: 3, along: 0.5, height: 130}
+- {id: 'deco:t_oath2', room: 'room:oath', decoration: 6torch01, wall: 5, along: 0.5, height: 130}
+- {id: 'deco:t_oath3', room: 'room:oath', decoration: 6torch01, wall: 7, along: 0.5, height: 130}
+- {id: 'deco:t_port0', room: 'room:port', decoration: 6torch01, wall: west, along: 0.5, height: 130}
+- {id: 'deco:t_port1', room: 'room:port', decoration: 6torch01, wall: east, along: 0.5, height: 130}
+- {id: 'deco:t_trophy0', room: 'room:trophy', decoration: 6torch01, wall: west, along: 0.25, height: 130}
+- {id: 'deco:t_trophy1', room: 'room:trophy', decoration: 6torch01, wall: west, along: 0.75, height: 130}
+- {id: 'deco:t_cells0', room: 'room:cells', decoration: 6torch01, wall: east, along: 0.5, height: 130}
+- {id: 'deco:t_cross0', room: 'room:cross', decoration: 6torch01, wall: 1, along: 0.5, height: 130}
+- {id: 'deco:t_cross1', room: 'room:cross', decoration: 6torch01, wall: 3, along: 0.5, height: 130}
+- {id: 'deco:t_cross2', room: 'room:cross', decoration: 6torch01, wall: 5, along: 0.5, height: 130}
+- {id: 'deco:t_cross3', room: 'room:cross', decoration: 6torch01, wall: 7, along: 0.5, height: 130}
+- id: deco:c0
+  room: room:foot
+  decoration: bigbarel
+  at: [-224, 80]
+- id: deco:c1
+  room: room:foot
+  decoration: bigbarel
+  at: [-224, -40]
+- id: deco:c2
+  room: room:foot
+  decoration: floursac
+  at: [-224, -176]
+- id: deco:c3
+  room: room:foot
+  decoration: bigbarel
+  at: [224, 80]
+- id: deco:c4
+  room: room:foot
+  decoration: smlbarel
+  at: [224, -20]
+- id: deco:bar_keg
+  room: room:dice
+  decoration: bigbarel
+  at: [-1440, 1664]
+- id: deco:bar_keg2
+  room: room:dice
+  decoration: smlbarel
+  at: [-1440, 1152]
+- id: deco:f0
+  room: room:fence
+  decoration: bigbarel
+  at: [1120, 1152]
+- id: deco:f1
+  room: room:fence
+  decoration: bigbarel
+  at: [1024, 1152]
+- id: deco:f2
+  room: room:fence
+  decoration: floursac
+  at: [1120, 1264]
+- id: deco:f3
+  room: room:fence
+  decoration: floursac
+  at: [1120, 1632]
+- id: deco:cbucket
+  room: room:cells
+  decoration: Bucket
+  at: [960, 2144]
+- id: deco:bobbones
+  room: room:oath
+  decoration: Corpse16
+  at: [-1808, 4544]
+- id: deco:orb_a
+  room: room:trophy
+  decoration: mcryst01
+  at: [-3192, 4488]
+  facing: 90
+- id: deco:orb_b
+  room: room:trophy
+  decoration: mcryst01
+  at: [-3032, 4488]
+  facing: 90
+- id: deco:orb_c
+  room: room:trophy
+  decoration: mcryst01
+  at: [-2872, 4488]
+  facing: 90
+- id: deco:tstat1
+  room: room:trophy
+  decoration: flamb00
+  at: [-3240, 4640]
+- id: deco:tstat2
+  room: room:trophy
+  decoration: flamb00
+  at: [-3248, 4832]
+- id: deco:dice
+  room: room:dice
+  decoration: the_exiles_dicetable
+  at: [-1064, 1408]
+  facing: 270
+  floor_height: -96
+  inside: plat:dice
+- id: deco:bar
+  room: room:dice
+  decoration: the_exiles_bar
+  at: [-1456, 1408]
+  facing: 0
+  floor_height: -96
+  inside: plat:bar
+- id: deco:counter
+  room: room:fence
+  decoration: the_exiles_counter
+  at: [744, 1296]
+  facing: 270
+  floor_height: -96
+  inside: plat:counter
+- id: deco:desk
+  room: room:hall
+  decoration: the_exiles_desk
+  at: [-160, 3744]
+  facing: 90
+  floor_height: -96
+  inside: plat:desk
+- id: deco:shelf0
+  room: room:fence
+  decoration: the_exiles_shelf
+  at: [400, 1700]
+  facing: 270
+  floor_height: -96
+  inside: plat:shelf0
+- id: deco:shelf1
+  room: room:fence
+  decoration: the_exiles_shelf
+  at: [1088, 1700]
+  facing: 270
+  floor_height: -96
+  inside: plat:shelf1
+- id: deco:tab0
+  room: room:cross
+  decoration: the_exiles_smalltable
+  at: [-448, 1408]
+  facing: 270
+  floor_height: -96
+  inside: plat:tab0
+- id: deco:tab1
+  room: room:cross
+  decoration: the_exiles_smalltable
+  at: [128, 1408]
+  facing: 270
+  floor_height: -96
+  inside: plat:tab1
+- id: deco:stool0
+  room: room:dice
+  decoration: the_exiles_stool
+  at: [-1216, 1408]
+  facing: 270
+  floor_height: -96
+  inside: plat:stool0
+- id: deco:stool1
+  room: room:dice
+  decoration: the_exiles_stool
+  at: [-912, 1408]
+  facing: 270
+  floor_height: -96
+  inside: plat:stool1
+- id: deco:coin0
+  room: room:strong
+  decoration: the_exiles_coinheap
+  at: [-1400, 3310]
+  facing: 0
+- id: deco:coin1
+  room: room:strong
+  decoration: the_exiles_coinheap
+  at: [-1470, 3560]
+  facing: 90
+- id: deco:coin2
+  room: room:trophy
+  decoration: the_exiles_coinheap
+  at: [-2840, 4840]
+  facing: 0
+- id: deco:lamp0
+  room: room:cross
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [-160, 1290]
+  facing: 0
+  height: 186
+- id: deco:lamp1
+  room: room:dice
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [-1064, 1408]
+  facing: 0
+  height: 144
+- id: deco:lamp2
+  room: room:fence
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [744, 1296]
+  facing: 0
+  height: 140
+- id: deco:lamp3
+  room: room:gallery
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [-160, 2100]
+  facing: 0
+  height: 176
+- id: deco:lamp4
+  room: room:gallery
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [-160, 2700]
+  facing: 0
+  height: 176
+- {id: 'deco:wb0', room: 'room:foot', decoration: the_exiles_webcorner, wall: west, along: 0.12, height: 84}
+- {id: 'deco:wb1', room: 'room:oath', decoration: the_exiles_webcorner, wall: 0, along: 0.5, height: 110}
+- {id: 'deco:wb2', room: 'room:port', decoration: the_exiles_webcorner, wall: north, along: 0.06, height: 110}
+- {id: 'deco:wb3', room: 'room:port', decoration: the_exiles_webcorner, wall: south, along: 0.92, height: 110}
+lights:
+- id: light:l0
+  room: room:foot
+  at: [0, 0]
+  radius: 700
+  color: [215, 165, 105]
+- id: light:l1
+  room: room:sneak
+  at: [0, 500]
+  radius: 500
+  color: [130, 110, 90]
+- id: light:l2
+  room: room:cross
+  at: [-160, 1408]
+  radius: 900
+  color: [232, 150, 78]
+- id: light:l3
+  room: room:dice
+  at: [-1064, 1408]
+  radius: 1000
+  color: [240, 120, 72]
+- id: light:l4
+  room: room:fence
+  at: [744, 1408]
+  radius: 1000
+  color: [226, 156, 86]
+- id: light:l5
+  room: room:cells
+  at: [784, 1984]
+  radius: 500
+  color: [170, 130, 90]
+- id: light:l6
+  room: room:gallery
+  at: [-160, 2080]
+  radius: 700
+  color: [150, 150, 132]
+- id: light:l7
+  room: room:gallery
+  at: [-160, 2720]
+  radius: 700
+  color: [150, 150, 132]
+- id: light:l8
+  room: room:hall
+  at: [-160, 3520]
+  radius: 1300
+  color: [214, 140, 190]
+- id: light:l9
+  room: room:strong
+  at: [-1184, 3520]
+  radius: 700
+  color: [120, 150, 190]
+- id: light:l10
+  room: room:stair
+  at: [-1184, 4200]
+  radius: 600
+  color: [110, 110, 130]
+- id: light:l11
+  room: room:oath
+  at: [-2208, 4640]
+  radius: 1100
+  color: [96, 190, 128]
+- id: light:l12
+  room: room:port
+  at: [-2208, 5440]
+  radius: 800
+  color: [130, 200, 150]
+- id: light:l13
+  room: room:trophy
+  at: [-3032, 4640]
+  radius: 900
+  color: [176, 128, 62]
+- id: light:chute
+  room: room:chute
+  at: [-1240, 2400]
+  radius: 700
+  color: [140, 120, 90]
+- id: light:back
+  room: room:back
+  at: [640, 2700]
+  radius: 600
+  color: [120, 110, 100]
+- id: light:back_b
+  room: room:back
+  at: [860, 3480]
+  radius: 500
+  color: [130, 110, 85]
+exits:
+- id: exit:mouth
+  room: room:foot
+  wall: south
+  size: [128, 208]
+  surface:
+    texture: gstrdr
+    size: [128, 208]
+  to: exit:pass
+- id: exit:hill
+  room: room:trophy
+  wall: north
+  size: [160, 208]
+  surface:
+    texture: d2trpdor
+    size: [160, 208]
+  to: exit:hill
+relations:
+- of: [20503]
+  toward: party
+  relation: hostile

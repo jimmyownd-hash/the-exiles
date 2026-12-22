@@ -1,0 +1,329 @@
+format: 0
+variables: [bell2, bell3, bell1, wool_taken, kb, ob, ks, os, kt, ot, kc, oc, water, alms, song_kept]
+events:
+- {id: 'evt:exit', preset: exit, source: 'exit:porch', title: Leave the fold}
+- id: evt:exit_oak
+  preset: exit
+  source: exit:roots
+  title: Roots, and light between them
+  effects:
+  - {qbit: 150121}
+  - {text: 'You push up through turf and roots, and there is the lone oak over you. All this time, somebody was living under it.'}
+- {id: 'evt:hooks', preset: text, source: 'plat:hooks', title: The rule of the house, text: 'Burned into the board: Wipe your feet. Count your sheep. Every key hangs behind another door, so that no man
+    may shut a door alone. Below, newer and carved with a much better knife: Listen.', window: true}
+- {id: 'evt:sigil', preset: text, source: 'plat:sigil', title: The bell of the Fold, text: 'A bell on green boards. Every shepherd who came through the gate has scratched one line under it. There are eleven,
+    and one very short one, low down.', window: true}
+- id: evt:b_wolf
+  preset: script
+  source: plat:b_wolf
+  title: The bell with a wolf on it
+  condition:
+    not: {qbit: 150117}
+  effects:
+  - &id001
+    set:
+      var: {map_var: bell2}
+      value: 0
+  - &id002
+    set:
+      var: {map_var: bell3}
+      value: 0
+  - set:
+      var: {map_var: bell1}
+      value: 1
+  - {text: 'A low note, like something breathing outside the fence.'}
+- id: evt:b_lamb
+  preset: script
+  source: plat:b_lamb
+  title: The bell with a lamb on it
+  condition:
+    all:
+    - not: {qbit: 150117}
+    - {map_var: bell1}
+    - not: {map_var: bell2}
+  else_effects:
+  - &id003
+    set:
+      var: {map_var: bell1}
+      value: 0
+  - *id001
+  - *id002
+  - {text: 'The note goes flat, and the others stop humming. Wrong bell.'}
+  effects:
+  - set:
+      var: {map_var: bell2}
+      value: 1
+  - {text: The new note joins the last one. Both go on humming.}
+- id: evt:b_ram
+  preset: script
+  source: plat:b_ram
+  title: The bell with a ram on it
+  condition:
+    all:
+    - not: {qbit: 150117}
+    - {map_var: bell2}
+    - not: {map_var: bell3}
+  else_effects:
+  - *id003
+  - *id001
+  - *id002
+  - {text: 'The note goes flat, and the others stop humming. Wrong bell.'}
+  effects:
+  - set:
+      var: {map_var: bell3}
+      value: 1
+  - {text: The new note joins the last one. Both go on humming.}
+- id: evt:b_ewe
+  preset: script
+  source: plat:b_ewe
+  title: The bell with a ewe on it
+  condition:
+    all:
+    - not: {qbit: 150117}
+    - {map_var: bell3}
+  else_effects:
+  - *id003
+  - *id001
+  - *id002
+  - {text: 'The note goes flat, and the others stop humming. Wrong bell.'}
+  opens: ['door:cot']
+  effects:
+  - {qbit: 150117}
+  - {text: 'Four notes make one chord. To the south, in the night fold, a stone rolls aside.'}
+- id: evt:song
+  preset: script
+  source: deco:loom
+  title: A half-woven blanket
+  condition:
+    not: {map_var: song_kept}
+  else_effects:
+  - &id004 {message: 'A verse runs round the hem in red wool: First comes the wolf, whom nobody hears. Then the lamb, whom everybody hears. The ram comes third, too late as ever. And last the ewe, who knew
+      it all along.'}
+  effects:
+  - set:
+      var: {map_var: song_kept}
+      value: 1
+  - {give_item: 14138}
+  - *id004
+- id: evt:wool
+  preset: script
+  source: deco:wool
+  title: A bale of wool
+  condition:
+    not: {map_var: wool_taken}
+  else_effects:
+  - {text: 'Loose wool, and a comb.'}
+  effects:
+  - set:
+      var: {map_var: wool_taken}
+      value: 1
+  - {give_item: 14125}
+  - {text: A white fleece with a red thread through it. There is not one sheep in the whole house. You check twice.}
+- id: evt:peg
+  preset: script
+  source: plat:peg
+  title: A peg by the dogs
+  condition:
+    not: {map_var: kb}
+  else_effects:
+  - {text: A bare peg. The dogs watch you with professional interest.}
+  effects:
+  - set:
+      var: {map_var: kb}
+      value: 1
+  - {give_item: 14120}
+  - {text: 'The bathhouse key, chewed at one end. The dogs count you, and seem satisfied with the number.'}
+- id: evt:door_b
+  preset: door
+  source: door:bath
+  title: The bathhouse door
+  action: open
+  condition:
+    any:
+    - {item: 14120}
+    - {map_var: ob}
+  effects:
+  - {take_item: 14120}
+  - set:
+      var: {map_var: ob}
+      value: 1
+  locked_text: Locked. A paw print is painted by the keyhole. The key hangs behind another door.
+- id: evt:poolkey
+  preset: script
+  source: plat:stone
+  title: Something under the water
+  condition:
+    not: {map_var: ks}
+  else_effects:
+  - {text: 'Warm water, over white stone.'}
+  effects:
+  - set:
+      var: {map_var: ks}
+      value: 1
+  - {give_item: 14121}
+  - {text: 'You fish out the store key. The water is warm, in a hill with no fire under it.'}
+- {id: 'evt:plaque', preset: text, source: 'plat:plaque', title: A marble plaque, text: 'The gift of the Givers, in the first winter. In return they ask for nothing. They ask only to be listened to.', window: true}
+- id: evt:door_s
+  preset: door
+  source: door:store
+  title: The store door
+  action: open
+  condition:
+    any:
+    - {item: 14121}
+    - {map_var: os}
+  effects:
+  - {take_item: 14121}
+  - set:
+      var: {map_var: os}
+      value: 1
+  locked_text: Locked. A drop of water is painted by the keyhole.
+- id: evt:tin
+  preset: script
+  source: plat:tin
+  title: A crate stencilled FOR THE LAMBS
+  condition:
+    not: {map_var: kt}
+  else_effects:
+  - {text: 'Oats, and a child''s mitten.'}
+  effects:
+  - set:
+      var: {map_var: kt}
+      value: 1
+  - {give_item: 14122}
+  - {message: 'A key in a tin, and a tally on the lid. There is grain here for three hundred, more than the camp has seen since the gate. Every sack is marked with the same star. By the last line someone
+      has written: We have not said thank you. They do not seem to mind. That is what worries me.'}
+- id: evt:door_t
+  preset: door
+  source: door:treas
+  title: The counting room door
+  action: open
+  condition:
+    any:
+    - {item: 14122}
+    - {map_var: ot}
+  effects:
+  - {take_item: 14122}
+  - set:
+      var: {map_var: ot}
+      value: 1
+  locked_text: Locked. An ear of oats is painted by the keyhole.
+- id: evt:c_desk
+  preset: script
+  source: deco:c_desk
+  title: The treasurer's desk
+  condition:
+    not: {map_var: kc}
+  else_effects:
+  - {text: 'Sums. They come out right every time, which no honest book does.'}
+  effects:
+  - set:
+      var: {map_var: kc}
+      value: 1
+  - {give_item: 14123}
+  - {text: Under the blotter lies a key with a star on it. It is warm.}
+- {id: 'evt:chest_coffer', preset: chest, source: 'chest:coffer', title: Chest}
+- {id: 'evt:chest_alms', preset: chest, source: 'chest:alms', title: Chest}
+- id: evt:door_c
+  preset: door
+  source: door:hall
+  title: White doors with a star
+  action: open
+  condition:
+    any:
+    - {item: 14123}
+    - {map_var: oc}
+  effects:
+  - {take_item: 14123}
+  - set:
+      var: {map_var: oc}
+      value: 1
+  locked_text: Locked. You put an ear to the door. Somebody on the other side is doing the same.
+- {id: 'evt:starstone', preset: text, source: 'plat:starstone', title: The words before the star, text: 'It fell in the first winter and burned a tree. We asked it for bread, and bread came. We ask it now
+    what it wants. It has begun to answer. The last word is one syllable long, and sounds very like a sheep.', window: true}
+- id: evt:first_dead
+  preset: script
+  trigger: timer
+  every: 2
+  condition:
+    all:
+    - kills: {group: 10}
+    - not: {qbit: 150118}
+  effects:
+  - {lua: evt.PlaySound(43044)}
+  - {qbit: 150118}
+  - {text: 'The hall is quiet. For the first time since the winter, nobody in it is listening.'}
+- id: evt:chimes
+  preset: script
+  source: deco:altar
+  title: The Chimes of Harmony
+  condition:
+    all:
+    - {qbit: 150118}
+    - not: {qbit: 150119}
+    - not: {qbit: 150120}
+  else_effects:
+  - {text: 'A rack of silver bells. They ring very softly by themselves, as if to somebody.'}
+  question:
+    ask: What do you do with the chimes?
+    answers: ['@', '*Take them to the camp', Leave them to the Fold]
+    wrong_text: You still the bells with your hand and leave them hanging. They belong to the shepherds, who made them to count sheep by.
+    message: Silver bells on an oak frame. The shepherds made them to count sheep by; the Listeners found another use. The camp has no alarm bell. The Fold has nothing else of its own left.
+    wrong_effects:
+    - {qbit: 150120}
+  effects:
+  - {qbit: 150119}
+  - {give_item: 14124}
+  - {text: 'You lift the chimes down. Out of the hall, they sound like any bells.'}
+- id: evt:door_cot
+  preset: door
+  source: door:cot
+  title: A stone in the wall
+  action: open
+  condition: {qbit: 150117}
+  locked_text: A stone set into the wall, worn smooth by wool. It does not move. Four animals are scratched on it.
+- {id: 'evt:diary', preset: text, source: 'deco:diary', title: A book in lambskin, text: 'Hild, the first winter. Eleven of us in this hole, and forty sheep. By midwinter, eleven of us and no sheep. We
+    did not speak of it. Then the star came down, and in the morning there were men in red at the door with bread. They would not say who sent them. I ate it. God help me, I would eat it again.', window: true}
+- {id: 'evt:chest_cot', preset: chest, source: 'chest:cot', title: Chest}
+- id: evt:water
+  preset: door
+  source: door:water
+  title: A white slab
+  action: open
+  condition: {map_var: water}
+  locked_text: White stone, and warm to the hand. Water runs on the other side, and so does the bolt.
+- id: evt:yoke
+  preset: script
+  source: plat:yoke
+  title: A yoke and two pails
+  condition:
+    not: {map_var: water}
+  else_effects:
+  - {text: 'Two pails, still warm. The path to the porch is open.'}
+  opens: ['door:water']
+  effects:
+  - set:
+      var: {map_var: water}
+      value: 1
+  - {text: 'You draw the bolt behind the pails. Wipe your feet, says the board in the porch; here is where the warm water for it came from.'}
+- id: evt:alms
+  preset: door
+  source: door:alms
+  title: The end of the alms way
+  action: open
+  condition: {map_var: alms}
+  locked_text: 'A slope worn smooth by coins. They only ever rolled one way: out of the hall, into the books.'
+- id: evt:almsbox
+  preset: script
+  source: plat:almsbox
+  title: An alms box without a bottom
+  condition:
+    not: {map_var: alms}
+  else_effects:
+  - {text: You drop in a button. It rolls for a long time.}
+  opens: ['door:alms']
+  effects:
+  - set:
+      var: {map_var: alms}
+      value: 1
+  - {text: 'The box has no bottom. You reach down, find a catch, and the wall beside it opens on the way every coin has gone.'}

@@ -1,0 +1,27 @@
+format: 0
+id: unsworn_hideout
+name: The Unsworn Hideout
+world: mm6
+kind: indoor
+profile: dungeon
+units: {plan_grid: 512, snap: 8}
+map_stats:
+  id: 9683
+  reference: 6d03.blv
+  slots:
+    - {monster: BThief, tier: 1, per_marker: [2, 4], weight: 50}
+    - {monster: FighterLeath, tier: 1, per_marker: [2, 3], weight: 50}
+neighbours:
+  - id: exit:hill
+    to: pillarpass.odm
+    kind: door
+    arrival: [5376, -18688, 1152]
+    arrival_hint: "Beside the Sword in the Stone (stone at cell 73.5, 100.9; party at cell 74.5, 100.5), facing west toward it."
+    direction: 180
+  - id: exit:pass
+    to: pillarpass.odm
+    kind: door
+    arrival: [13568, -6656, 1800]
+    arrival_hint: "At the cellar door of the Unsworn hold in the east of Pillar Pass (cell 90.5, 77), facing south."
+    direction: 270
+notes: "A dungeon of the personal story mod The Exiles: the cellars of the Unsworn, deserters who turned thief. The skeleton of MM6's Shadow Guild Hideout, with a story of its own."

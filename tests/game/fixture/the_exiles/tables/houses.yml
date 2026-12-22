@@ -1,0 +1,72 @@
+- number: 2101
+  type_index: 0
+  type: House
+  map: 9682
+  video: throne01
+  name: Lord's Tent
+- number: 2102
+  type_index: 0
+  type: House
+  map: 9682
+  video: genstpor
+  name: Supply Tent
+- number: 2103
+  type_index: 0
+  type: House
+  map: 9682
+  video: roompor1
+  name: Peasant's Hut
+- number: 2104
+  type_index: 23
+  type: Temple
+  map: 9682
+  video: temppoor
+  name: Healer's Tent
+- number: 2105
+  type_index: 20
+  type: Training
+  map: 9682
+  video: train5
+  name: Drill Ground
+- number: 2106
+  type_index: 22
+  type: Weapon Shop
+  map: 9682
+  video: blckspor
+  name: The Smith's Forge
+- number: 2111
+  type_index: 0
+  type: House
+  map: 9682
+  video: roompor2
+  name: Retainer's Tent
+- number: 2112
+  type_index: 0
+  type: House
+  map: 9682
+  video: roompor2
+  name: Retainer's Tent
+- number: 2113
+  type_index: 0
+  type: House
+  map: 9682
+  video: roompor2
+  name: Retainer's Tent
+- number: 2114
+  type_index: 0
+  type: House
+  map: 9682
+  video: roompor2
+  name: Retainer's Tent
+- number: 2115
+  type_index: 0
+  type: House
+  map: 9682
+  video: roompor2
+  name: Retainer's Tent
+- number: 2116
+  type_index: 0
+  type: House
+  map: 9682
+  video: roompor2
+  name: Retainer's Tent

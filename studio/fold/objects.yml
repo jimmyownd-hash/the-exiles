@@ -1,0 +1,786 @@
+format: 0
+start:
+  room: room:porch
+  at: [-2368, 0]
+  facing: e
+doors:
+- id: door:bath
+  opening: open:loom_bath
+  kind: slide_up
+  thickness: 16
+  surface:
+    texture: the__paw
+    size: [128, 256]
+    fit: true
+- id: door:store
+  opening: open:fold_store
+  kind: slide_up
+  thickness: 16
+  surface:
+    texture: the__drop
+    size: [128, 256]
+    fit: true
+- id: door:treas
+  opening: open:loom_treasury
+  kind: slide_up
+  thickness: 16
+  surface:
+    texture: the__oats
+    size: [128, 256]
+    fit: true
+- id: door:hall
+  opening: open:hub_nave
+  kind: slide_up
+  thickness: 16
+  surface:
+    texture: the__star
+    size: [128, 256]
+    fit: true
+- id: door:cot
+  opening: open:fold_cot
+  kind: slide_left
+  thickness: 16
+  surface:
+    texture: d6wlactr
+    size: [128, 256]
+  secret: true
+- id: door:water
+  opening: open:bath_water
+  kind: slide_up
+  thickness: 16
+  surface:
+    texture: t1w11a
+    size: [128, 256]
+- id: door:alms
+  opening: open:nave_alms
+  kind: slide_up
+  thickness: 16
+  surface:
+    texture: T1wl9ctS
+    size: [128, 256]
+  secret: true
+chests:
+- id: chest:coffer
+  room: room:treasury
+  at: [1184, 1392]
+  kind: ch1
+  treasure_level: 2
+  random_items: 4
+  gold: 300
+  items: [14141]
+- id: chest:alms
+  room: room:treasury
+  at: [1184, 1648]
+  kind: ch1
+  treasure_level: 2
+  random_items: 3
+  gold: 100
+  trap_level: 1
+- id: chest:cot
+  room: room:cot
+  at: [-760, -1776]
+  kind: ch1
+  treasure_level: 3
+  random_items: 3
+  gold: 200
+monsters:
+- id: mon:wat
+  room: room:porch
+  monster: 607
+  at: [-2240, -48]
+  hostile: false
+  group: 1
+  npc: 7138
+  immobile: true
+  facing: 180
+- id: mon:hub_a
+  room: room:hub
+  monster: 613
+  at: [320, 128]
+  hostile: true
+  group: 2
+  name: Listener
+- id: mon:hub_b
+  room: room:hub
+  monster: 613
+  at: [320, -96]
+  hostile: true
+  group: 2
+  name: Listener
+- id: mon:hub_c
+  room: room:hub
+  monster: 614
+  at: [480, 0]
+  hostile: true
+  group: 2
+  name: Elder Listener
+- id: mon:loom_a
+  room: room:loom
+  monster: 613
+  at: [128, 1648]
+  hostile: true
+  group: 3
+  name: Listener
+- id: mon:loom_b
+  room: room:loom
+  monster: 614
+  at: [-96, 1760]
+  hostile: true
+  group: 3
+  name: Elder Listener
+- id: mon:dog_0
+  room: room:fold
+  monster: 469
+  at: [-64, -1392]
+  hostile: false
+  group: 7
+- id: mon:dog_1
+  room: room:fold
+  monster: 470
+  at: [96, -1600]
+  hostile: false
+  group: 7
+- id: mon:fold_a
+  room: room:fold
+  monster: 613
+  at: [-256, -1712]
+  hostile: true
+  group: 4
+  name: Listener
+- id: mon:bath_a
+  room: room:bath
+  monster: 490
+  at: [-1360, 1520]
+  hostile: true
+  group: 5
+  name: Giver
+- id: mon:bath_b
+  room: room:bath
+  monster: 614
+  at: [-1080, 1776]
+  hostile: true
+  group: 5
+  name: Elder Listener
+- id: mon:store_a
+  room: room:store
+  monster: 490
+  at: [912, -1408]
+  hostile: true
+  group: 8
+  name: Giver
+- id: mon:store_b
+  room: room:store
+  monster: 613
+  at: [1200, -1600]
+  hostile: true
+  group: 8
+  name: Listener
+- id: mon:store_c
+  room: room:store
+  monster: 613
+  at: [1200, -1408]
+  hostile: true
+  group: 8
+  name: Listener
+- id: mon:list_a
+  room: room:nave
+  monster: 614
+  at: [1376, 384]
+  hostile: true
+  group: 9
+  name: Elder Listener
+- id: mon:list_b
+  room: room:nave
+  monster: 614
+  at: [1376, -384]
+  hostile: true
+  group: 9
+  name: Elder Listener
+- id: mon:list_c
+  room: room:nave
+  monster: 490
+  at: [1888, 128]
+  hostile: true
+  group: 9
+  name: Giver
+- id: mon:list_d
+  room: room:nave
+  monster: 490
+  at: [1888, -128]
+  hostile: true
+  group: 9
+  name: Giver
+- id: mon:hub2_0
+  room: room:hub
+  monster: 613
+  at: [-430, 280]
+  hostile: true
+  group: 2
+  name: Listener
+- id: mon:hub2_1
+  room: room:hub
+  monster: 613
+  at: [64, 480]
+  hostile: true
+  group: 2
+  name: Listener
+- id: mon:hub2_2
+  room: room:hub
+  monster: 614
+  at: [160, -480]
+  hostile: true
+  group: 2
+  name: Elder Listener
+- id: mon:loom2_0
+  room: room:loom
+  monster: 613
+  at: [-320, 1680]
+  hostile: true
+  group: 3
+  name: Listener
+- id: mon:loom2_1
+  room: room:loom
+  monster: 613
+  at: [320, 1400]
+  hostile: true
+  group: 3
+  name: Listener
+- id: mon:fold2_0
+  room: room:fold
+  monster: 613
+  at: [80, -1790]
+  hostile: true
+  group: 4
+  name: Listener
+- id: mon:fold2_1
+  room: room:fold
+  monster: 614
+  at: [320, -1680]
+  hostile: true
+  group: 4
+  name: Elder Listener
+- id: mon:bath2_0
+  room: room:bath
+  monster: 613
+  at: [-900, 1300]
+  hostile: true
+  group: 5
+  name: Listener
+- id: mon:bath2_1
+  room: room:bath
+  monster: 490
+  at: [-1080, 1300]
+  hostile: true
+  group: 5
+  name: Giver
+- id: mon:store2_0
+  room: room:store
+  monster: 613
+  at: [1090, -1290]
+  hostile: true
+  group: 8
+  name: Listener
+- id: mon:store2_1
+  room: room:store
+  monster: 614
+  at: [912, -1712]
+  hostile: true
+  group: 8
+  name: Elder Listener
+- id: mon:count_0
+  room: room:treasury
+  monster: 490
+  at: [800, 1408]
+  hostile: true
+  group: 11
+  name: Giver
+- id: mon:count_1
+  room: room:treasury
+  monster: 614
+  at: [800, 1632]
+  hostile: true
+  group: 11
+  name: Elder Listener
+- id: mon:nave2_0
+  room: room:nave
+  monster: 613
+  at: [1376, 0]
+  hostile: true
+  group: 9
+  name: Listener
+- id: mon:nave2_1
+  room: room:nave
+  monster: 613
+  at: [1700, 400]
+  hostile: true
+  group: 9
+  name: Listener
+- id: mon:nave2_2
+  room: room:nave
+  monster: 613
+  at: [1700, -400]
+  hostile: true
+  group: 9
+  name: Listener
+- id: mon:nave2_3
+  room: room:nave
+  monster: 614
+  at: [2176, 320]
+  hostile: true
+  group: 9
+  name: Elder Listener
+- id: mon:nave2_4
+  room: room:nave
+  monster: 614
+  at: [2176, -320]
+  hostile: true
+  group: 9
+  name: Elder Listener
+- id: mon:apse2_0
+  room: room:apse
+  monster: 490
+  at: [2560, -250]
+  hostile: true
+  group: 12
+  name: Giver
+- id: mon:apse2_1
+  room: room:apse
+  monster: 490
+  at: [2560, 250]
+  hostile: true
+  group: 12
+  name: Giver
+- id: mon:first
+  room: room:apse
+  monster: 20509
+  at: [2560, 0]
+  hostile: true
+  group: 10
+  name: The First Listener
+- id: mon:almsman
+  room: room:alms
+  monster: 613
+  at: [912, 900]
+  hostile: true
+  group: 11
+  name: Listener
+decorations:
+- {id: 'deco:t0', room: 'room:hub', decoration: 6torch01, wall: 1, along: 0.5, height: 128}
+- {id: 'deco:t1', room: 'room:hub', decoration: 6torch01, wall: 3, along: 0.5, height: 128}
+- {id: 'deco:t2', room: 'room:hub', decoration: 6torch01, wall: 5, along: 0.5, height: 128}
+- {id: 'deco:t3', room: 'room:hub', decoration: 6torch01, wall: 7, along: 0.5, height: 128}
+- {id: 'deco:t4', room: 'room:loom', decoration: 6torch01, wall: 1, along: 0.5, height: 128}
+- {id: 'deco:t5', room: 'room:loom', decoration: 6torch01, wall: 3, along: 0.5, height: 128}
+- {id: 'deco:t6', room: 'room:fold', decoration: 6torch01, wall: 3, along: 0.5, height: 128}
+- {id: 'deco:t7', room: 'room:fold', decoration: 6torch01, wall: 5, along: 0.5, height: 128}
+- {id: 'deco:t8', room: 'room:store', decoration: 6torch01, wall: north, along: 0.5, height: 128}
+- {id: 'deco:t9', room: 'room:store', decoration: 6torch01, wall: south, along: 0.5, height: 128}
+- {id: 'deco:t10', room: 'room:treasury', decoration: 6torch01, wall: north, along: 0.5, height: 128}
+- {id: 'deco:t11', room: 'room:cot', decoration: 6torch01, wall: north, along: 0.4, height: 128}
+- id: deco:bz0
+  room: room:bath
+  decoration: flamb00
+  at: [-1200, 1190]
+- id: deco:bz1
+  room: room:bath
+  decoration: flamb00
+  at: [-960, 1850]
+- id: deco:fl0
+  room: room:nave
+  decoration: flamb00
+  at: [1120, -448]
+- id: deco:fl1
+  room: room:nave
+  decoration: flamb00
+  at: [1120, 448]
+- id: deco:fl2
+  room: room:nave
+  decoration: flamb00
+  at: [1952, -448]
+- id: deco:fl3
+  room: room:nave
+  decoration: flamb00
+  at: [1952, 448]
+- id: deco:n_hay
+  room: room:fold
+  decoration: haybale2
+  at: [-120, -1944]
+- id: deco:steam1
+  room: room:bath
+  decoration: smoke
+  at: [-1200, 1520]
+- id: deco:steam2
+  room: room:bath
+  decoration: smoke
+  at: [-960, 1560]
+- id: deco:s0
+  room: room:store
+  decoration: floursac
+  at: [1424, -1216]
+- id: deco:s1
+  room: room:store
+  decoration: floursac
+  at: [1424, -1328]
+- id: deco:s2
+  room: room:store
+  decoration: floursac
+  at: [1424, -1440]
+- id: deco:s3
+  room: room:store
+  decoration: floursac
+  at: [1328, -1200]
+- id: deco:s4
+  room: room:store
+  decoration: bigbarel
+  at: [1424, -1680]
+- id: deco:s5
+  room: room:store
+  decoration: bigbarel
+  at: [1424, -1776]
+- id: deco:s6
+  room: room:store
+  decoration: smlbarel
+  at: [1424, -1856]
+- id: deco:s7
+  room: room:store
+  decoration: bigbarel
+  at: [720, -1856]
+- id: deco:s8
+  room: room:store
+  decoration: bigbarel
+  at: [816, -1856]
+- id: deco:s9
+  room: room:store
+  decoration: bag_A
+  at: [1216, -1200]
+- id: deco:star
+  room: room:apse
+  decoration: Brnrock0
+  at: [2784, 0]
+- id: deco:c_fire
+  room: room:cot
+  decoration: dec24x
+  at: [-980, -1310]
+- id: deco:c_pot
+  room: room:cot
+  decoration: cauld00
+  at: [-1130, -1280]
+- id: deco:pail_a
+  room: room:bath
+  decoration: Bucket
+  at: [-1530, 1352]
+- id: deco:pail_b
+  room: room:bath
+  decoration: Bucket
+  at: [-1530, 1406]
+- id: deco:loom
+  room: room:loom
+  decoration: the_exiles_loom
+  at: [0, 2032]
+  facing: 270
+  floor_height: -96
+  inside: plat:loom
+- id: deco:wool
+  room: room:loom
+  decoration: the_exiles_woolbale
+  at: [-240, 1920]
+  facing: 270
+  floor_height: -96
+  inside: plat:wool
+- id: deco:c_desk
+  room: room:treasury
+  decoration: the_exiles_desk
+  at: [912, 1520]
+  facing: 270
+  floor_height: -96
+  inside: plat:c_desk
+- id: deco:diary
+  room: room:cot
+  decoration: the_exiles_smalltable
+  at: [-736, -1264]
+  facing: 270
+  floor_height: -96
+  inside: plat:diary
+- id: deco:altar
+  room: room:apse
+  decoration: the_exiles_chimes
+  at: [2784, -128]
+  facing: 180
+  floor_height: -64
+  inside: plat:altar
+- id: deco:pew_00
+  room: room:nave
+  decoration: the_exiles_pew
+  at: [1280, -160]
+  facing: 0
+  floor_height: -96
+  inside: plat:pew_00
+- id: deco:pew_01
+  room: room:nave
+  decoration: the_exiles_pew
+  at: [1440, -160]
+  facing: 0
+  floor_height: -96
+  inside: plat:pew_01
+- id: deco:pew_02
+  room: room:nave
+  decoration: the_exiles_pew
+  at: [1600, -160]
+  facing: 0
+  floor_height: -96
+  inside: plat:pew_02
+- id: deco:pew_03
+  room: room:nave
+  decoration: the_exiles_pew
+  at: [1760, -160]
+  facing: 0
+  floor_height: -96
+  inside: plat:pew_03
+- id: deco:pew_10
+  room: room:nave
+  decoration: the_exiles_pew
+  at: [1280, 160]
+  facing: 0
+  floor_height: -96
+  inside: plat:pew_10
+- id: deco:pew_11
+  room: room:nave
+  decoration: the_exiles_pew
+  at: [1440, 160]
+  facing: 0
+  floor_height: -96
+  inside: plat:pew_11
+- id: deco:pew_12
+  room: room:nave
+  decoration: the_exiles_pew
+  at: [1600, 160]
+  facing: 0
+  floor_height: -96
+  inside: plat:pew_12
+- id: deco:pew_13
+  room: room:nave
+  decoration: the_exiles_pew
+  at: [1760, 160]
+  facing: 0
+  floor_height: -96
+  inside: plat:pew_13
+- id: deco:fl0_
+  room: room:loom
+  decoration: the_exiles_fleeces
+  at: [-448, 1664]
+  facing: 0
+- id: deco:fl1_
+  room: room:loom
+  decoration: the_exiles_fleeces
+  at: [416, 1360]
+  facing: 60
+- id: deco:fl2_
+  room: room:loom
+  decoration: the_exiles_fleeces
+  at: [272, 1888]
+  facing: 120
+- id: deco:flh
+  room: room:hub
+  decoration: the_exiles_fleeces
+  at: [448, 416]
+  facing: 30
+- id: deco:flh2
+  room: room:hub
+  decoration: the_exiles_woolbale
+  at: [-430, -460]
+  facing: 20
+  inside: plat:blk_flh2
+  floor_height: -96
+- id: deco:flf
+  room: room:fold
+  decoration: the_exiles_haypile
+  at: [360, -1700]
+  facing: 200
+- {id: 'deco:ck0', room: 'room:porch', decoration: the_exiles_crooks, wall: south, along: 0.25, height: 0}
+- {id: 'deco:ck1', room: 'room:loom', decoration: the_exiles_crooks, wall: 7, along: 0.5, height: 0}
+- {id: 'deco:ck2', room: 'room:fold', decoration: the_exiles_crooks, wall: 1, along: 0.5, height: 0}
+- {id: 'deco:ck3', room: 'room:store', decoration: the_exiles_crooks, wall: east, along: 0.82, height: 0}
+- id: deco:lamp0
+  room: room:porch
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [-2288, 0]
+  facing: 0
+  height: 112
+- id: deco:lamp1
+  room: room:hub
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [0, 0]
+  facing: 0
+  height: 230
+- id: deco:lamp2
+  room: room:loom
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [0, 1520]
+  facing: 0
+  height: 232
+- id: deco:lamp3
+  room: room:fold
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [0, -1520]
+  facing: 0
+  height: 232
+- id: deco:lamp4
+  room: room:store
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [1040, -1330]
+  facing: 0
+  height: 172
+- id: deco:lamp5
+  room: room:treasury
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [912, 1430]
+  facing: 0
+  height: 172
+- id: deco:gr0
+  room: room:store
+  decoration: the_exiles_grainheap
+  at: [720, -1230]
+  facing: 40
+  inside: plat:blk_gr0
+  floor_height: -96
+- id: deco:coin
+  room: room:treasury
+  decoration: the_exiles_coinheap
+  at: [1150, 1520]
+  facing: 0
+- id: deco:rt0
+  room: room:roots
+  decoration: the_exiles_roots
+  hangs: true
+  at: [-2300, -2500]
+  facing: 0
+  height: 60
+- id: deco:rt1
+  room: room:roots
+  decoration: the_exiles_roots
+  hangs: true
+  at: [-2100, -2380]
+  facing: 70
+  height: 60
+- id: deco:rt2
+  room: room:cot
+  decoration: the_exiles_roots
+  hangs: true
+  at: [-1250, -1500]
+  facing: 140
+  height: 60
+- id: deco:rt3
+  room: room:cot
+  decoration: the_exiles_roots
+  hangs: true
+  at: [-820, -1650]
+  facing: 210
+  height: 60
+lights:
+- id: light:porch
+  room: room:porch
+  at: [-2400, 0]
+  radius: 900
+  color: [225, 215, 190]
+- id: light:lane
+  room: room:lane
+  at: [-1400, 0]
+  radius: 700
+  color: [170, 130, 90]
+- id: light:hub
+  room: room:hub
+  at: [0, 0]
+  radius: 1300
+  color: [196, 132, 66]
+- id: light:loom
+  room: room:loom
+  at: [0, 1520]
+  radius: 1000
+  color: [200, 140, 74]
+- id: light:fold
+  room: room:fold
+  at: [0, -1520]
+  radius: 1000
+  color: [120, 130, 176]
+- id: light:store
+  room: room:store
+  at: [1040, -1360]
+  radius: 900
+  color: [180, 124, 64]
+- id: light:treasury
+  room: room:treasury
+  at: [912, 1520]
+  radius: 650
+  color: [126, 112, 78]
+- id: light:cot
+  room: room:cot
+  at: [-960, -1520]
+  radius: 700
+  color: [200, 140, 86]
+- id: light:bath
+  room: room:bath
+  at: [-1080, 1520]
+  radius: 900
+  color: [26, 62, 78]
+- id: light:roots
+  room: room:roots
+  at: [-2208, -2500]
+  radius: 800
+  color: [170, 214, 140]
+- id: light:root_way
+  room: room:root_way
+  at: [-2000, -1640]
+  radius: 600
+  color: [120, 120, 100]
+- id: light:nave_a
+  room: room:nave
+  at: [1150, 0]
+  radius: 950
+  color: [120, 116, 176]
+- id: light:nave_b
+  room: room:nave
+  at: [1900, 0]
+  radius: 950
+  color: [112, 90, 170]
+- id: light:star
+  room: room:apse
+  at: [2784, 0]
+  radius: 1200
+  color: [230, 84, 44]
+- id: light:water
+  room: room:water
+  at: [-2160, 800]
+  radius: 700
+  color: [150, 140, 115]
+- id: light:alms
+  room: room:alms
+  at: [912, 880]
+  radius: 500
+  color: [120, 106, 74]
+exits:
+- id: exit:porch
+  room: room:porch
+  wall: west
+  size: [128, 208]
+  surface:
+    texture: rokdr
+    size: [128, 208]
+  to: exit:pass
+- id: exit:roots
+  room: room:roots
+  wall: south
+  size: [160, 208]
+  surface:
+    texture: dkwdr
+    size: [160, 208]
+  to: exit:oak
+relations:
+- of: [20509]
+  toward: party
+  relation: hostile

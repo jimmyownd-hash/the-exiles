@@ -1,0 +1,38 @@
+format: 0
+id: pillarpass
+name: Pillar Pass
+world: mm6
+kind: outdoor
+profile: odm
+new: true
+units: {plan_grid: 512}
+extent: {terrain_cells: 128}
+map_stats:
+  id: 9682
+  # Columns left out are taken from New Sorpigal's row (the game's starting area), as Bloodmoon Isle takes Evenmorn's.
+  reference: oute3.odm
+  continent: 3
+  encounter_chance: 10
+  treasure_level: 6
+  trap_dice: 1
+  refill_days: 168
+  music: 37
+  # New Sorpigal's two slots (goblins, apprentice mages, tier 1, 3-5) with the creatures of this era at the same tier.
+  slots:
+    - {monster: Cobra, tier: 1, per_marker: [2, 3], weight: 34}
+    - {monster: Bloodsucker, tier: 1, per_marker: [2, 3], weight: 33}
+    - {monster: Goblin, tier: 1, per_marker: [2, 3], weight: 33}
+neighbours:
+  - id: exit:present
+    to: outd3.odm
+    kind: door
+    arrival: [-3891, 19712, 3296]   # west of the Seer's door on his deck (house 450), read from the Castle Ironfist rebuild
+    arrival_hint: "Back to the present: the door of the Seer's house on the mountain at Castle Ironfist."
+    direction: 0
+  - id: exit:cave
+    to: foothillcave.blv
+    kind: door
+    arrival: [192, 0, 1]   # the cave's party start, in the mouth, facing east
+    arrival_hint: "The mouth of the Foothill Cave."
+    direction: 0
+notes: "Chapter 1 of the personal story mod The Exiles (the_exiles). The first year after Lord Ironfist came through the gate in the Varnal Hills. A bowl of mountains: the shut gate and the arrival glimmer high in the north, a road down to the exiles' camp in the middle, slopes west and east, the valley with its stream in the south, the cave in the south-east foothills. Built as a starting area like New Sorpigal."

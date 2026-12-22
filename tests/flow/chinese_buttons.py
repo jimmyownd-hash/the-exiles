@@ -1,0 +1,5 @@
+mp('unsworn_hideout.blv')
+choice(30,'把桌子掀了'); isset(150138); choice(37,'谁也不效忠'); door(18,'open'); choice(16,'布拉姆'); isset(150057)
+mp('pillarpass.odm')
+lua('click(11)'); raw('select_topic: {match_label: "否"}')
+raw('speak_npc: {source_id: 7139}'); adv(0.3); raw('select_topic: {match_label: "zzz"}')

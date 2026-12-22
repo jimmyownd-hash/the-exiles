@@ -1,0 +1,298 @@
+format: 0
+variables: [rung, box, chute, book, desk_kept]
+events:
+- {id: 'evt:exit', preset: exit, source: 'exit:mouth', title: Up the ladder and out}
+- id: evt:exit_hill
+  preset: exit
+  source: exit:hill
+  title: Climb out
+  effects:
+  - {qbit: 150123}
+  - {text: 'You climb out into daylight, beside a lone stone in the grass. The sword stuck in it stands right there. So this is where the Unsworn went to ground.'}
+- id: evt:dustless
+  preset: script
+  source: plat:dustless
+  title: A crate with no dust on it
+  opens: ['door:barrel']
+  effects:
+  - {text: 'It is nailed to the floor, and it turns. The north wall slides aside without a sound. Somebody oils it every week.'}
+- {id: 'evt:sign', preset: text, source: 'plat:sign', title: A notice, text: This is an ordinary cellar. There is nothing behind the wall. Please do not dust the crates; we have a system., window: true}
+- id: evt:barrel
+  preset: door
+  source: door:barrel
+  title: A cellar wall
+  action: open
+  condition: {qbit: 150123}
+  locked_text: A wall. It is trying very hard to look like a wall.
+- {id: 'evt:oath', preset: text, source: 'plat:oath', title: The oath stone, text: 'Cut deep in the stone, in the deserters'' crooked hand: WE SWORE TO NO LORD. THE LEFT HAND OPENS WHAT THE RIGHT HAND SHUTS.
+    Beneath it, scratched later by someone else: left, right, left. And in a third hand: bob was here.', window: true}
+- id: evt:sw_left
+  preset: switch
+  source: sw:left
+  title: The left lever
+  toggles: ['door:w', 'door:e']
+  text: Behind the panelling something heavy changes its mind.
+- id: evt:sw_right
+  preset: switch
+  source: sw:right
+  title: The right lever
+  toggles: ['door:e', 'door:n']
+  text: Behind the panelling something heavy changes its mind.
+- id: evt:door_w
+  preset: door
+  source: door:w
+  title: A door with dice on it
+  action: open
+  condition: {qbit: 150123}
+  locked_text: No handle and no keyhole. It listens to the levers, and to nobody else.
+- id: evt:door_e
+  preset: door
+  source: door:e
+  title: A door with scales on it
+  action: open
+  condition: {qbit: 150123}
+  locked_text: No handle and no keyhole. It listens to the levers, and to nobody else.
+- id: evt:door_n
+  preset: door
+  source: door:n
+  title: A door with an ear on it
+  action: open
+  condition: {qbit: 150123}
+  locked_text: No handle and no keyhole. It listens to the levers, and to nobody else.
+- id: evt:dice
+  preset: script
+  source: deco:dice
+  title: The dice table
+  condition:
+    not: {qbit: 150138}
+  else_effects:
+  - {text: 'The table lies on its side. The dice are still rolling, and still coming up six.'}
+  question:
+    ask: Your bet?
+    answers: ['@', High, Low, '*Turn the table over']
+    wrong_text: Six. It is always six. Whichever you called, it was the other one.
+    message: 'Two dice, a cup, and a chalked line: high or low. The house has not lost since the camp was founded.'
+  effects:
+  - {qbit: 150138}
+  - {gold: 350}
+  - {text: 'Under the table: 350 gold, a spare pair of loaded dice, and the camp clerk''s missing spoon.'}
+- {id: 'evt:chest_dice', preset: chest, source: 'chest:dice', title: Chest}
+- {id: 'evt:shelf', preset: text, source: 'deco:shelf0', title: A shelf of other people, text: 'Every thing on the shelf has a label: found. The writing is the same, and so are the things: silver clasps
+    with the crest of Varn. The camp has been buying its own buttons back.', window: true}
+- {id: 'evt:chest_fence', preset: chest, source: 'chest:fence', title: Chest}
+- {id: 'evt:gsign', preset: text, source: 'plat:gsign', title: 'A lesson, nailed up', text: 'Lesson one: walk where others have walked. The boards are worn and the tiles are polished. The tiles are polished
+    because nobody who steps on them comes back. Lesson two is at the other end.', window: true}
+- id: evt:ring
+  preset: script
+  source: plat:bell0
+  sources: ['plat:bell1', 'plat:bell2', 'plat:bell3', 'plat:bell4']
+  trigger: step
+  condition:
+    not: {map_var: rung}
+  effects:
+  - set:
+      var: {map_var: rung}
+      value: 1
+  - {lua: evt.WakeGroup(14)}
+  - {text: 'A bell rings under your boot. In the alcove, chairs scrape.'}
+- {id: 'evt:gsign2', preset: text, source: 'plat:gsign2', title: Lesson two, text: 'Lesson two: if you are reading this, you did not need lesson one. If you rang the bell, turn round.', window: true}
+- id: evt:desk
+  preset: script
+  source: deco:desk
+  title: The guildmaster's desk
+  condition:
+    not: {map_var: desk_kept}
+  else_effects:
+  - &id001 {message: 'A letter, not sent: Kilburn. You were right to be angry and wrong about why. We did not run from the war. We ran from the oath. I have forty men here who would follow me anywhere,
+      and I cannot think of anywhere.'}
+  effects:
+  - set:
+      var: {map_var: desk_kept}
+      value: 1
+  - {give_item: 14136}
+  - *id001
+- {id: 'evt:sigil', preset: text, source: 'plat:sigil', title: The eye of the Guild, text: 'An eye with no lid. Under it, in small letters: It is not watching you. It is watching the one behind you.', window: true}
+- id: evt:scout_gone
+  preset: script
+  trigger: load
+  condition: {qbit: 150141}
+  effects:
+  - {hide_actors: 24}
+- id: evt:box_door
+  preset: door
+  source: door:box
+  title: A strongroom door
+  action: open
+  condition:
+    any:
+    - {item: 14114}
+    - {qbit: 150068}
+    - {map_var: box}
+  effects:
+  - {lua: evt.PlaySound(43044)}
+  - set:
+      var: {map_var: box}
+      value: 1
+  locked_text: The lock bears the Unsworn eye. It wants the guildmaster's key.
+- {id: 'evt:chest_strong_a', preset: chest, source: 'chest:strong_a', title: Chest}
+- {id: 'evt:chest_strong_b', preset: chest, source: 'chest:strong_b', title: Chest}
+- {id: 'evt:iou', preset: text, source: 'plat:iou', title: A box of papers, text: 'Forty slips, one from each man: I owe the Guild one good deed. None of them has been collected.', window: true}
+- id: evt:slab
+  preset: door
+  source: door:slab
+  title: A blank slab
+  action: open
+  question:
+    ask: Who do the Unsworn serve?
+    answers: ['@', The Guildmaster, Lord Ironfist, '*No one', Whoever pays]
+    wrong_text: The slab stays shut. In the den, a stone has the answer carved in it.
+    message: 'Cut into the slab, small and neat: WHO DO THE UNSWORN SERVE?'
+- {id: 'evt:bob', preset: text, source: 'plat:bob', title: A bundle of old clothes, text: 'A skeleton in a thief''s cloak, a note pinned to its chest: I followed the arrows. I did not read the stone. Bob.
+    A second hand has added: He was told. Everyone was told.', window: true}
+- {id: 'evt:names', preset: text, source: 'plat:names', title: The first oath, text: 'Eleven names, and one line under them: We will not say yes because we are afraid. It is the only oath the Guild ever
+    took. Somebody has tried to chisel it off, and given up, and signed.', window: true}
+- {id: 'evt:port_a', preset: text, source: 'plat:pa', title: 'A portrait: Tolly', text: 'Tolly, painted with a sly eye. Under it: It was Bram. I saw him.', window: true}
+- {id: 'evt:port_b', preset: text, source: 'plat:pb', title: 'A portrait: Bram', text: 'Bram the Quiet, painted with folded arms. Under it: It was not me.', window: true}
+- {id: 'evt:port_c', preset: text, source: 'plat:pc', title: 'A portrait: Wen', text: 'Sister Wen, painted with a stern mouth. Under it: It was not Bram.', window: true}
+- id: evt:board
+  preset: script
+  source: plat:board
+  title: The accusation board
+  condition:
+    not: {qbit: 150057}
+  else_effects:
+  - {text: 'One name is scratched deeper than the others: Bram.'}
+  question:
+    ask: Who was the thief?
+    answers: ['@', Tolly, '*Bram', Wen]
+    wrong_text: 'The board is silent. Look again: if Bram were innocent, two of them would be telling the truth.'
+    message: 'Scratched on the board: ONE OF THE THREE STOLE THE FIRST GOLD, AND EXACTLY ONE OF THEM TELLS THE TRUTH. NAME THE THIEF.'
+  opens: ['door:vault']
+  effects:
+  - {qbit: 150057}
+  - {text: 'A latch clicks. Somewhere to the west, a gate rises. Painted Bram looks, very slightly, ashamed.'}
+- id: evt:vault
+  preset: door
+  source: door:vault
+  title: A gate with three faces on it
+  action: open
+  condition: {qbit: 150057}
+  locked_text: Three faces are cut into the gate. One of them will not look at you.
+- id: evt:tr_a
+  preset: script
+  source: plat:tr_a
+  title: 'Pedestal: The Gilded Ring of Absolutely Nothing'
+  condition:
+    not: {qbit: 150056}
+  else_effects:
+  - {text: 'The pedestal is bare. Greed is for amateurs, and you took what you chose. (The other two were glass.)'}
+  effects:
+  - {lua: evt.PlaySound(43028)}
+  - {qbit: 150056}
+  - {hide: 'deco:orb_a'}
+  - {hide: 'deco:orb_b'}
+  - {hide: 'deco:orb_c'}
+  - {give_item: 14115}
+  - {text: 'You take the ring. It fits as if cut for your finger. It is, you are certain, the finest piece of nothing you have ever worn.'}
+- id: evt:tr_b
+  preset: script
+  source: plat:tr_b
+  title: 'Pedestal: The Cloak of Midnight and Moderate Drafts'
+  condition:
+    not: {qbit: 150056}
+  else_effects:
+  - {text: 'The pedestal is bare. Greed is for amateurs, and you took what you chose. (The other two were glass.)'}
+  effects:
+  - {lua: evt.PlaySound(43028)}
+  - {qbit: 150056}
+  - {hide: 'deco:orb_a'}
+  - {hide: 'deco:orb_b'}
+  - {hide: 'deco:orb_c'}
+  - {give_item: 14116}
+  - {text: 'You swing the cloak round your shoulders. Nothing about the room changes, but you feel several levels more dramatic.'}
+- id: evt:tr_c
+  preset: script
+  source: plat:tr_c
+  title: 'Pedestal: The Medallion of Having Done It'
+  condition:
+    not: {qbit: 150056}
+  else_effects:
+  - {text: 'The pedestal is bare. Greed is for amateurs, and you took what you chose. (The other two were glass.)'}
+  effects:
+  - {lua: evt.PlaySound(43028)}
+  - {qbit: 150056}
+  - {hide: 'deco:orb_a'}
+  - {hide: 'deco:orb_b'}
+  - {hide: 'deco:orb_c'}
+  - {give_item: 14117}
+  - {text: 'You pin the medallion on. It does not do anything. It does not need to. You did it, and now everyone will know.'}
+- id: evt:lamps_out
+  preset: script
+  trigger: load
+  condition: {qbit: 150144}
+  effects:
+  - {hide: 'deco:t_hall0'}
+  - {hide: 'deco:t_hall1'}
+  - {hide: 'deco:t_hall2'}
+  - {hide: 'deco:t_hall3'}
+  - {lights_off: 'light:l8'}
+- id: evt:lamps_on
+  preset: script
+  trigger: load
+  condition: {qbit: 150145}
+  effects:
+  - {show: 'deco:t_hall0'}
+  - {show: 'deco:t_hall1'}
+  - {show: 'deco:t_hall2'}
+  - {show: 'deco:t_hall3'}
+  - {lights_on: 'light:l8'}
+- id: evt:orbs_load
+  preset: script
+  trigger: load
+  condition: {qbit: 150056}
+  effects:
+  - {hide: 'deco:orb_a'}
+  - {hide: 'deco:orb_b'}
+  - {hide: 'deco:orb_c'}
+- id: evt:chute
+  preset: door
+  source: door:chute
+  title: Panelling
+  action: open
+  condition: {map_var: chute}
+  locked_text: Panelling. Now and then a coin rolls away behind it.
+- id: evt:crank
+  preset: script
+  source: sw:crank
+  title: A crank with a coin painted on it
+  condition:
+    not: {map_var: chute}
+  else_effects:
+  - {text: The way to the tables stands open. The house always wins; now you know how it carries.}
+  opens: ['door:chute']
+  effects:
+  - set:
+      var: {map_var: chute}
+      value: 1
+  - {text: 'Down the slope a panel slides up, right behind the dice table. So that is where the bets went.'}
+- id: evt:book
+  preset: door
+  source: door:book
+  title: A bookcase
+  action: open
+  condition: {map_var: book}
+  locked_text: 'The back of a bookcase. It has no handle on this side, and a note: if you can read this, you have already left.'
+- id: evt:case
+  preset: script
+  source: plat:case1
+  title: The guildmaster's books
+  condition:
+    not: {map_var: book}
+  else_effects:
+  - {text: 'Forty volumes on loyalty, uncut, and one much thumbed book on doors.'}
+  opens: ['door:book']
+  effects:
+  - set:
+      var: {map_var: book}
+      value: 1
+  - {text: 'One spine will not come out. You pull harder, and the bookcase on the east wall slides aside. No leader of deserters sits in a room with one door.'}

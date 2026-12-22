@@ -1,0 +1,15 @@
+# Additions to Castle Ironfist (outd3.odm): the rune stone beside the Seer's house that leads to Pillar Pass.
+- id: time_knot
+  add: entrance
+  decoration: rock65
+  at:
+  - -4100
+  - 19980
+  hint: 'A rune stone: the air around it glimmers faintly'
+  to:
+    map: pillarpass.odm
+    at:
+    - 0
+    - 17920
+    - 2880
+    facing: 270

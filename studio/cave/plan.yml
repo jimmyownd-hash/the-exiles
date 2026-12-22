@@ -1,0 +1,260 @@
+format: 0
+level: L2
+pitch: "A natural cave in the foothills. Bats hang in the mouth. A web-hung throat winds down to a hall where spiders nest among the bones of an earlier scout. North of the hall the stolen grain lies heaped; east a tunnel drops to the lair of the Spider Mother. A crack in the hall's south wall hides a nook."
+purpose: "The starting area's dungeon: fetch the sealed grain sack, with a boss for those who go on."
+mood: "Rough rock, cobwebs, faint light from the mouth, the dark below."
+spaces:
+  - id: room:descent
+    name: The descent
+    kind: corridor
+    size: S
+    floor: -256
+    clear_height: 288
+    purpose: A steep tunnel down to the lair.
+    population:
+      - {slot: 1, groups: 2, strength: light}
+  - id: room:gallery
+    name: The north gallery
+    kind: room
+    size: M
+    floor: -96
+    clear_height: 352
+    purpose: A broad cave with a ledge and the scout pack.
+  - id: room:gallery_down
+    name: The shaft down to the hall
+    kind: corridor
+    size: S
+    floor: -96
+    clear_height: 128
+    purpose: A steep shortcut down to the hall.
+  - id: room:gallery_way
+    name: The high passage
+    kind: corridor
+    size: S
+    floor: -32
+    clear_height: 224
+    purpose: East above the hall.
+  - id: room:grotto
+    name: The mushroom grotto
+    kind: room
+    size: M
+    floor: -96
+    clear_height: 320
+    purpose: "Damp, a dark pool, glowing fungus."
+  - id: room:grotto_east
+    name: The cellar passage
+    kind: corridor
+    size: S
+    floor: -96
+    clear_height: 160
+    purpose: A back way into the grain store.
+  - id: room:grotto_way
+    name: The mushroom passage
+    kind: corridor
+    size: S
+    floor: 0
+    clear_height: 256
+    purpose: South from the mouth.
+  - id: room:hall
+    name: The web hall
+    kind: room
+    size: L
+    floor: -256
+    clear_height: 448
+    purpose: "The hub: spiders, snakes, a dead scout."
+    population:
+      - {slot: 3, groups: 3, strength: pack}
+      - {slot: 2, groups: 2, strength: light}
+  - id: room:lair
+    name: The Spider Mother's lair
+    kind: room
+    size: L
+    floor: -640
+    clear_height: 704
+    purpose: The boss and her hoard.
+    population:
+      - {slot: 3, groups: 2, strength: pack}
+      - {slot: 2, groups: 2, strength: light}
+    treasure:
+      - {kind: chest, count: 1, tier: 2}
+  - id: room:mouth
+    name: The mouth
+    kind: room
+    size: M
+    floor: 0
+    clear_height: 416
+    purpose: Arrival and exit. Bats.
+    population:
+      - {slot: 1, groups: 2, strength: light}
+  - id: room:nest
+    name: The nursery
+    kind: room
+    size: M
+    floor: -240
+    clear_height: 256
+    purpose: Egg sacs and a pillar of web.
+  - id: room:nest_down
+    name: The slick way down
+    kind: corridor
+    size: S
+    floor: -240
+    clear_height: 16
+    purpose: A wet steep tunnel into the lair from the north.
+  - id: room:nest_way
+    name: The web tunnel
+    kind: corridor
+    size: S
+    floor: -256
+    clear_height: 0
+    purpose: Webs from the hall to the nursery.
+  - id: room:nook
+    name: The hidden nook
+    kind: room
+    size: S
+    floor: -256
+    clear_height: 256
+    purpose: "Behind a hidden door: an earlier traveller's cache."
+    treasure:
+      - {kind: chest, count: 1, tier: 2}
+  - id: room:roost
+    name: The bat roost
+    kind: room
+    size: M
+    floor: -32
+    clear_height: 480
+    purpose: Bats by the hundred.
+  - id: room:roost_way
+    name: The roost passage
+    kind: corridor
+    size: S
+    floor: 0
+    clear_height: 256
+    purpose: North from the mouth.
+  - id: room:store
+    name: The grain store
+    kind: room
+    size: M
+    floor: -160
+    clear_height: 384
+    purpose: "The stolen grain: the quest's goal."
+    population:
+      - {slot: 3, groups: 1, strength: pack}
+      - {slot: 2, groups: 1, strength: light}
+    treasure:
+      - {kind: floor_item, count: 1, tier: 1}
+  - id: room:store_way
+    name: The store passage
+    kind: corridor
+    size: S
+    floor: -256
+    clear_height: 288
+    purpose: Up to the grain store.
+  - id: room:throat
+    name: The throat
+    kind: corridor
+    size: S
+    floor: 0
+    clear_height: 288
+    purpose: "A winding tunnel down, hung with webs."
+links:
+  - id: link:descent_lair
+    from: room:descent
+    to: room:lair
+    kind: open
+  - id: link:gallery_down_hall
+    from: room:gallery_down
+    to: room:hall
+    kind: open
+  - id: link:gallery_gallery_down
+    from: room:gallery
+    to: room:gallery_down
+    kind: open
+  - id: link:gallery_way_gallery
+    from: room:gallery_way
+    to: room:gallery
+    kind: open
+  - id: link:grotto_east_store
+    from: room:grotto_east
+    to: room:store
+    kind: open
+  - id: link:grotto_grotto_east
+    from: room:grotto
+    to: room:grotto_east
+    kind: open
+  - id: link:grotto_way_grotto
+    from: room:grotto_way
+    to: room:grotto
+    kind: open
+  - id: link:hall_descent
+    from: room:hall
+    to: room:descent
+    kind: open
+  - id: link:hall_nest_way
+    from: room:hall
+    to: room:nest_way
+    kind: open
+  - id: link:hall_nook
+    from: room:hall
+    to: room:nook
+    kind: secret_door
+  - id: link:hall_store_way
+    from: room:hall
+    to: room:store_way
+    kind: open
+  - id: link:mouth_grotto_way
+    from: room:mouth
+    to: room:grotto_way
+    kind: open
+  - id: link:mouth_roost_way
+    from: room:mouth
+    to: room:roost_way
+    kind: open
+  - id: link:mouth_throat
+    from: room:mouth
+    to: room:throat
+    kind: open
+  - id: link:nest_down_lair
+    from: room:nest_down
+    to: room:lair
+    kind: open
+  - id: link:nest_nest_down
+    from: room:nest
+    to: room:nest_down
+    kind: open
+  - id: link:nest_way_nest
+    from: room:nest_way
+    to: room:nest
+    kind: open
+  - id: link:roost_gallery_way
+    from: room:roost
+    to: room:gallery_way
+    kind: open
+  - id: link:roost_way_roost
+    from: room:roost_way
+    to: room:roost
+    kind: open
+  - id: link:store_way_store
+    from: room:store_way
+    to: room:store
+    kind: open
+  - id: link:throat_hall
+    from: room:throat
+    to: room:hall
+    kind: open
+entrances:
+  - id: entrance:mouth
+    space: room:mouth
+    kind: both
+    neighbour: exit:pass
+    facing: e
+critical_path: [room:mouth, room:throat, room:hall, room:store_way, room:store]
+goals:
+  - id: goal:grain
+    space: room:store
+    kind: use
+    what: Take the sealed grain sack.
+totals:
+  chests: 4
+  doors: 1
+  rooms: 19
+  spawn_points: 30

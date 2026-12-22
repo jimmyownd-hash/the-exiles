@@ -1,0 +1,28 @@
+# DRAFT play-through for the game's headless runner, written in the form of Bloodmoon Isle's tests/bloodmoon_isle.yml.
+# The step names are copied from that file; check them against the release before the first run:
+#   ./build/game/openyamm --headless-run-scenario tests/the_exiles.yml --scenario-no-color
+id: mods.the_exiles.round_trip
+title: "The Exiles: arrive in Pillar Pass, enter the Foothill Cave, come back out"
+world: mm6
+mode: faithful
+tags: [mods, travel]
+mods:
+  fixture: ../out/mods
+steps:
+  - new_game_flow: {start_map: pillarpass.odm}
+  - setup_shortcut: {kind: immortal, value: true}
+  - console: {line: mods, expect_contains: "the_exiles"}
+  # In front of the cave mouth (the cave's exit arrival), then into the cave.
+  - play_lua: {source: "evt.MoveToMap(12032, -10240, 640, 1024, 0, 0, 0, 0, '')"}
+  - advance_runtime: {seconds: 0.5}
+  - play_lua: {source: "click(59)"}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {kind: map_transition_confirm, action_id: 0}
+  - advance_runtime: {seconds: 1, follow_map_move: true}
+  - assert: {map: foothillcave.blv, party_position: {x: 192, y: 0, radius: 160}}
+  # Out again by the exit in the mouth (event 1 of the cave).
+  - execute_event: {id: 1}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {kind: map_transition_confirm, action_id: 0}
+  - advance_runtime: {seconds: 1, follow_map_move: true}
+  - assert: {map: pillarpass.odm, party_position: {x: 12032, y: -10240, radius: 200}}

@@ -1,0 +1,4 @@
+# The sky theme of the mod's outdoor map (format of Bloodmoon Isle's rendering/sky.yml).
+version: 1
+maps:
+  pillarpass.odm: arid

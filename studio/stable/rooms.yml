@@ -1,0 +1,1122 @@
+format: 0
+themes:
+- id: theme:stable
+  wall:
+    texture: D8wlC
+    size: [128, 256]
+  floor:
+    texture: D8florE
+    size: [128, 128]
+  ceiling:
+    texture: bmplnk
+    size: [256, 256]
+- id: theme:rock
+  wall:
+    texture: gset07
+    size: [256, 256]
+  floor:
+    texture: D8florF
+    size: [128, 128]
+  ceiling:
+    texture: gset07
+    size: [256, 256]
+- id: theme:stall
+  wall:
+    texture: CedVWal1
+    size: [128, 128]
+  floor:
+    texture: T3OOR1
+    size: [128, 128]
+  ceiling:
+    texture: bmplnk
+    size: [256, 256]
+- id: theme:look3
+  wall:
+    texture: tav128wl
+    size: [128, 256]
+  floor:
+    texture: d8florc
+    size: [128, 128]
+  ceiling:
+    texture: dkwbwl
+    size: [256, 256]
+  bands:
+  - height: 16
+    surface:
+      texture: bemdk2
+      size: [128, 16]
+  - height: 80
+    surface:
+      texture: bemhwal1
+      size: [256, 64]
+  - height: 92
+    surface:
+      texture: bemh16c
+      size: [256, 12]
+  reveal:
+    texture: bmplnk
+    size: [256, 256]
+- id: theme:look4
+  wall:
+    texture: px1ctr
+    size: [128, 240]
+  floor:
+    texture: t4f1
+    size: [128, 128]
+  ceiling:
+    texture: bmplnk
+    size: [256, 256]
+  reveal:
+    texture: bmplnk
+    size: [256, 256]
+- id: theme:look5
+  wall:
+    texture: vh3ctr
+    size: [128, 256]
+  floor:
+    texture: t4f1
+    size: [128, 128]
+  ceiling:
+    texture: bmplnk
+    size: [256, 256]
+  reveal:
+    texture: bmplnk
+    size: [256, 256]
+- id: theme:look6
+  wall:
+    texture: d8wldtrm
+    size: [256, 64]
+  floor:
+    texture: d8florf
+    size: [128, 128]
+  ceiling:
+    texture: dkwbwl
+    size: [256, 256]
+  bands:
+  - height: 224
+    surface:
+      texture: d8wlc
+      size: [128, 224]
+  reveal:
+    texture: bmplnk
+    size: [256, 256]
+- id: theme:look7
+  wall:
+    texture: dkwbwl
+    size: [192, 192]
+  floor:
+    texture: straw
+    size: [256, 256]
+  ceiling:
+    texture: bmplnk
+    size: [256, 256]
+  bands:
+  - height: 20
+    surface:
+      texture: bemdk2
+      size: [128, 16]
+  - height: 120
+    surface:
+      texture: dkwbwl
+      size: [192, 192]
+  - height: 132
+    surface:
+      texture: bemh16c
+      size: [256, 12]
+- id: theme:look8
+  wall:
+    texture: gset07
+    size: [256, 256]
+  floor:
+    texture: d8florf
+    size: [128, 128]
+  ceiling:
+    texture: gset07
+    size: [256, 256]
+- id: theme:look9
+  wall:
+    texture: t3dwal1
+    size: [256, 256]
+  floor:
+    texture: t3oor3
+    size: [128, 128]
+  ceiling:
+    texture: d3ll6
+    size: [256, 256]
+- id: theme:look10
+  wall:
+    texture: d3dwal1
+    size: [256, 256]
+  floor:
+    texture: t3oor3
+    size: [128, 128]
+  ceiling:
+    texture: d3ll6
+    size: [256, 256]
+defaults: {theme: 'theme:stable', ambient: 12}
+rooms:
+- id: room:mouth
+  name: The mouth
+  outline:
+  - [-184, -416]
+  - [184, -416]
+  - [448, -168]
+  - [448, 168]
+  - [184, 416]
+  - [-184, 416]
+  - [-448, 168]
+  - [-448, -168]
+  floor: 0
+  ceiling: 320
+  theme: theme:look8
+  ambient: 20
+- id: room:way_in
+  name: The bridle path
+  path:
+  - [-480, 0, 0]
+  - [-896, 0, -64]
+  width: 256
+  floor: 0
+  ceiling: 256
+  theme: theme:look8
+- id: room:muster
+  name: The muster hall
+  outline:
+  - [-1920, -640]
+  - [-1088, -640]
+  - [-928, -480]
+  - [-928, 480]
+  - [-1088, 640]
+  - [-1920, 640]
+  - [-2080, 480]
+  - [-2080, -480]
+  floor: -64
+  ceiling: 320
+  theme: theme:look3
+  ambient: 16
+  pillars:
+  - outline:
+    - [-1792, -352]
+    - [-1728, -352]
+    - [-1728, -288]
+    - [-1792, -288]
+    surface:
+      texture: tav128wl
+      size: [128, 256]
+  - outline:
+    - [-1792, 288]
+    - [-1728, 288]
+    - [-1728, 352]
+    - [-1792, 352]
+    surface:
+      texture: tav128wl
+      size: [128, 256]
+  - outline:
+    - [-1280, -352]
+    - [-1216, -352]
+    - [-1216, -288]
+    - [-1280, -288]
+    surface:
+      texture: tav128wl
+      size: [128, 256]
+  - outline:
+    - [-1280, 288]
+    - [-1216, 288]
+    - [-1216, 352]
+    - [-1280, 352]
+    surface:
+      texture: tav128wl
+      size: [128, 256]
+  platforms:
+  - id: plat:log_0
+    at: [-1152, 448]
+    size: [56, 40]
+    rise: 28
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  - id: plat:log_1
+    at: [-1000, 296]
+    size: [56, 40]
+    rise: 28
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  - id: plat:log_2
+    at: [-1136, 352]
+    size: [56, 40]
+    rise: 28
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  - id: plat:straw_0
+    at: [-1984, 288]
+    size: [144, 224]
+    rise: 4
+    solid: false
+    surface:
+      texture: straw
+      size: [256, 256]
+  - id: plat:straw_1
+    at: [-1984, -304]
+    size: [144, 224]
+    rise: 4
+    solid: false
+    surface:
+      texture: straw
+      size: [256, 256]
+  - id: plat:straw_2
+    at: [-1040, -400]
+    size: [160, 128]
+    rise: 4
+    solid: false
+    surface:
+      texture: straw
+      size: [256, 256]
+  - id: plat:trough
+    at: [-1776, -600]
+    size: [128, 64]
+    rise: 40
+    surface:
+      texture: D8wlC
+      size: [128, 256]
+    visible: false
+  - id: plat:blk_hay2
+    at: [-1980, 300]
+    size: [110, 90]
+    rise: 50
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  beams:
+  - path:
+    - [-1792, -639]
+    - [-1792, 639]
+    width: 28
+    depth: 28
+    bottom: 292
+    surface:
+      texture: bmplnk
+      size: &id001 [256, 256]
+  - path:
+    - [-1504, -639]
+    - [-1504, 639]
+    width: 28
+    depth: 28
+    bottom: 292
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-1216, -639]
+    - [-1216, 639]
+    width: 28
+    depth: 28
+    bottom: 292
+    surface:
+      texture: bmplnk
+      size: *id001
+- id: room:bunks
+  name: The bunk room
+  outline:
+  - [-1824, -1376]
+  - [-1184, -1376]
+  - [-1184, -672]
+  - [-1824, -672]
+  floor: -64
+  ceiling: 176
+  theme: theme:look4
+  platforms:
+  - id: plat:bunk_0
+    at: [-1744, -1280]
+    size: [96, 160]
+    rise: 36
+    surface:
+      texture: bedside
+      size: [64, 32]
+    top_surface:
+      texture: bedtop
+      size: [64, 128]
+    visible: false
+  - id: plat:bunk_1
+    at: [-1504, -1280]
+    size: [96, 160]
+    rise: 36
+    surface:
+      texture: bedside
+      size: [64, 32]
+    top_surface:
+      texture: bedtop
+      size: [64, 128]
+    visible: false
+  - id: plat:bunk_2
+    at: [-1264, -1280]
+    size: [96, 160]
+    rise: 36
+    surface:
+      texture: bedside
+      size: [64, 32]
+    top_surface:
+      texture: bedtop
+      size: [64, 128]
+    visible: false
+  - id: plat:bunk_3
+    at: [-1744, -832]
+    size: [96, 160]
+    rise: 36
+    surface:
+      texture: bedside
+      size: [64, 32]
+    top_surface:
+      texture: bedtop
+      size: [64, 128]
+    visible: false
+  - id: plat:bunk_4
+    at: [-1264, -832]
+    size: [96, 160]
+    rise: 36
+    surface:
+      texture: bedside
+      size: [64, 32]
+    top_surface:
+      texture: bedtop
+      size: [64, 128]
+    visible: false
+  - id: plat:desk
+    at: [-1264, -1056]
+    size: [64, 96]
+    rise: 44
+    surface:
+      texture: deskside
+      size: [64, 64]
+    top_surface:
+      texture: desktop
+      size: [64, 64]
+    visible: false
+  beams:
+  - path:
+    - [-1823, -1200]
+    - [-1185, -1200]
+    width: 20
+    depth: 20
+    bottom: 156
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-1823, -1024]
+    - [-1185, -1024]
+    width: 20
+    depth: 20
+    bottom: 156
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-1823, -848]
+    - [-1185, -848]
+    width: 20
+    depth: 20
+    bottom: 156
+    surface:
+      texture: bmplnk
+      size: *id001
+- id: room:tack
+  name: The tack room
+  outline:
+  - [-1824, 672]
+  - [-1184, 672]
+  - [-1184, 1184]
+  - [-1824, 1184]
+  floor: -64
+  ceiling: 192
+  theme: theme:look5
+  platforms:
+  - id: plat:rack
+    at: [-1792, 928]
+    size: [48, 320]
+    rise: 64
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:hay_t
+    at: [-1290, 1080]
+    size: [176, 160]
+    rise: 4
+    solid: false
+    surface:
+      texture: straw
+      size: [256, 256]
+  beams:
+  - path:
+    - [-1823, 843]
+    - [-1185, 843]
+    width: 20
+    depth: 20
+    bottom: 172
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-1823, 1013]
+    - [-1185, 1013]
+    width: 20
+    depth: 20
+    bottom: 172
+    surface:
+      texture: bmplnk
+      size: *id001
+- id: room:long
+  name: The long stable
+  outline:
+  - [-4640, -192]
+  - [-2112, -192]
+  - [-2112, 192]
+  - [-4640, 192]
+  floor: -64
+  ceiling: 224
+  theme: theme:look6
+  platforms:
+  - id: plat:post
+    at: [-2240, -128]
+    size: [32, 32]
+    rise: 96
+    surface:
+      texture: CedVWal1
+      size: [128, 128]
+    visible: false
+  beams:
+  - path:
+    - [-4324, -191]
+    - [-4324, 191]
+    width: 24
+    depth: 24
+    bottom: 200
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-4008, -191]
+    - [-4008, 191]
+    width: 24
+    depth: 24
+    bottom: 200
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-3692, -191]
+    - [-3692, 191]
+    width: 24
+    depth: 24
+    bottom: 200
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-3376, -191]
+    - [-3376, 191]
+    width: 24
+    depth: 24
+    bottom: 200
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-3060, -191]
+    - [-3060, 191]
+    width: 24
+    depth: 24
+    bottom: 200
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-2744, -191]
+    - [-2744, 191]
+    width: 24
+    depth: 24
+    bottom: 200
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-2428, -191]
+    - [-2428, 191]
+    width: 24
+    depth: 24
+    bottom: 200
+    surface:
+      texture: bmplnk
+      size: *id001
+- id: room:st_n1
+  name: A stall
+  outline:
+  - [-2608, 224]
+  - [-2256, 224]
+  - [-2256, 544]
+  - [-2608, 544]
+  floor: -64
+  ceiling: 152
+  theme: theme:look7
+  platforms:
+  - id: plat:bed_n1
+    at: [-2456, 416]
+    size: [256, 208]
+    rise: 4
+    solid: false
+    surface:
+      texture: straw
+      size: [256, 256]
+  - id: plat:m_n1
+    at: [-2296, 500]
+    size: [64, 64]
+    rise: 48
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:k_ash
+    at: [-2592, 256]
+    size: [24, 24]
+    rise: 80
+    surface:
+      texture: CedVWal1
+      size: [128, 128]
+- id: room:st_s1
+  name: A stall
+  outline:
+  - [-2608, -544]
+  - [-2256, -544]
+  - [-2256, -224]
+  - [-2608, -224]
+  floor: -64
+  ceiling: 152
+  theme: theme:look7
+  platforms:
+  - id: plat:bed_s1
+    at: [-2456, -416]
+    size: [256, 208]
+    rise: 4
+    solid: false
+    surface:
+      texture: straw
+      size: [256, 256]
+  - id: plat:m_s1
+    at: [-2296, -500]
+    size: [64, 64]
+    rise: 48
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:k_bramble
+    at: [-2584, -500]
+    size: [48, 32]
+    rise: 40
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+- id: room:st_n2
+  name: A stall
+  outline:
+  - [-3216, 224]
+  - [-2864, 224]
+  - [-2864, 544]
+  - [-3216, 544]
+  floor: -64
+  ceiling: 152
+  theme: theme:look7
+  platforms:
+  - id: plat:bed_n2
+    at: [-3064, 416]
+    size: [256, 208]
+    rise: 4
+    solid: false
+    surface:
+      texture: straw
+      size: [256, 256]
+  - id: plat:m_n2
+    at: [-2904, 500]
+    size: [64, 64]
+    rise: 48
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:k_goose
+    at: [-3176, 280]
+    size: [40, 40]
+    rise: 24
+    surface:
+      texture: straw
+      size: [128, 128]
+- id: room:st_s2
+  name: A stall
+  outline:
+  - [-3216, -544]
+  - [-2864, -544]
+  - [-2864, -224]
+  - [-3216, -224]
+  floor: -64
+  ceiling: 152
+  theme: theme:look7
+  platforms:
+  - id: plat:bed_s2
+    at: [-3064, -416]
+    size: [256, 208]
+    rise: 4
+    solid: false
+    surface:
+      texture: straw
+      size: [256, 256]
+  - id: plat:m_s2
+    at: [-2904, -500]
+    size: [64, 64]
+    rise: 48
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:k_ladle
+    at: [-3176, -280]
+    size: [48, 32]
+    rise: 44
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+- id: room:st_n3
+  name: A stall
+  outline:
+  - [-3824, 224]
+  - [-3472, 224]
+  - [-3472, 544]
+  - [-3824, 544]
+  floor: -64
+  ceiling: 152
+  theme: theme:look7
+  platforms:
+  - id: plat:bed_n3
+    at: [-3672, 416]
+    size: [256, 208]
+    rise: 4
+    solid: false
+    surface:
+      texture: straw
+      size: [256, 256]
+  - id: plat:m_n3
+    at: [-3512, 500]
+    size: [64, 64]
+    rise: 48
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+- id: room:st_s3
+  name: A stall
+  outline:
+  - [-3824, -544]
+  - [-3472, -544]
+  - [-3472, -224]
+  - [-3824, -224]
+  floor: -64
+  ceiling: 152
+  theme: theme:look7
+  platforms:
+  - id: plat:bed_s3
+    at: [-3672, -416]
+    size: [256, 208]
+    rise: 4
+    solid: false
+    surface:
+      texture: straw
+      size: [256, 256]
+  - id: plat:m_s3
+    at: [-3512, -500]
+    size: [64, 64]
+    rise: 48
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:k_gold
+    at: [-3784, -280]
+    size: [40, 32]
+    rise: 36
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+- id: room:st_n4
+  name: A stall
+  outline:
+  - [-4432, 224]
+  - [-4080, 224]
+  - [-4080, 544]
+  - [-4432, 544]
+  floor: -64
+  ceiling: 152
+  theme: theme:look7
+  platforms:
+  - id: plat:bed_n4
+    at: [-4280, 416]
+    size: [256, 208]
+    rise: 4
+    solid: false
+    surface:
+      texture: straw
+      size: [256, 256]
+- id: room:st_s4
+  name: A stall
+  outline:
+  - [-4432, -544]
+  - [-4080, -544]
+  - [-4080, -224]
+  - [-4432, -224]
+  floor: -64
+  ceiling: 152
+  theme: theme:look7
+  platforms:
+  - id: plat:bed_s4
+    at: [-4280, -416]
+    size: [256, 208]
+    rise: 4
+    solid: false
+    surface:
+      texture: straw
+      size: [256, 256]
+  - id: plat:m_s4
+    at: [-4120, -500]
+    size: [64, 64]
+    rise: 48
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:k_brush
+    at: [-4120, -270]
+    size: [48, 32]
+    rise: 44
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+- id: room:tilt
+  name: The tilting yard
+  outline:
+  - [-3104, 1312]
+  - [-1184, 1312]
+  - [-1184, 2016]
+  - [-3104, 2016]
+  floor: -64
+  ceiling: 352
+  theme: theme:look3
+  ambient: 18
+  platforms:
+  - id: plat:p_walk
+    at: [-1504, 1824]
+    size: [128, 128]
+    rise: 8
+    surface:
+      texture: D7flor1
+      size: [128, 128]
+  - id: plat:t_walk
+    at: [-1400, 1864]
+    size: [24, 24]
+    rise: 72
+    surface:
+      texture: CedVWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:p_trot
+    at: [-2688, 1472]
+    size: [128, 128]
+    rise: 8
+    surface:
+      texture: D7flor1
+      size: [128, 128]
+  - id: plat:t_trot
+    at: [-2584, 1512]
+    size: [24, 24]
+    rise: 72
+    surface:
+      texture: CedVWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:p_canter
+    at: [-1952, 1472]
+    size: [128, 128]
+    rise: 8
+    surface:
+      texture: D7flor1
+      size: [128, 128]
+  - id: plat:t_canter
+    at: [-1848, 1512]
+    size: [24, 24]
+    rise: 72
+    surface:
+      texture: CedVWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:p_charge
+    at: [-2816, 1856]
+    size: [128, 128]
+    rise: 8
+    surface:
+      texture: D7flor1
+      size: [128, 128]
+  - id: plat:t_charge
+    at: [-2712, 1896]
+    size: [24, 24]
+    rise: 72
+    surface:
+      texture: CedVWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:quintain
+    at: [-2144, 1664]
+    size: [48, 48]
+    rise: 144
+    surface:
+      texture: CedVWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:blk_hay0
+    at: [-3000, 1420]
+    size: [110, 90]
+    rise: 50
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  beams:
+  - path:
+    - [-2864, 1313]
+    - [-2864, 2015]
+    width: 28
+    depth: 32
+    bottom: 320
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-2624, 1313]
+    - [-2624, 2015]
+    width: 28
+    depth: 32
+    bottom: 320
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-2384, 1313]
+    - [-2384, 2015]
+    width: 28
+    depth: 32
+    bottom: 320
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-2144, 1313]
+    - [-2144, 2015]
+    width: 28
+    depth: 32
+    bottom: 320
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-1904, 1313]
+    - [-1904, 2015]
+    width: 28
+    depth: 32
+    bottom: 320
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-1664, 1313]
+    - [-1664, 2015]
+    width: 28
+    depth: 32
+    bottom: 320
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-1424, 1313]
+    - [-1424, 2015]
+    width: 28
+    depth: 32
+    bottom: 320
+    surface:
+      texture: bmplnk
+      size: *id001
+- id: room:armory
+  name: The armoury
+  outline:
+  - [-3712, 1440]
+  - [-3136, 1440]
+  - [-3136, 1888]
+  - [-3712, 1888]
+  floor: -64
+  ceiling: 160
+  theme: theme:look3
+  beams:
+  - path:
+    - [-3520, 1441]
+    - [-3520, 1887]
+    width: 20
+    depth: 20
+    bottom: 140
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-3328, 1441]
+    - [-3328, 1887]
+    width: 20
+    depth: 20
+    bottom: 140
+    surface:
+      texture: bmplnk
+      size: *id001
+- id: room:slide
+  name: The way they dragged them
+  path:
+  - [-4256, 576, -64]
+  - [-4256, 1024, -192]
+  - [-4800, 1472, -352]
+  - [-5376, 1472, -448]
+  width: 256
+  floor: -64
+  ceiling: 176
+  theme: theme:look9
+- id: room:lair
+  name: The wyrm's larder
+  outline:
+  - [-6880, 480]
+  - [-6176, 384]
+  - [-5600, 704]
+  - [-5408, 1200]
+  - [-5408, 1760]
+  - [-5728, 2240]
+  - [-6240, 2432]
+  - [-6496, 2432]
+  - [-7040, 2176]
+  - [-7264, 1568]
+  - [-7200, 896]
+  floor: -448
+  ceiling: 352
+  theme: theme:look10
+  ambient: 14
+  rough: {depth: 24, step: 160}
+  pillars:
+  - outline:
+    - [-6240, 1040]
+    - [-6048, 1024]
+    - [-6016, 1200]
+    - [-6176, 1264]
+  - outline:
+    - [-6560, 1760]
+    - [-6400, 1712]
+    - [-6336, 1872]
+    - [-6512, 1936]
+  levels:
+  - id: level:shelf
+    outline:
+    - [-7136, 960]
+    - [-6784, 896]
+    - [-6784, 1280]
+    - [-6880, 1536]
+    - [-7168, 1504]
+    floor: -320
+    notes: The wyrm's shelf.
+  flights:
+  - from: [-6480, 1216]
+    to: [-6784, 1216]
+    width: 192
+  platforms:
+  - id: plat:hoard
+    at: [-7024, 1376]
+    size: [96, 64]
+    rise: 40
+    surface:
+      texture: gset07
+      size: [256, 256]
+    visible: false
+- id: room:chimney
+  name: The chimney path
+  path:
+  - [-6368, 2464, -448]
+  - [-6368, 2880, -320]
+  - [-5760, 3200, -160]
+  - [-5120, 3200, 0]
+  width: 224
+  floor: -448
+  ceiling: -208
+  theme: theme:look9
+- id: room:crown
+  name: Under the ring of stones
+  outline:
+  - [-4864, 2880]
+  - [-4544, 2880]
+  - [-4320, 3072]
+  - [-4320, 3328]
+  - [-4544, 3520]
+  - [-4864, 3520]
+  - [-5088, 3328]
+  - [-5088, 3072]
+  floor: 0
+  ceiling: 256
+  theme: theme:look8
+  ambient: 22
+- id: room:loft
+  name: The hay road
+  path:
+  - [-3648, 576, -64]
+  - [-3648, 960, -64]
+  - [-3520, 1180, -64]
+  - [-3520, 1408, -64]
+  width: 160
+  floor: -64
+  ceiling: 136
+  theme: theme:look7
+- id: room:gap
+  name: The way Bramble took
+  path:
+  - [-2432, -576, -64]
+  - [-2432, -1024, -64]
+  - [-1856, -1024, -64]
+  width: 128
+  floor: -64
+  ceiling: 136
+  theme: theme:look7
+openings:
+- {id: 'open:mouth_way_in', from: 'room:mouth', to: 'room:way_in', width: full, height: full}
+- {id: 'open:way_in_muster', from: 'room:way_in', to: 'room:muster', width: full, height: 224}
+- {id: 'open:muster_bunks', from: 'room:muster', to: 'room:bunks', width: 160, height: 200}
+- {id: 'open:muster_tack', from: 'room:muster', to: 'room:tack', width: 160, height: 200}
+- {id: 'open:muster_long', from: 'room:muster', to: 'room:long', width: 288, height: 176, shape: arch, apex: 256}
+- {id: 'open:long_st_n1', from: 'room:long', to: 'room:st_n1', width: 224, height: 200}
+- {id: 'open:long_st_s1', from: 'room:long', to: 'room:st_s1', width: 224, height: 200}
+- {id: 'open:long_st_n2', from: 'room:long', to: 'room:st_n2', width: 224, height: 200}
+- {id: 'open:long_st_s2', from: 'room:long', to: 'room:st_s2', width: 224, height: 200}
+- {id: 'open:long_st_n3', from: 'room:long', to: 'room:st_n3', width: 224, height: 200}
+- {id: 'open:long_st_s3', from: 'room:long', to: 'room:st_s3', width: 224, height: 200}
+- {id: 'open:long_st_n4', from: 'room:long', to: 'room:st_n4', width: 224, height: 200}
+- {id: 'open:long_st_s4', from: 'room:long', to: 'room:st_s4', width: 224, height: 200}
+- {id: 'open:tack_tilt', from: 'room:tack', to: 'room:tilt', width: 192, height: 200}
+- {id: 'open:tilt_armory', from: 'room:tilt', to: 'room:armory', width: 160, height: 200}
+- {id: 'open:st_n4_slide', from: 'room:st_n4', to: 'room:slide', width: 160, height: 200}
+- {id: 'open:slide_lair', from: 'room:slide', to: 'room:lair', width: full, height: full}
+- {id: 'open:lair_chimney', from: 'room:lair', to: 'room:chimney', width: full, height: full}
+- {id: 'open:chimney_crown', from: 'room:chimney', to: 'room:crown', width: full, height: full}
+- {id: 'open:armory_loft', from: 'room:armory', to: 'room:loft', width: full, height: 200}
+- {id: 'open:st_n3_loft', from: 'room:st_n3', to: 'room:loft', width: full, height: 200}
+- {id: 'open:st_s1_gap', from: 'room:st_s1', to: 'room:gap', width: full, height: 200}
+- {id: 'open:gap_bunks', from: 'room:gap', to: 'room:bunks', width: full, height: 200}

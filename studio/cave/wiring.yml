@@ -1,0 +1,86 @@
+format: 0
+events:
+  - id: evt:banner
+    preset: script
+    source: plat:banner
+    title: A torn banner caught on the rocks
+    condition: {all: [{qbit: 150080}, {not: {qbit: 150097}}]}
+    locked_text: Torn cloth caught on the rocks.
+    effects:
+      - lua: evt.GiveItem(14107)
+      - qbit: 150097
+    text: A white wolf on a torn banner. You roll it up and take it.
+    notes: "Sir Kilburn's banner quest (QBit 150080 taken; 150097 = found)."
+  - id: evt:cache
+    preset: chest
+    source: chest:cache
+    title: Chest
+  - id: evt:crate_a
+    preset: script
+    source: plat:crate_a
+    title: Crate
+    once: true
+    effects:
+      - add:
+          var: Food
+          value: 2
+    text: You find some grain that the spiders have not spoiled.
+  - id: evt:crate_b
+    preset: script
+    source: plat:crate_b
+    title: Crate
+    once: true
+    effects:
+      - add:
+          var: Food
+          value: 1
+    text: You find some grain that the spiders have not spoiled.
+  - id: evt:eggs
+    preset: chest
+    source: chest:eggs
+    title: Chest
+  - id: evt:exit
+    preset: exit
+    source: exit:mouth
+    title: Leave the cave
+  - id: evt:grain
+    preset: script
+    source: plat:grain
+    title: Crate with the lord's seal
+    condition: {all: [{qbit: 150003}, {not: {qbit: 150004}}]}
+    locked_text: A crate of grain. The wax on it bears a lord's seal.
+    once: true
+    effects:
+      - lua: evt.GiveItem(14102)
+    text: "Under the grain lies a sack, its seal unbroken."
+    notes: "Quest 2 (qbit 150003 taken, 150004 done): the sealed sack, item 14102 of the mod."
+  - id: evt:hoard
+    preset: chest
+    source: chest:hoard
+    title: Chest
+  - id: evt:nook_door
+    preset: door
+    source: door:nook
+    title: A crack in the rock
+  - id: evt:pack
+    preset: chest
+    source: chest:pack
+    title: Bag
+  - id: evt:rift
+    preset: script
+    source: plat:rift
+    title: The air where time stands still
+    condition: {not: {qbit: 150094}}
+    locked_text: The air is still now. Whatever was caught here has gone.
+    lua: |-
+      evt.ForPlayer(Players.All)
+      AddValue(BaseLuck, 2)
+      evt.ForPlayer(Players.Current)
+      evt.SetMessage("Time moves again. In the instant before it does, you see a star fall burning into a far land, and things that are not men climbing out of the fire. Then the spiders around you finish their leap.")
+      evt.WakeGroup(72)
+    effects:
+      - qbit: 150094
+      - hide: deco:rubble_1
+      - hide: deco:rubble_2
+      - hide: deco:rubble_3
+    notes: "The great time rift: Luck +2 for the party, once; the frozen spiders wake."

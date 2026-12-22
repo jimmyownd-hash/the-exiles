@@ -1,0 +1,22 @@
+format: 0
+id: foothillcave
+name: Foothill Cave
+world: mm6
+kind: indoor
+profile: dungeon
+units: {plan_grid: 512, snap: 64}
+map_stats:
+  id: 9681
+  reference: 6d02.blv
+  slots:
+    - {monster: BBat, tier: 1, per_marker: [3, 5], weight: 30}
+    - {monster: Cobra, tier: 1, per_marker: [3, 5], weight: 40}
+    - {monster: BSpider, tier: 1, per_marker: [2, 4], weight: 30}
+neighbours:
+  - id: exit:pass
+    to: pillarpass.odm
+    kind: door
+    arrival: [12032, -10240, 640]
+    arrival_hint: "In front of the cave mouth in the south-east foothills of Pillar Pass (cell 87.5, 84), facing west."
+    direction: 180
+notes: "Chapter 1 dungeon of the personal story mod The Exiles: the cave the stolen grain was dragged into. A quarter of the Abandoned Temple in size, with its row of map_stats as reference (bats, cobras, spiders in the temple's own proportions): a mouth, a web-hung throat, a hall, the grain store, a descent and the Spider Mother's lair, with a nook behind a hidden door."

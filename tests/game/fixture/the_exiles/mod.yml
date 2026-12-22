@@ -1,0 +1,47 @@
+format: 2
+id: the_exiles
+name: "流亡者 The Exiles"
+version: "0.2.2"
+api: "1.0"
+save_schema: 1
+author: jimmy
+description: >-
+  A personal story mod for the Might and Magic VI world. The Seer near Castle Ironfist sends the party back to the
+  first year after Lord Ironfist came to Enroth. As his vanguard they help the exiles settle in the valley: five
+  quests in order and two optional ones. Based on the letters in the Heroes of Might and Magic manual. Not for the
+  registry.
+worlds: [mm6]
+idRanges:
+  maps: {begin: 9681, end: 9682}
+  qbits: {begin: 150001, end: 150099}
+  npcs: {begin: 7101, end: 7199}
+  npc_topics: {begin: 61201, end: 61299}
+  npc_texts: {begin: 61201, end: 61299}
+  houses: {begin: 2101, end: 2119}
+  items: {begin: 14101, end: 14109}
+  placed_monster_names: {begin: 2101, end: 2109}
+  music: {begin: 100101, end: 100109}
+tables:
+  # maps.yml is written by the Map Studio pack step once the two maps exist; until then it is a hand-made draft.
+  - {table: map_stats, append: tables/maps.yml}
+  - {table: bolster_maps, append: tables/bolster_maps.yml}
+  - {table: quests, append: tables/quests.yml}
+  - {table: items, append: tables/items.yml}
+  - {table: houses, append: tables/houses.yml}
+  - {table: npcs, append: tables/npcs.yml}
+  - {table: npcs, attach: tables/npc_topic_slots.yml}
+  - {table: npc_texts, append: tables/npc_texts.yml}
+  - {table: npc_topics, append: tables/npc_topics.yml}
+  - {table: hand_ins, append: tables/hand_ins.yml}
+  - {table: placed_monster_names, append: tables/placed_monster_names.yml}
+  - {table: music, append: tables/music.yml}
+maps:
+  - {world: mm6, file: pillarpass.odm, kind: new}
+  - {world: mm6, file: foothillcave.blv, kind: new}
+  - {world: mm6, file: outd3.odm, kind: overlay, operations: maps/outd3.yml}
+# The camp's talk: every quest topic is a stage list in scripts/camp.lua (an NPC has six topic places).
+scripts:
+  - scripts/camp.lua
+bindings:
+  - {kind: sky, file: rendering/sky.yml}
+lua_api: {version: "1.0"}

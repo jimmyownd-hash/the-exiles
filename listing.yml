@@ -1,0 +1,19 @@
+# How the mod shows on the Mods screen (schema: openyamm-studio/schema/listing.schema.json). Personal mod, in Chinese:
+# the Mods screen shows the listing as written (it has no translation).
+summary: "回到艾恩法斯特领主来到恩洛斯的第一年，帮助从瓦恩流亡而来的人们在山谷里扎下根。"
+description: |
+  在艾恩法斯特城堡附近的先知家里，先知的侍僧会把你们送回过去：那一年，莫格林·艾恩法斯特领主刚刚穿过石门，从瓦恩来到这片土地。
+
+  作为领主的先遣队，你们要帮助流亡者的营地扎下根，还可以加入暗影会、龙骑士团和牧羊人兄弟会，一路升到最高级。
+
+  需要 OpenYAMM 3.29 或更新的版本，以及魔法门6的世界。0.5.0 以后的存档可以接着玩。
+adds:
+  - "界柱山口，一张野外地图"
+  - "四个副本：山脚洞穴、暗影会隐蔽所、龙骑士团的马厩、牧羊人兄弟会"
+  - "流亡者的营地：艾恩法斯特领主、科尔本勋爵、加兰特爵士和他们的人"
+  - "主线、支线和三个公会的任务，还有第一章的结局"
+  - "三套公会装备，每套四件；五个有自己打法、有自己营寨的头目"
+  - "野外的小东西：贝壳、河珠、瓶中信，还有一件孩子托付的小事"
+  - "中文翻译"
+tags: [quest, map, dungeon, translation]
+preview: listing/preview.png

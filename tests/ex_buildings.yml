@@ -1,0 +1,17 @@
+id: ex_buildings
+title: camp buildings rise when their qbits are set
+world: mm6
+mode: faithful
+mods: {fixture: ../out/mods}
+steps:
+  - new_game_flow: {start_map: pillarpass.odm}
+  - setup_shortcut: {kind: immortal, value: true}
+  - advance_runtime: {seconds: 1}
+  - console: {line: "qbit set 150043"}
+  - play_lua: {source: "log(tostring(qbit(150043)))"}
+  - execute_event: {id: 218}
+  - assert: {sprite_shown: [30053], sprite_hidden: [30054, 30055, 30056]}
+  - console: {line: "qbit set 150044"}
+  - play_lua: {source: "log(status()); wait(0.2); log(tostring(close())); log(tostring(close())); log(status()); wait(15)"}
+  - assert: {sprite_shown: [30057], sprite_hidden: [30059, 30060, 30061]}
+  - play_lua: {source: "wait(20)"}

@@ -1,0 +1,933 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: the_exiles\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh-cn\n"
+
+msgctxt "map:pillarpass.name"
+msgid "Pillar Pass"
+msgstr "界柱山口"
+
+msgctxt "map:foothillcave.name"
+msgid "Foothill Cave"
+msgstr "山脚洞穴"
+
+msgctxt "qbit:150001.text"
+msgid "Find the three missing retainers in Pillar Pass, collect their tokens, and return to Lord Kilburn at the camp."
+msgstr "在界柱山口找到三名失散的随从，带回他们的信物，并返回营地向科尔本勋爵报告。"
+
+msgctxt "qbit:150003.text"
+msgid "Go to the Foothill Cave, recover the sealed grain sack, and return it to the Quartermaster at the camp."
+msgstr "前往山脚洞穴，夺回贴有封条的粮袋，并把它交还给营地的补给官。"
+
+msgctxt "qbit:150005.text"
+msgid "Set up the boundary pillars at the three boundary points in Pillar Pass, give Lord Ironfist's letter to the messenger by the gate, and return to the Lord's Tent."
+msgstr "在界柱山口的三处边界立起界柱，把艾恩法斯特领主的信交给门边的信使，并返回主帐报告。"
+
+msgctxt "qbit:150007.text"
+msgid "Find the peasant at the edge of the valley, win him over, and report to Lord Ironfist in the Lord's Tent."
+msgstr "找到山谷边的农夫，说服他，然后到主帐向艾恩法斯特领主回报。"
+
+msgctxt "qbit:150009.text"
+msgid "Clear the spiders from the building site and bring the first stake to Lord Ironfist in the Lord's Tent."
+msgstr "清除地基上的蜘蛛，把第一根木桩带回主帐交给艾恩法斯特领主。"
+
+msgctxt "qbit:150011.text"
+msgid "Kill the great snake that lurks in Pillar Pass and bring its fang to the Huntsman at the camp."
+msgstr "除掉在界柱山口出没的大蛇，并把它的毒牙带回营地交给探路的猎手。"
+
+msgctxt "qbit:150062.text"
+msgid "Go down to the camp and present yourselves to Lord Ironfist in the Lord's Tent."
+msgstr "下山到营地，去主帐向艾恩法斯特领主报到。"
+
+msgctxt "qbit:150064.text"
+msgid "Go west past the tarn, climb to the saddle and see what lies beyond the forest. Then report to Lord Ironfist."
+msgstr "往西过山湖，爬上山鞍，看看森林那边有什么，然后回去向艾恩法斯特领主报告。"
+
+msgctxt "qbit:150070.text"
+msgid "Collect letters home from the retainer's wife, the huntsman, Sir Gallant and Lord Kilburn, and bring them to the messenger by the gate."
+msgstr "向随从的妻子、猎手、加兰特爵士和科尔本勋爵收集家书，交给石门边的信使。"
+
+msgctxt "qbit:150080.text"
+msgid "Find Lord Kilburn's White Wolf banner, dragged into the Foothill Cave, and bring it back to him."
+msgstr "找回被拖进山脚洞穴的科尔本勋爵的白狼旗，交还给他。"
+
+msgctxt "qbit:150085.text"
+msgid "Find the game trails in the hidden dell, on the outcrop of the west downs and on the crest of the east ridge, then report to the huntsman."
+msgstr "去隐蔽山洼、西边丘陵的石丘和东岭山脊找兽道，然后回报猎手。"
+
+msgctxt "qbit:150051.text"
+msgid "Lord Ironfist told you to speak to Lord Kilburn, his captain, who is at the Lord's Tent."
+msgstr "艾恩法斯特领主让你们去找他的副手科尔本勋爵，勋爵就在主帐。"
+
+msgctxt "qbit:150052.text"
+msgid "Lord Kilburn says the Quartermaster in the supply tent on the west rise of the camp is worried about the grain. Go and see him."
+msgstr "科尔本勋爵说，营地西边高处补给帐篷里的军需官正为粮食发愁，去找他问问。"
+
+msgctxt "qbit:150053.text"
+msgid "The Quartermaster says Lord Ironfist has new orders for you. See him in the Lord's Tent."
+msgstr "军需官说艾恩法斯特领主有新的差遣，去主帐见他。"
+
+msgctxt "qbit:150054.text"
+msgid "Lord Ironfist says his huntsman has found someone in the valley. Ask the huntsman by the tents on the south side of the camp."
+msgstr "艾恩法斯特领主说，他的猎手在山谷里发现了一个人。去营地南边帐篷旁问问猎手。"
+
+msgctxt "qbit:150055.text"
+msgid "The peasant is on his way to Lord Ironfist. Go to the Lord's Tent and hear what they agree."
+msgstr "农夫已经动身去见艾恩法斯特领主了。去主帐听听他们谈得怎么样。"
+
+msgctxt "item:14101.name"
+msgid "Retainer's Token"
+msgstr "失散者的信物"
+
+msgctxt "item:14101.unidentified_name"
+msgid "Retainer's Token"
+msgstr "失散者的信物"
+
+msgctxt "item:14101.description"
+msgid "Quest Item: A copper clasp. The name of a small village in Varn is carved on the back."
+msgstr "任务物件：一枚铜扣，背面刻着瓦恩的一个小村名。"
+
+msgctxt "item:14102.name"
+msgid "Sealed Grain Sack"
+msgstr "贴封条的粮袋"
+
+msgctxt "item:14102.unidentified_name"
+msgid "Sealed Grain Sack"
+msgstr "贴封条的粮袋"
+
+msgctxt "item:14102.description"
+msgid "Quest Item: A sack of grain under the wax seal of the supply tent, stamped with the Ironfist arms."
+msgstr "任务物件：一袋粮食，袋口压着补给帐的蜡封和艾恩法斯特的家徽。"
+
+msgctxt "item:14103.name"
+msgid "Lord Ironfist's Letter"
+msgstr "艾恩法斯特领主的信"
+
+msgctxt "item:14103.unidentified_name"
+msgid "Lord Ironfist's Letter"
+msgstr "艾恩法斯特领主的信"
+
+msgctxt "item:14103.description"
+msgid "Quest Item: A sealed letter addressed \"To my great and munificent lord, King Ragnar of Varn\"."
+msgstr "任务物件：一封封好的信，收信人写着“瓦恩的拉格纳王，我伟大而慷慨的君主”。"
+
+msgctxt "item:14104.name"
+msgid "Foundation Stake"
+msgstr "地基的木桩"
+
+msgctxt "item:14104.unidentified_name"
+msgid "Foundation Stake"
+msgstr "地基的木桩"
+
+msgctxt "item:14104.description"
+msgid "Quest Item: A sharpened stake with spider silk still clinging to it."
+msgstr "任务物件：一根削尖的木桩，上面还挂着蛛丝。"
+
+msgctxt "item:14105.name"
+msgid "Vanguard Badge"
+msgstr "先遣队徽记"
+
+msgctxt "item:14105.unidentified_name"
+msgid "Vanguard Badge"
+msgstr "先遣队徽记"
+
+msgctxt "item:14105.description"
+msgid "An old copper badge bearing the Ironfist arms. There is no name on the back."
+msgstr "一枚旧铜徽记，刻着艾恩法斯特的家徽，背面没有名字。"
+
+msgctxt "item:14106.name"
+msgid "Snake's Fang"
+msgstr "大蛇的毒牙"
+
+msgctxt "item:14106.unidentified_name"
+msgid "Snake's Fang"
+msgstr "大蛇的毒牙"
+
+msgctxt "item:14106.description"
+msgid "Quest Item: A fang longer than a man's hand."
+msgstr "任务物件：一颗比手掌还长的毒牙。"
+
+msgctxt "item:14107.name"
+msgid "White Wolf Banner"
+msgstr "白狼旗"
+
+msgctxt "item:14107.unidentified_name"
+msgid "White Wolf Banner"
+msgstr "白狼旗"
+
+msgctxt "item:14107.description"
+msgid "Quest Item: Lord Kilburn's banner. A white wolf on blue, torn, one ear missing."
+msgstr "任务物品：科尔本勋爵的旗子。蓝底白狼，破了，少了一只耳朵。"
+
+msgctxt "house:2101.name"
+msgid "Lord's Tent"
+msgstr "主帐"
+
+msgctxt "house:2102.name"
+msgid "Supply Tent"
+msgstr "补给帐"
+
+msgctxt "house:2103.name"
+msgid "Peasant's Hut"
+msgstr "农夫的小屋"
+
+msgctxt "house:2104.name"
+msgid "Healer's Tent"
+msgstr "医师帐篷"
+
+msgctxt "house:2105.name"
+msgid "Drill Ground"
+msgstr "校场"
+
+msgctxt "house:2106.name"
+msgid "The Smith's Forge"
+msgstr "铁匠铺"
+
+msgctxt "house:2111.name"
+msgid "Retainer's Tent"
+msgstr "随从的帐篷"
+
+msgctxt "house:2112.name"
+msgid "Retainer's Tent"
+msgstr "随从的帐篷"
+
+msgctxt "house:2113.name"
+msgid "Retainer's Tent"
+msgstr "随从的帐篷"
+
+msgctxt "house:2114.name"
+msgid "Retainer's Tent"
+msgstr "随从的帐篷"
+
+msgctxt "house:2115.name"
+msgid "Retainer's Tent"
+msgstr "随从的帐篷"
+
+msgctxt "house:2116.name"
+msgid "Retainer's Tent"
+msgstr "随从的帐篷"
+
+msgctxt "npc:7101.name"
+msgid "Lord Ironfist"
+msgstr "艾恩法斯特领主"
+
+msgctxt "npc:7102.name"
+msgid "Lord Kilburn"
+msgstr "科尔本勋爵"
+
+msgctxt "npc:7103.name"
+msgid "Quartermaster"
+msgstr "补给官"
+
+msgctxt "npc:7104.name"
+msgid "Messenger"
+msgstr "信使"
+
+msgctxt "npc:7105.name"
+msgid "Sir Gallant"
+msgstr "加兰特爵士"
+
+msgctxt "npc:7106.name"
+msgid "Retainer's Wife"
+msgstr "随从的妇人"
+
+msgctxt "npc:7107.name"
+msgid "Huntsman"
+msgstr "探路的猎手"
+
+msgctxt "npc:7108.name"
+msgid "Peasant"
+msgstr "农夫"
+
+msgctxt "npc:7111.name"
+msgid "Osgar"
+msgstr "奥斯加"
+
+msgctxt "npc:7112.name"
+msgid "Hilda"
+msgstr "希尔达"
+
+msgctxt "npc:7113.name"
+msgid "Wat"
+msgstr "瓦特"
+
+msgctxt "npc:7114.name"
+msgid "Edric"
+msgstr "埃德里克"
+
+msgctxt "npc:7115.name"
+msgid "Bram"
+msgstr "布拉姆"
+
+msgctxt "npc:7116.name"
+msgid "Alden"
+msgstr "奥尔登"
+
+msgctxt "npc:7109.name"
+msgid "Brother Aldous"
+msgstr "奥尔达斯修士"
+
+msgctxt "npc:7109.title"
+msgid "The Seer's Acolyte"
+msgstr "先知的侍僧"
+
+msgctxt "npc_text:61219.text"
+msgid "We had hardly left the pass when we stumbled on a nest of great snakes. The snakes here are far bigger than those of Varn. Or perhaps I was faint with hunger and my eyes deceived me."
+msgstr "我们刚过山口就碰上了一窝大蛇，这里的蛇可比瓦恩的大多了。不过也可能是我饿昏了头，看走了眼。"
+
+msgctxt "npc_topic:61201.title"
+msgid "Days gone by"
+msgstr "往昔"
+
+msgctxt "npc_topic:61203.title"
+msgid "The way back"
+msgstr "回来的路"
+
+msgctxt "npc_topic:61204.title"
+msgid "The vanguard"
+msgstr "先遣队"
+
+msgctxt "npc_topic:61207.title"
+msgid "The gate"
+msgstr "那道门"
+
+msgctxt "npc_topic:61208.title"
+msgid "Your orders"
+msgstr "差遣"
+
+msgctxt "npc_topic:61209.title"
+msgid "The pillars"
+msgstr "界柱"
+
+msgctxt "npc_topic:61211.title"
+msgid "The first hut"
+msgstr "第一间茅屋"
+
+msgctxt "npc_topic:61214.title"
+msgid "Guthbert"
+msgstr "古斯伯特"
+
+msgctxt "npc_topic:61215.title"
+msgid "A request"
+msgstr "托付"
+
+msgctxt "npc_topic:61216.title"
+msgid "The grain"
+msgstr "粮食"
+
+msgctxt "npc_topic:61217.title"
+msgid "The grain sack"
+msgstr "粮袋"
+
+msgctxt "npc_topic:61218.title"
+msgid "The letter"
+msgstr "信件"
+
+msgctxt "npc_topic:61219.title"
+msgid "The attack"
+msgstr "遇袭"
+
+msgctxt "npc_topic:61221.title"
+msgid "The peasant"
+msgstr "农夫"
+
+msgctxt "npc_topic:61222.title"
+msgid "The bounty"
+msgstr "悬赏"
+
+msgctxt "npc_topic:61223.title"
+msgid "The great snake"
+msgstr "大蛇"
+
+msgctxt "npc_topic:61224.title"
+msgid "The secret"
+msgstr "秘密"
+
+msgctxt "npc_topic:61241.title"
+msgid "The camp"
+msgstr "营地"
+
+msgctxt "npc_topic:61242.title"
+msgid "We have come to serve"
+msgstr "我们来效力"
+
+msgctxt "npc_topic:61244.title"
+msgid "Beyond the forest"
+msgstr "森林那边"
+
+msgctxt "npc_topic:61245.title"
+msgid "Letters home"
+msgstr "家书"
+
+msgctxt "npc_topic:61246.title"
+msgid "The letters"
+msgstr "家书"
+
+msgctxt "npc_topic:61247.title"
+msgid "A letter home"
+msgstr "一封家书"
+
+msgctxt "npc_topic:61249.title"
+msgid "A letter home"
+msgstr "一封家书"
+
+msgctxt "npc_topic:61251.title"
+msgid "Old letters"
+msgstr "旧信"
+
+msgctxt "npc_topic:61253.title"
+msgid "The White Wolf banner"
+msgstr "白狼旗"
+
+msgctxt "npc_topic:61255.title"
+msgid "We believe him"
+msgstr "我们相信他"
+
+msgctxt "npc_topic:61256.title"
+msgid "We are not sure"
+msgstr "我们说不准"
+
+msgctxt "npc_topic:61257.title"
+msgid "Game trails"
+msgstr "兽道"
+
+msgctxt "npc_topic:61258.title"
+msgid "The trails"
+msgstr "兽径"
+
+msgctxt "npc_topic:61259.title"
+msgid "My husband"
+msgstr "我丈夫"
+
+msgctxt "npc_topic:61261.title"
+msgid "Where you came from"
+msgstr "你从哪儿来"
+
+msgctxt "npc_topic:61262.title"
+msgid "Visions"
+msgstr "幻象"
+
+msgctxt "npc_topic:61263.title"
+msgid "The missing retainers"
+msgstr "失散的随从"
+
+msgctxt "hand_in:61242.text"
+msgid "The messenger sent you? Good. I have more mouths than hands, and this land is wider than I thought. From today you are my vanguard: you go where my knights cannot be spared. Here, take this stone for your trouble. Then speak to Lord Kilburn. He will have work for you."
+msgstr "信使让你们来的？好。我这里吃饭的嘴比干活的手多，这片地也比我想的大。从今天起你们就是我的先遣队，我的骑士抽不开身的地方，就由你们去。这块石头拿着，算是辛苦钱。然后去找科尔本勋爵，他会有活给你们。"
+
+msgctxt "hand_in:61209.text"
+msgid "The pillars are up? And the banner is flying? Splendid! From this day the land belongs to King Ragnar. For the time being, of course, I shall look after it for him. Here is your reward. Please take it. One more thing. My huntsman has come across someone in the valley. Ask him about it; you will find him by the tents on the south side of the camp."
+msgstr "界柱立起来了？旗子也插上了？太好了！从今天起，这片土地就归拉格纳王所有了，当然，暂时由我替他管着。这是你们的酬金，请收下吧。还有一件事。我的猎手在山谷里撞见了一个人，你们去问问他。他就在营地南边的帐篷旁。"
+
+msgctxt "hand_in:61211.text"
+msgid "The first hut in the valley is finished at last! It is only straw and sticks, but it is a hut. Take this badge. Whoever sees it will know that you were my vanguard. As for the valley, I mean to name it after my cousin. The town had better carry our family name for now. If it comes to nothing, the King's name will not be shamed. The peasant says the island is larger than it looks, and that on still nights he smells smoke from the north-west. If there are others here, I want to know before they know of me. Go west past the tarn, over the saddle, and look. Do not let yourselves be seen."
+msgstr "山谷里的第一座屋终于盖好了！虽然只是用草和树枝搭起来的，可它毕竟是一座屋。这枚徽记送给你们，以后见到它的人都会知道你们是我的先遣队。至于这座山谷，我打算用堂兄的名字给它命名。将来的城镇嘛，还是先用我们家族的姓氏吧，万一它不成气候，也免得辱没了国王的名声。农夫说这座岛比看上去大，风平的夜里能闻到西北边飘来的烟味。要是这里还有别人，我得在他们发现我之前先知道。往西走，过了山湖，翻上山鞍去看看。别让人看见你们。"
+
+msgctxt "hand_in:61211.not_ready_text"
+msgid "No stake, no foundation. No foundation, no hut. And that peasant says that with no hut, no one will come. Be off with you."
+msgstr "没有木桩就没有地基，没有地基就盖不成房子。那个农夫说了，盖不成房子，人就不会来。你们快去吧。"
+
+msgctxt "hand_in:61244.text"
+msgid "Banners, camps, and a walled town with a dragon over it. So we are not alone. Whoever holds that town will hold this island; that much is plain. We must grow stronger before they come looking for us. You have done well. Take this."
+msgstr "旗帜、营地，还有一座头顶盘着龙的城镇。看来我们不是唯一的人。谁拿下那座镇子，谁就拿下这座岛，这一点很清楚。在他们找上门之前，我们得先壮大起来。你们干得好，拿着吧。"
+
+msgctxt "hand_in:61244.not_ready_text"
+msgid "Well? What lies beyond the forest?"
+msgstr "怎么样？森林那边有什么？"
+
+msgctxt "hand_in:61224.text"
+msgid "Your lord wishes to know how to bring in people who will serve him? That secret is not to be had for nothing. Very well, I will go to his tent myself. I mean to bargain with him face to face. Tell your lord I am on my way."
+msgstr "你们的领主想知道怎样才能让人来替他干活吗？这个秘密可不能白白告诉他。算了，我自己去他的帐篷走一趟，价钱我要当面跟他谈。去告诉你们的领主，我这就动身。"
+
+msgctxt "hand_in:61263.text"
+msgid "All of them are accounted for now, one way or another. I have marked them in the roll. My lord told me to give you this reward. Please take it. The Quartermaster in the supply tent on the west rise is worried sick about the grain. Go and see him."
+msgstr "总算都有了下落，不管是死是活。我已经把他们记进名册了。领主吩咐我把这份赏赐交给你们，请收下。西边高处补给帐篷里的军需官正为粮食急得要命，你们去看看他吧。"
+
+msgctxt "hand_in:61253.text"
+msgid "That is it. Torn, and the wolf has lost an ear, but that is it. My thanks. Here, and do not argue: a knight pays his debts."
+msgstr "就是它。破了，狼还少了一只耳朵，可就是它。谢谢你们。拿着，别推辞，骑士欠的债要还。"
+
+msgctxt "hand_in:61253.not_ready_text"
+msgid "No sign of it? Look where the spiders keep what they take."
+msgstr "还没找到？去蜘蛛藏东西的地方看看。"
+
+msgctxt "hand_in:61217.text"
+msgid "Let me see the seal... yes, this is our grain! Well done. Here is your reward. Please take it. From today the supply tent is open for business, so come and buy whatever you need. As for the prices, well, there is no other shop here. My lord has been asking for you. Go up to his tent."
+msgstr "让我看看封条……没错，是我们的粮食！干得好，这是你们的酬金，请收下吧。从今天起补给帐正式开张，你们需要什么尽管来买。至于价钱嘛，反正这里也没有第二家店。领主一直在打听你们，去他的大帐一趟吧。"
+
+msgctxt "hand_in:61217.not_ready_text"
+msgid "Without the grain I can only boil bark soup for everyone. Hurry to the cave at the foot of the hill."
+msgstr "没有粮食，我只能给大家熬树皮汤了。你们快去山脚的洞穴吧。"
+
+msgctxt "hand_in:61246.text"
+msgid "Four more. I will put them with the others. Perhaps one day the gate opens and I ride home with a full bag. Perhaps not. Here, the lord pays me for carrying letters I cannot carry; you have earned this more than I have."
+msgstr "又多了四封。我把它们和别的放在一起。也许哪天门开了，我背着满满一袋信骑回去。也许永远不会。领主给我送信的工钱，可我一封也送不出去，这份你们比我更该拿。"
+
+msgctxt "hand_in:61246.not_ready_text"
+msgid "Have you gathered them all? The box has room."
+msgstr "都收齐了吗？匣子里还有地方。"
+
+msgctxt "hand_in:61223.text"
+msgid "What a fang! No wonder that knight said the snakes here are bigger than those of Varn. Here is the bounty my lord promised. Please take it."
+msgstr "这么长的毒牙！怪不得那位骑士说这里的蛇比瓦恩的大。这是领主许下的赏金，请收下吧。"
+
+msgctxt "hand_in:61223.not_ready_text"
+msgid "That snake is still alive. I saw it again yesterday among the rocks."
+msgstr "那条大蛇还活着呢，昨天我又在石头缝里看见它了。"
+
+msgctxt "hand_in:61258.text"
+msgid "Deer in the hollow, goats on the ridge, and something with claws on the rock. Now I know where to hunt and where not to. That will feed the camp through the winter. Take this, and my thanks."
+msgstr "山洼里是鹿，山脊上是野山羊，大石头那儿是带爪子的东西。这下我知道哪儿能打猎、哪儿不能去了。够营地过冬了。拿着，多谢。"
+
+msgctxt "hand_in:61258.not_ready_text"
+msgid "Three places. The hollow, the rock, the ridge."
+msgstr "三个地方：山洼、大石头、山脊。"
+
+msgctxt "placed_name:2101.name"
+msgid "Spider Mother"
+msgstr "蛛母"
+
+msgctxt "map_addition:outd3/time_knot.hint"
+msgid "A rune stone: the air around it glimmers faintly"
+msgstr "符文石：四周的空气微微发亮"
+
+msgid "Your heads spin. When you open your eyes again, you smell pine resin and campfires."
+msgstr "你们只觉得一阵头晕目眩，再睁开眼睛时，已经闻到了松脂和营火的气味。"
+
+msgid "The Seer speaks of places where time ties itself in a knot. He says roads are not the only thing that can be lost. Years can be lost as well. From this mountain he has seen a time that everyone has forgotten, when this kingdom did not yet exist and the house of Ironfist had only just come to Enroth. He has bound that knot to the rune stone beside this house. Touch it, and you will be there. But remember, nobody there knows you, and nobody there has heard of any king, so mind what you say."
+msgstr "先知说过，有些地方的时间是会打结的。他说迷失的不只是道路，有时候还有岁月。他在这座山上看见过一段被人遗忘的往事，那时这个王国还没有建立，艾恩法斯特家的人刚刚来到恩洛斯。他把那个结系在了屋旁的符文石上，只要碰一碰它，你们就到那边了。不过要记住，那边的人不认识你们，也不认识什么国王，说话最好小心一些。"
+
+msgid "Where you arrive, the air glimmers faintly. Touch that spot and you will be back at the Seer's door. If you cannot find it, I am afraid you will have to settle down over there."
+msgstr "你们落脚的地方有一处微光，只要伸手碰一碰，就能回到先知的门前。要是找不到它，那你们就只好在那边安家落户了。"
+
+msgid "The Seer often sees things that everyone else has forgotten. In the year Lord Ironfist first came to this land, a vanguard did him a great service, yet nobody can tell you their names. It is a strange thing, but you are dressed exactly like the people he saw."
+msgstr "先知常常能看见一些被人遗忘的事。艾恩法斯特领主刚来到这片土地的那一年，有一支先遣队帮了他很大的忙，可是谁也说不出他们的名字。说来也怪，你们的打扮倒和他看见的一模一样。"
+
+msgid "We were hunting in a pass in the Varnal Hills when a light swallowed us. When we turned around, the way we had come was gone. There was only a wall that no one can see. We pushed it and we hacked at it, and it did not move. I have set up a pillar beside the gate, and every letter to my cousin is placed there. Sooner or later someone will come for them.\n\nThis land has no king, no lord, and not even a tax collector. Is that not strange? I have claimed it in the name of my cousin, King Ragnar of Varn, and the boundary pillars and the banner are ready. When he hears of it, he will surely be glad to have so loyal a cousin.\n\nMy cousin King Ragnar is a great and munificent lord. As for the rumors at court that I paid the wizard Guthbert to slay him, they are utter nonsense! That letter was forged, and that satchel of gold was planted. I had merely gone out hunting."
+msgstr "那天我们在瓦恩丘陵的山口打猎，突然被一道光罩住，等回过头来，来时的路已经不见了，只剩下一堵看不见的墙，推也推不动，砍也砍不开。我在门边立了一根柱子，每封给堂兄的信都放在那里，迟早会有人来取的。\n\n这片土地既没有国王，也没有领主，连收税的人都没有，你们说奇怪不奇怪？我已经以我堂兄瓦恩的拉格纳王的名义宣布占领了它，界柱和旗子也都备好了。等他知道了，一定会为有我这样忠心的堂弟而高兴的。\n\n我的堂兄拉格纳王是一位伟大而慷慨的君主。至于宫里流传的那些谣言，说什么我收买巫师古斯伯特去行刺他，纯属一派胡言！那封信是有人伪造的，那袋金币也是有人栽赃的。我当时只不过是出门打猎罢了。"
+
+msgid "The pillars and the banner are ready, but my knights would rather hunt bears than carry timber. They say it is peasants' work. I had to give each of them a few jewels before they would lift a hand. What a pampered lot! Set up the pillars at the three boundary points in the pass and raise the banner, then give this letter to the messenger who waits by the gate. I will reward you well when it is done."
+msgstr "界柱和旗子都已经准备好了，可我手下那些骑士宁可去打熊，也不愿意扛木头，说那是农夫干的活。我只好给他们每人发了些珠宝，他们才肯动手。唉，真是一群娇生惯养的家伙。你们替我把界柱立在山口的三处边界上，插好旗子，再把这封信交给守在门边的信使。事成之后，我会好好酬谢你们的。"
+
+msgid "The pillars are not all standing yet, and they will not walk to the pass by themselves. Be off with you!"
+msgstr "界柱还没有立齐呢，它们可不会自己走到山口去。你们快去吧！"
+
+msgid "The huntsman tells me there is a peasant at the edge of the valley who talks a great deal. Find him and bring him to me."
+msgstr "猎手说山谷边有个话很多的农夫。去找到他，叫他来见我。"
+
+msgid "That peasant told me that if I build it, they will come. At first I thought it a stupid saying. But we cannot go back in any case, so we may as well do as he says. I have had my men choose a site in the valley, and we will build one hut to begin with. A hut needs a foundation, and the site we chose is crawling with spiders. My knights say they came here to win new lands, not to move house for spiders. Clear the spiders away and bring me the first stake. I will reward you handsomely."
+msgstr "那个农夫对我说，只要盖了房子，人自然就会来。我起初觉得这话荒唐可笑，可仔细想想，反正我们也回不去了，不如就照他说的做。我已经叫人在山谷里选好了地基，先盖一座屋试试。要盖房子就得先打地基，可是选好的地基上偏偏爬满了蜘蛛。我的骑士们说，他们是来开疆拓土的，不是来给蜘蛛搬家的。你们去把那些蜘蛛清理干净，再把第一根木桩带回来给我。我会重重酬谢你们的。"
+
+msgid "No stake, no foundation. No foundation, no hut. And that peasant says that with no hut, no one will come. Be off with you."
+msgstr "没有木桩就没有地基，没有地基就盖不成房子。那个农夫说了，盖不成房子，人就不会来。你们快去吧。"
+
+msgid "This morning a crowd of peasants stood outside my tent, begging to live in the new huts. I told them that whoever lives in my huts and works my land must take me as liege lord. They are to till the ground, pay me a tithe, and send their men to serve in time of war. In return I will protect them with my sword. They agreed gladly and made their marks on a piece of parchment. That peasant was right after all."
+msgstr "今天一早，就有一群农夫等在我的帐外，求我让他们住进新盖的屋子。我告诉他们，住我的屋、种我的地，就得认我做领主：他们要耕种土地，向我交什一税，打仗的时候男人还要从军；作为回报，我会用我的剑保护他们。他们痛快地答应了，还在羊皮纸上画了押。那个农夫说得一点不错。"
+
+msgid "That wizard? I will not speak of him. My lord says he was slandered, so he was slandered."
+msgstr "那个巫师？我不想谈他。领主说那是诬陷，那就是诬陷。"
+
+msgid "You have been at the lord's side long enough now, so I will ask you what I cannot ask him. At court they said he paid the wizard Guthbert to kill the king. He says the letter was forged. I carried his banner for ten years. What do you think?"
+msgstr "你们在领主身边待得够久了，我就问一件我不能问他的事。宫里有人说，他出钱让巫师古斯伯特去杀国王。他说那封信是伪造的。我替他扛了十年旗。你们怎么看？"
+
+msgid "My lord has not yet spoken for you. Present yourselves to him first."
+msgstr "领主还没收下你们。先去向他报到。"
+
+msgid "To my sister, at White Wolf. I told her I serve a good lord in a good cause. I would like that to stay true. Take it before I change my mind and write more."
+msgstr "写给白狼堡的妹妹。我告诉她，我在为一位好领主、一桩正事效力。我希望这话一直是真的。拿去吧，趁我还没改主意多写几句。"
+
+msgid "All was confusion when we came through the gate, and three of our people went astray. My men must guard the camp and cannot be spared, so I must ask you. Search the pass for them and bring me their tokens, so that I can mark them in the roll. One more thing. The third was wounded when we lost him. Look for him first, or you may be too late."
+msgstr "我们穿过那道门的时候乱成一团，有三个人走散了。我的人要守营地，脱不开身，只好请你们帮忙。你们到山口一带去找找他们，找到了就把他们的信物带回来交给我，我好在名册上记一笔。还有，第三个人走的时候身上带着伤，你们最好先去找他，晚了恐怕就来不及了。"
+
+msgid "Some of them are still missing. Please search the pass again."
+msgstr "还有人没有回来，请你们再去山口一带找找。"
+
+msgid "When the gate took us, my banner went with the pack train, and the pack train went down in the pass. The White Wolf of my house, the one my father carried. Something dragged it off; we found the pole broken by the cave in the foothills. If you go in there again, look for it. I would rather not stand at the lord's side without it."
+msgstr "穿过那道门的时候，我的旗子跟着驮队走，驮队在山口出了事。那是我家的白狼旗，我父亲举过的那面。有东西把它拖走了，我们在山脚洞口找到了折断的旗杆。你们要是再进那个洞，帮我找找。站在领主身边却没有它，我心里不踏实。"
+
+msgid "I am Kilburn, a knight in the service of Lord Ironfist, and I keep the watch over this camp. Neither your accents nor your boots look like Varn to me. But my lord trusts you, so I trust you.\n\nThis shield was made just before we set out. Look, I have carved my name on the bottom of it. If I should fall somewhere one day, someone ought to know whose it was."
+msgstr "我是科尔本，艾恩法斯特领主手下的骑士，负责营地的守卫。你们的口音和靴子都不像是瓦恩人，不过既然领主信得过你们，我也就信得过你们。\n\n这面盾是我们出发前刚打好的。你们看，我在盾的底部刻上了自己的名字。万一哪天我倒在了什么地方，总得有人知道它的主人是谁。"
+
+msgid "Last night something crawled out of the cave at the foot of the hill and dragged off more than half a wagon of our grain. Every sack carries the seal of the supply tent. Go into the cave and bring back the sealed sack, and I will send men for the rest. If you cannot find it, we shall all be drinking bark soup."
+msgstr "昨天夜里有东西从山脚的洞穴里爬出来，把我们的粮食拖走了大半车。粮袋上都贴着补给帐的封条，你们进洞去把贴封条的粮袋找回来，剩下的我再叫人去搬。要是找不回来，大家就只能喝树皮汤了。"
+
+msgid "Is this my lord's letter to King Ragnar? Give it to me, and I will put it in the box on the pillar. I shall stay here on watch. The moment the gate opens, I will be the first one through with the letters."
+msgstr "这是领主写给拉格纳王的信吗？请交给我吧，我会把它放进柱子上的匣子里。我会一直守在这里，门一打开，我就第一个过去送信。"
+
+msgid "I have no letter to carry yet. I can only wait."
+msgstr "我手上还没有要送的信，只能等着。"
+
+msgid "For my two boys. I drew them the snakes here, as long as a cart. They will think their father has gone mad. Good. Let them laugh."
+msgstr "给我那两个小子的。我给他们画了这里的蛇，有一辆车那么长。他们准以为他们爹疯了。好啊，让他们笑去吧。"
+
+msgid "While I was scouting the valley I came upon a wandering peasant. He is the first stranger we have met since we came here. He has two good hands and will not work, but he has a great deal to say. I think my lord will want to see him. Go to the edge of the valley and bring him back to camp."
+msgstr "我在山谷里探路的时候，撞见一个四处游荡的农夫，这是我们来到这里以后见到的头一个外人。他有手有脚却不肯干活，说起话来倒是一套一套的。依我看，领主会想见见他。你们去山谷边把他带到营地来吧。"
+
+msgid "He has gone to the camp? Then this valley will soon be a busy place."
+msgstr "他到营地去了？看来这座山谷就要热闹起来了。"
+
+msgid "It is a fair valley, full of game, great trees and running streams. Yet there is not a soul in it, and I cannot say why."
+msgstr "这座山谷可是个好地方，有猎物，有大树，还有溪水，就是一个人影也没有，也不知道是为什么。"
+
+msgid "The snake that bit our knight still lurks in the pass, and the sentries dare not walk far at night. My lord has promised a bounty to whoever kills it. If you are able, bring me its fang as proof."
+msgstr "咬伤我们骑士的那条大蛇还在山口一带出没，夜里连哨兵都不敢走远。领主说了，谁能除掉它，就有赏金可拿。你们要是有这个本事，就把它的毒牙带回来给我看看。"
+
+msgid "You came through the gate as well? Then you are one of us, though I do not know your faces. The camp is down the road, on the plateau below. Go up to the big tent in the middle and present yourselves to Lord Ironfist. Tell him the messenger sent you."
+msgstr "你们也是从那道门里过来的？那就是自己人了，虽说我不认得你们。营地就在山路下面的台地上。到台地最高处那顶大帐去，向艾恩法斯特领主报到，就说是信使让你们来的。"
+
+msgid "Half the camp wants to write home. They bring their letters to me and I put them in the box on the pillar, and there they stay, because the gate will not open. Still, a letter not written is worse than a letter not sent. Some are too shy to come to me. Would you ask the retainer's wife, the huntsman, Sir Gallant and Lord Kilburn for theirs?"
+msgstr "营地里一半的人都想往家里写信。他们把信交给我，我放进柱子上的信匣，然后信就一直在那儿，因为门打不开。可不写，总比写了寄不出去更难受。有几个人不好意思来找我。你们能不能去找随从的妻子、猎手、加兰特爵士和科尔本勋爵，把他们的信收来？"
+
+msgid "To my mother in Tarn's Ford. I wrote that we are well and that the land is green. I did not write that I dream of the gate every night. Mothers should not have to read such things."
+msgstr "写给塔恩渡口的母亲。我写了我们都好，这里的土地很绿。我没写我每晚都梦见那道门。做母亲的不该读到这种话。"
+
+msgid "To my lord's steward, about my pay. Do not look at me like that. A man must keep his accounts, even at the end of the world."
+msgstr "写给我原来那位主人的管家，问我的薪饷。别这么看我。就算到了世界尽头，账也得算清楚。"
+
+msgid "Strange you should ask. Years ago, on this very mountain, the rain washed a box out of the slope: an old letter box, iron-bound, full of letters no one ever collected. To mothers, to sons, to a steward about some pay. I kept them; I could not say why. Now perhaps I can. Take this for your trouble, and leave the letters with me. They have waited long enough to be read."
+msgstr "你们问得真巧。好些年前，一场雨从这座山坡上冲出一只铁箍的旧信匣，里面装满了从没人取走的信。写给母亲的，写给儿子的，还有一封写给管家讨薪饷的。我一直留着，自己也说不上为什么。现在也许知道了。拿着这个，算是辛苦钱。信就留在我这儿吧，它们等人读，已经等得够久了。"
+
+msgid "So do I. Or I want to, which is nearly the same. Let us not speak of it again."
+msgstr "我也信。或者说，我想信，差不多是一回事。这事我们别再提了。"
+
+msgid "Honest, at least. Neither am I. Keep it to yourselves; I will keep my eyes open. A man can serve a lord and still watch him."
+msgstr "至少你们说实话。我也说不准。这话别往外说，我会留个心眼。一个人可以替领主效力，同时也看着他。"
+
+msgid "You killed the great snake; now I owe you more than a fang's worth. Help me learn this land. There are three places the beasts go that I have not seen myself: the hollow behind the long rise, the rock on the west downs, and the crest of the east ridge. Find the tracks and tell me where they lead."
+msgstr "你们杀了那条大蛇，我欠你们的不止一颗毒牙。帮我摸清这片地吧。野兽常去的地方有三处我还没亲眼见过：长坡后面的山洼、西边丘陵上的那块大石头，还有东岭的山脊。去找找兽迹，告诉我它们通到哪儿。"
+
+msgid "You found him. He says you bound his leg with your own hands. I have nothing to give you but this, and the words of a wife who did not become a widow. Thank you."
+msgstr "是你们找到了他。他说你们亲手给他包扎了腿。我没什么能给你们的，只有这个，还有一个没当成寡妇的妻子的一句谢谢。"
+
+msgid "You were the ones who found him. They told me he still held his token. I am glad he was not alone at the end, even if it was strangers who came. No, keep your words. Just sit with me a while."
+msgstr "是你们找到他的。他们说他手里还攥着信物。最后那会儿他不是一个人，就算来的是陌生人，我也高兴。别说了，就陪我坐一会儿吧。"
+
+msgid "From the west, beyond the forest. There was a lord there too, with a tall tower and a short temper. He took half of every harvest and then the other half. One night I saw your fires from a hill and thought: a new lord cannot be worse. I am still deciding whether I was right."
+msgstr "从西边，森林那头来的。那边也有个领主，塔修得高，脾气却短。每季收成他拿走一半，然后再拿走另一半。有天夜里，我在山头上看见你们的营火，心想：新来的领主总不会更糟吧。我到现在还没想好，当初是不是想对了。"
+
+msgid "Four knots in time, and you touched every one. A ruined gate, a town of stone, two brothers under one banner, and fire from the sky. You have seen the road this land will walk, all the way to my own door. Few have. Take this, and remember: what you saw is coming, but not yet."
+msgstr "四个时间的结，你们每一个都碰过了。倒塌的石门，石头的城镇，同一面旗下的两兄弟，还有从天而降的火。你们看见了这片土地要走的路，一直走到我家门口。很少有人见过。拿着这个，记住：你们看到的终会到来，只是还没到。"
+
+msgid "The Smith's Forge"
+msgstr "铁匠铺"
+
+msgid "Peasant's Hut"
+msgstr "农夫的小屋"
+
+msgid "Straw hut"
+msgstr "草屋"
+
+msgid "The Gate"
+msgstr "石门"
+
+msgid "A wall that no one can see bars the way."
+msgstr "一道看不见的墙挡住了去路。"
+
+msgid "The Messenger's Pillar"
+msgstr "信使的石柱"
+
+msgid "A box of letters is fastened to the pillar. None has been taken."
+msgstr "柱子上钉着一只信匣，里面的信一封也没人取走。"
+
+msgid "A faint glimmer"
+msgstr "一点微光"
+
+msgid "The air glimmers faintly here. Return to the present?"
+msgstr "空气在这里微微发亮。要回到现在吗？"
+
+msgid "Broken crate"
+msgstr "破木箱"
+
+msgid "The bones of a pack horse"
+msgstr "驮马的骨头"
+
+msgid "Lord's Tent"
+msgstr "主帐"
+
+msgid "Supply Tent"
+msgstr "补给帐"
+
+msgid "Healer's Tent"
+msgstr "医师帐篷"
+
+msgid "Drill Ground"
+msgstr "校场"
+
+msgid "Tent"
+msgstr "帐篷"
+
+msgid "Cookfire"
+msgstr "营火"
+
+msgid "The pot is full, and it smells of fresh bread."
+msgstr "锅里满满的，飘着新烤面包的香味。"
+
+msgid "Bark soup again. The pot is nearly empty."
+msgstr "又是树皮汤，锅快见底了。"
+
+msgid "King Ragnar's banner"
+msgstr "拉格纳王的旗帜"
+
+msgid "Crate"
+msgstr "木箱"
+
+msgid "Palisade"
+msgstr "木栅"
+
+msgid "A fresh grave"
+msgstr "一座新坟"
+
+msgid "A copper clasp lies on the stone. Varn is a long way off."
+msgstr "石头上放着一枚铜扣。瓦恩已经很远了。"
+
+msgid "The Homeward Lookout"
+msgstr "望乡台"
+
+msgid "From here the exiles watch the gate. It has not opened."
+msgstr "流亡者们在这里守望那道石门。它一直没有打开。"
+
+msgid "Chest"
+msgstr "箱子"
+
+msgid "Drink from the Pool"
+msgstr "饮潭水"
+
+msgid "Refreshing!"
+msgstr "神清气爽！"
+
+msgid "+5 Hit points restored."
+msgstr "+5 生命值已恢复。"
+
+msgid "Drink from the Tarn"
+msgstr "饮湖水"
+
+msgid "+5 Spell points restored."
+msgstr "+5 法术值已恢复。"
+
+msgid "Drink from the Spring"
+msgstr "饮泉水"
+
+msgid "+10 Might temporary."
+msgstr "力量临时 +10。"
+
+msgid "A lost retainer"
+msgstr "一个走失的随从"
+
+msgid "The ashes of a small fire."
+msgstr "一小堆火的余烬。"
+
+msgid "A worn-out retainer hands you his token and sets off for the camp."
+msgstr "一个筋疲力尽的随从把信物交给你，动身回营地去了。"
+
+msgid "You have come too late. He is still clutching his token."
+msgstr "你们来晚了。他手里还攥着信物。"
+
+msgid "You bind his wounds. He says he can walk back to the camp."
+msgstr "你替他包扎好伤口。他说自己能走回营地。"
+
+msgid "Boundary Pillar"
+msgstr "界柱"
+
+msgid "In the name of Ragnar, King of Varn. Claimed by his loyal cousin."
+msgstr "以瓦恩的拉格纳王之名，由其忠心的堂弟占领。"
+
+msgid "A good place for a boundary pillar"
+msgstr "立界柱的好地方"
+
+msgid "The ground is firm here, and the whole valley can be seen."
+msgstr "这里地面坚实，整个山谷一览无余。"
+
+msgid "The pillar is up, and the banner opens in the wind."
+msgstr "界柱立起来了，旗子在风里展开。"
+
+msgid "The lone oak"
+msgstr "孤橡树"
+
+msgid "The building site"
+msgstr "建村工地"
+
+msgid "A pile of stakes"
+msgstr "一堆木桩"
+
+msgid "Sharpened stakes, wrapped in spider silk."
+msgstr "削尖的木桩，缠满了蛛丝。"
+
+msgid "You pull the first stake free."
+msgstr "你拔起了第一根木桩。"
+
+msgid "Tree"
+msgstr "树"
+
+msgid "You pick an apple."
+msgstr "你摘下一个苹果。"
+
+msgid "A skeleton in strange armor"
+msgstr "一具穿着怪异盔甲的骸骨"
+
+msgid "Foothill Cave"
+msgstr "山脚洞穴"
+
+msgid "A torn grain sack"
+msgstr "一只破了的粮袋"
+
+msgid "A cave in the hillside"
+msgstr "山坡上的一个洞穴"
+
+msgid "You stand below a mountain pass. The sun has a strange yellow hue, and a stone that rolls from the cliff falls slower than it should. Behind you, in the narrow way, something no one can see bars the road. The smoke of campfires rises from below. By a small fire at the foot of the gate, a young man in a blue tabard waves to you."
+msgstr "你们站在一道山口下面。太阳的颜色有些发黄，一块碎石从崖边滚落，落得出奇地慢。身后的狭道里像是隔着一堵看不见的墙。山下飘来营火的烟。大门脚下的一小堆篝火旁，一个穿蓝色罩衫的年轻人正朝你们招手。"
+
+msgid "The building site is clear of spiders."
+msgstr "工地上的蜘蛛清干净了。"
+
+msgid "The saddle"
+msgstr "山鞍"
+
+msgid "The forest falls away to the north-west, toward the heart of the island."
+msgstr "森林向西北低下去，通往岛的中央。"
+
+msgid "From the saddle the forest falls away to the north-west. Far off, columns of smoke rise from camps that are not yours, and over them fly banners you have never seen. Beyond them, on a hill in the middle of the island, stands a walled town. Something huge circles above it, too large for any bird."
+msgstr "从山鞍上望去，森林一路向西北低下去。远处有几道炊烟，升起的地方不是我们的营地，烟上飘着从没见过的旗帜。再远些，岛中央的一座小山上立着一座有城墙的镇子，有个庞然大物在它上空盘旋，比任何鸟都大得多。"
+
+msgid "Tracks"
+msgstr "兽迹"
+
+msgid "Tracks of some animal."
+msgstr "某种野兽的脚印。"
+
+msgid "Deer tracks, many of them, going down into the hollow."
+msgstr "很多鹿的脚印，一路往山洼里去。"
+
+msgid "Claw marks on the rock, and old bones beneath it."
+msgstr "石头上有爪痕，下面是一堆旧骨头。"
+
+msgid "Goat droppings and a narrow trail along the crest."
+msgstr "山羊的粪便，还有一条沿着山脊的窄道。"
+
+msgid "A stone hanging in the air"
+msgstr "悬在空中的石头"
+
+msgid "You touch the stone and the pass is gone. You stand at the gate, but it is old: moss covers the lintel, one upright has fallen, and young trees grow where the road was. No one has come through here in a very long time. Then the stone drops at your feet and it is today again."
+msgstr "你一碰那块石头，山口就不见了。你还站在石门前，可它老了：门楣上长满青苔，一根立柱倒在地上，原来的路上长出了小树。很久很久没人从这里走过了。然后石头落在你脚边，又回到了今天。"
+
+msgid "The tents are gone. Where they stood there are houses of stone, a market, a well with a roof over it. Children run past who have never heard of Varn. Over the gate of the town hangs a banner with a closed fist. Then the stone falls, and you smell the cookfire again."
+msgstr "帐篷不见了。原来扎帐篷的地方立着石头房子，有集市，有一口带顶棚的井。跑过去的孩子从没听说过瓦恩。镇门上挂着一面画着握拳的旗帜。然后石头落下，你又闻到了营火的味道。"
+
+msgid "Two young men face each other across a field, alike as brothers. Both carry the banner of the fist; behind one the sky is bright, behind the other it is dark. Neither will give way. Then the stone falls into the shallows, and the lake is quiet."
+msgstr "两个年轻人隔着一片原野对峙，长得像亲兄弟。两人都举着握拳的旗帜，一个身后天色明亮，一个身后一片阴暗。谁也不肯让步。然后石头落进浅水里，湖面又平静了。"
+
+msgid "A strongbox from the pack train"
+msgstr "驮队掉下的钱箱"
+
+msgid "The camp folk thank you, and you learn much from their stories."
+msgstr "营地的人向你们道谢，你们从他们的故事里学到了很多。"
+
+msgid "An empty strongbox."
+msgstr "一只空钱箱。"
+
+msgid "A strongbox that fell from the pack train when the gate took it. The lord's seal is on it, but the lord is far away and the camp is hungry."
+msgstr "穿过石门时从驮队上掉下来的钱箱，上面有领主的封印。可领主离得远，营地里的人在挨饿。"
+
+msgid "Keep the 1000 gold (Yes), or give it to the camp folk (No)?"
+msgstr "留下这 1000 金币（是），还是分给营地的人（否）？"
+
+msgid "Keep the 1500 gold (Yes), or give it to the camp folk (No)?"
+msgstr "留下这 1500 金币（是），还是分给营地的人（否）？"
+
+msgid "Keep the 2000 gold (Yes), or give it to the camp folk (No)?"
+msgstr "留下这 2000 金币（是），还是分给营地的人（否）？"
+
+msgid "A cold campfire"
+msgstr "熄灭的营火"
+
+msgid "One of the lost retainers slept here. In the ashes lies a pouch of coins."
+msgstr "有个走失的随从在这里过过夜。灰烬里有一袋钱币。"
+
+msgid "A faerie ring"
+msgstr "仙女环"
+
+msgid "You step into the ring of mushrooms and feel lucky. +10 Luck temporary."
+msgstr "你们踏进那圈蘑菇，觉得运气来了。幸运临时 +10。"
+
+msgid "The sawpit"
+msgstr "锯木坑"
+
+msgid "Logs for the palisade, and the smell of fresh sawdust. The camp builds with what the valley gives."
+msgstr "给木栅用的原木，还有新锯末的气味。营地用的都是山谷里现成的东西。"
+
+msgid "The lord's wine: one cask, and it is nearly empty."
+msgstr "领主的酒：只剩一桶，也快见底了。"
+
+msgid "Logs for the rest of the palisade"
+msgstr "留着修完木栅的原木"
+
+msgid "A log to sit on"
+msgstr "一截可以坐的木头"
+
+msgid "The well"
+msgstr "水井"
+
+msgid "The first thing the camp dug. The water is cold and tastes of iron."
+msgstr "营地挖的第一口井。井水冰凉，带着铁锈味。"
+
+msgid "Supply wagon"
+msgstr "辎重车"
+
+msgid "The last wagon of the train that came through the gate. One wheel is lashed with rope."
+msgstr "穿过大门的车队只剩下这一辆车，一只轮子用绳子捆着。"
+
+msgid "Timber cart"
+msgstr "运木车"
+
+msgid "Logs from the valley, for the palisade."
+msgstr "从山谷里运来的原木，修木栅用的。"
+
+msgid "A straw target, full of holes"
+msgstr "一个草靶，上面全是窟窿"
+
+msgid "The edge of the plateau"
+msgstr "台地边缘"
+
+msgid "Below, the valley and its stream; beyond the downs, the sea. Smoke rises from nowhere else."
+msgstr "下面是山谷和溪流，丘陵那边是大海。除了这里，再没有别处冒烟。"
+
+msgid "Leave the cave"
+msgstr "离开洞穴"
+
+msgid "A crack in the rock"
+msgstr "岩石上的一道裂缝"
+
+msgid "Crate with the lord's seal"
+msgstr "盖着领主印的木箱"
+
+msgid "A crate of grain. The wax on it bears a lord's seal."
+msgstr "一箱粮食，封蜡上压着领主的印。"
+
+msgid "Under the grain lies a sack, its seal unbroken."
+msgstr "粮食底下压着一只袋子，封印完好。"
+
+msgid "You find some grain that the spiders have not spoiled."
+msgstr "你找到一些没被蜘蛛糟蹋的粮食。"
+
+msgid "Bag"
+msgstr "袋子"
+
+msgid "A torn banner caught on the rocks"
+msgstr "挂在石头上的破旗"
+
+msgid "Torn cloth caught on the rocks."
+msgstr "挂在石头上的破布。"
+
+msgid "A white wolf on a torn banner. You roll it up and take it."
+msgstr "破旗上绣着一头白狼。你们把它卷起来带走了。"
+
+msgid "The air where time stands still"
+msgstr "时间静止的地方"
+
+msgid "The air is still now. Whatever was caught here has gone."
+msgstr "空气已经平静下来。困在这里的东西已经走了。"
+
+msgid "Time moves again. In the instant before it does, you see a star fall burning into a far land, and things that are not men climbing out of the fire. Then the spiders around you finish their leap."
+msgstr "时间重新动了起来。就在那一刹那之前，你看见一颗星星燃烧着坠落在遥远的土地上，有不是人的东西从火里爬了出来。然后你身边的蜘蛛扑完了那一跃。"

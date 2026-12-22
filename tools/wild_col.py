@@ -1,0 +1,1 @@
+SOLID = ['bcage', 'bookpost', 'fishrack', 'hidetent', 'hullribs', 'leanto', 'logstack', 'lookpost', 'loot', 'oldgun', 'orecart', 'oreheap', 'palis', 'perch', 'pithead', 'plankpile', 'reedhut', 'sawbuck', 'serpidol', 'totem', 'upboat', 'ventcone', 'warflag', 'wattle', 'thorn', 'reedwall', 'wreckwall', 'screen', 'washline']

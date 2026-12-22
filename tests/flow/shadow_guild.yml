@@ -1,0 +1,85 @@
+id: flow
+title: guild flow
+world: mm6
+mode: faithful
+mods: {fixture: /home/claude/exiles_build/out/mods}
+steps:
+  - new_game_flow: {start_map: pillarpass.odm}
+  - setup_shortcut: {kind: immortal, value: true}
+  - advance_runtime: {seconds: 0.5, present_dialogs: true}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - speak_npc: {source_id: 7139}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "The three companies"}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - assert: {qbit_set: [150126]}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - speak_npc: {source_id: 7134}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "Join the Guild"}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - assert: {qbit_set: [150122]}
+  - console: {line: "qbit set 150047"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - speak_npc: {source_id: 7134}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "Join the Guild"}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - assert: {qbit_set: [150067, 150124]}
+  - assert: {qbit_clear: [150122]}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - load_map: {map: unsworn_hideout.blv}
+  - advance_runtime: {seconds: 1, present_dialogs: true}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - play_lua: {source: "click(22); wait(3); log(\"22> \"..status()); close(); close()"}
+  - play_lua: {source: "if door_state(14) ~= \"open\" then error(\"door 14 is \"..door_state(14)) end"}
+  - play_lua: {source: "click(25); wait(3); log(\"25> \"..status()); close(); close()"}
+  - play_lua: {source: "click(26); wait(3); log(\"26> \"..status()); close(); close()"}
+  - play_lua: {source: "click(25); wait(3); log(\"25> \"..status()); close(); close()"}
+  - play_lua: {source: "log(\"door 15 \"..door_state(15))"}
+  - play_lua: {source: "log(\"door 16 \"..door_state(16))"}
+  - play_lua: {source: "log(\"door 17 \"..door_state(17))"}
+  - play_lua: {source: "log(\"door 19 \"..door_state(19))"}
+  - play_lua: {source: "log(\"door 20 \"..door_state(20))"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - execute_event: {id: 30}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "Turn the table over"}
+  - advance_runtime: {seconds: 4, present_dialogs: true}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - assert: {qbit_set: [150138]}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - execute_event: {id: 37}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "No one"}
+  - advance_runtime: {seconds: 4, present_dialogs: true}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - play_lua: {source: "if door_state(18) ~= \"open\" then error(\"door 18 is \"..door_state(18)) end"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - execute_event: {id: 16}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "Bram"}
+  - advance_runtime: {seconds: 4, present_dialogs: true}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - assert: {qbit_set: [150057]}
+  - play_lua: {source: "if door_state(13) ~= \"open\" then error(\"door 13 is \"..door_state(13)) end"}
+  - play_lua: {source: "click(20); wait(0.6); log(\"20> \"..status()); close(); close()"}
+  - assert: {qbit_set: [150056]}
+  - play_lua: {source: "log(\"medal \"..item_count(14117))"}
+  - grant_item: {item_id: 14114}
+  - play_lua: {source: "click(6); wait(3); log(\"6> \"..status()); close(); close()"}
+  - play_lua: {source: "if door_state(7) ~= \"open\" then error(\"door 7 is \"..door_state(7)) end"}
+  - execute_event: {id: 21}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - select_topic: {kind: map_transition_confirm, action_id: 0}
+  - advance_runtime: {seconds: 2, follow_map_move: true}
+  - assert: {map: pillarpass.odm, party_position: {x: 5376, y: -18688, radius: 300}}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - assert: {qbit_set: [150123]}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - speak_npc: {source_id: 7134}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "key"}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - assert: {qbit_set: [150068, 150125]}
+  - assert: {qbit_clear: [150124]}

@@ -1,0 +1,10 @@
+id: exiles_quest
+world: mm6
+mods: {fixture: fixture}
+steps:
+  - new_game_flow: {}
+  - load_map: {map: pillarpass.odm}
+  - execute_event: {id: 61241}
+  - assert: {qbit_set: 150062}
+  - execute_event: {id: 61242}
+  - assert: {qbit_set: 150063}

@@ -1,0 +1,213 @@
+id: flow
+title: guild flow
+world: mm6
+mode: faithful
+mods: {fixture: /home/claude/exiles_build/out/mods}
+steps:
+  - new_game_flow: {start_map: pillarpass.odm}
+  - setup_shortcut: {kind: immortal, value: true}
+  - advance_runtime: {seconds: 0.5, present_dialogs: true}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - speak_npc: {source_id: 7137}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "Join the Fold"}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - assert: {qbit_set: [150114]}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - load_map: {map: shepherds_fold.blv}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - play_lua: {source: "click(9); wait(0.6); log(\"9> \"..status()); close(); close()"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - load_map: {map: pillarpass.odm}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - speak_npc: {source_id: 7137}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "bale of wool"}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - assert: {qbit_set: [150111, 150115]}
+  - assert: {qbit_clear: [150114]}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - load_map: {map: shepherds_fold.blv}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - play_lua: {source: "click(4); wait(0.6); log(\"4> \"..status()); close(); close()"}
+  - play_lua: {source: "click(6); wait(0.6); log(\"6> \"..status()); close(); close()"}
+  - play_lua: {source: "click(4); wait(2); log(\"4> \"..status()); close(); close()"}
+  - play_lua: {source: "click(5); wait(2); log(\"5> \"..status()); close(); close()"}
+  - play_lua: {source: "click(6); wait(2); log(\"6> \"..status()); close(); close()"}
+  - play_lua: {source: "click(7); wait(2); log(\"7> \"..status()); close(); close()"}
+  - assert: {qbit_set: [150117]}
+  - play_lua: {source: "if door_state(5) ~= \"open\" then error(\"door 5 is \"..door_state(5)) end"}
+  - play_lua: {source: "click(23); wait(0.6); log(\"23> \"..status()); close(); close()"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - load_map: {map: pillarpass.odm}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - speak_npc: {source_id: 7137}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "first winter"}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - assert: {qbit_set: [150112, 150116]}
+  - assert: {qbit_clear: [150115]}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - load_map: {map: shepherds_fold.blv}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - play_lua: {source: "click(10); wait(0.6); log(\"10> \"..status()); close(); close()"}
+  - play_lua: {source: "click(11); wait(4); log(\"11> \"..status()); close(); close()"}
+  - play_lua: {source: "if door_state(1) ~= \"open\" then error(\"door 1 is \"..door_state(1)) end"}
+  - play_lua: {source: "click(12); wait(0.6); log(\"12> \"..status()); close(); close()"}
+  - play_lua: {source: "click(14); wait(4); log(\"14> \"..status()); close(); close()"}
+  - play_lua: {source: "if door_state(2) ~= \"open\" then error(\"door 2 is \"..door_state(2)) end"}
+  - play_lua: {source: "click(15); wait(0.6); log(\"15> \"..status()); close(); close()"}
+  - play_lua: {source: "click(16); wait(4); log(\"16> \"..status()); close(); close()"}
+  - play_lua: {source: "if door_state(3) ~= \"open\" then error(\"door 3 is \"..door_state(3)) end"}
+  - play_lua: {source: "click(17); wait(0.6); log(\"17> \"..status()); close(); close()"}
+  - play_lua: {source: "click(18); wait(4); log(\"18> \"..status()); close(); close()"}
+  - play_lua: {source: "if door_state(4) ~= \"open\" then error(\"door 4 is \"..door_state(4)) end"}
+  - set_pose: {map: shepherds_fold.blv, x: 2400, y: 0, z: 4, yaw_degrees: 0}
+  - advance_runtime: {seconds: 1, present_dialogs: true}
+  - play_lua: {source: "clear_hostiles(3000); wait(5); clear_hostiles(3000); wait(5)"}
+  - assert: {qbit_set: [150118]}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - execute_event: {id: 21}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "Take them to the camp"}
+  - advance_runtime: {seconds: 4, present_dialogs: true}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - assert: {qbit_set: [150119]}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end; wait(0.5); close()"}
+  - execute_event: {id: 2}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - select_topic: {kind: map_transition_confirm, action_id: 0}
+  - advance_runtime: {seconds: 2, follow_map_move: true}
+  - assert: {map: pillarpass.odm, party_position: {x: 1843, y: -17950, radius: 300}}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - assert: {qbit_set: [150121]}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - speak_npc: {source_id: 7137}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "white hall"}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - assert: {qbit_set: [150113]}
+  - assert: {qbit_clear: [150116]}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - speak_npc: {source_id: 7139}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "The chimes"}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - assert: {qbit_set: [150131]}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - speak_npc: {source_id: 7139}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "winter grain"}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - console: {line: "qbit set 150067"}
+  - console: {line: "qbit set 150101"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - speak_npc: {source_id: 7139}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "Thirty sacks"}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - assert: {qbit_set: [150127, 150128]}
+  - console: {line: "qbit set 150069"}
+  - console: {line: "qbit set 150103"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - speak_npc: {source_id: 7139}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "chronicle"}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - assert: {qbit_set: [150130]}
+  - assert: {qbit_clear: [150126]}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - speak_npc: {source_id: 7140}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "Cut him free"}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - assert: {qbit_set: [150050]}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - speak_npc: {source_id: 7138}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "The song"}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - speak_npc: {source_id: 7136}
+  - advance_runtime: {seconds: 0.2, present_dialogs: true}
+  - select_topic: {match_label: "The long stable"}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - play_lua: {source: "click(329); wait(0.6); log(\"329> \"..status()); close(); close()"}
+  - play_lua: {source: "click(330); wait(0.6); log(\"330> \"..status()); close(); close()"}
+  - play_lua: {source: "click(331); wait(0.6); log(\"331> \"..status()); close(); close()"}
+  - play_lua: {source: "click(332); wait(0.6); log(\"332> \"..status()); close(); close()"}
+  - assert: {qbit_set: [150132, 150133, 150134, 150135]}
+  - play_lua: {source: "wait(4)"}
+  - play_lua: {source: "click(333); wait(0.6); log(\"333> \"..status()); close(); close()"}
+  - assert: {qbit_set: [150137]}
+  - play_lua: {source: "click(334); wait(0.6); log(\"334> \"..status()); close(); close()"}
+  - play_lua: {source: "click(307); wait(0.6); log(\"307> \"..status()); close(); close()"}
+  - play_lua: {source: "click(306); wait(0.6); log(\"306> \"..status()); close(); close()"}
+  - play_lua: {source: "click(203); wait(0.6); log(\"203> \"..status()); close(); close()"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end; wait(0.5); close()"}
+  - execute_event: {id: 324}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - select_topic: {kind: map_transition_confirm, action_id: 0}
+  - advance_runtime: {seconds: 2, follow_map_move: true}
+  - assert: {map: shepherds_fold.blv, party_position: {x: -2208, y: -2420, radius: 300}}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - load_map: {map: pillarpass.odm}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end; wait(0.5); close()"}
+  - execute_event: {id: 325}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - select_topic: {kind: map_transition_confirm, action_id: 0}
+  - advance_runtime: {seconds: 2, follow_map_move: true}
+  - assert: {map: shepherds_fold.blv, party_position: {x: -2368, y: 0, radius: 300}}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end; wait(0.5); close()"}
+  - execute_event: {id: 1}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - select_topic: {kind: map_transition_confirm, action_id: 0}
+  - advance_runtime: {seconds: 2, follow_map_move: true}
+  - assert: {map: pillarpass.odm, party_position: {x: -1536, y: -16076, radius: 300}}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end; wait(0.5); close()"}
+  - execute_event: {id: 301}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - select_topic: {kind: map_transition_confirm, action_id: 0}
+  - advance_runtime: {seconds: 2, follow_map_move: true}
+  - assert: {map: dragoon_stable.blv, party_position: {x: 160, y: 0, radius: 300}}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end; wait(0.5); close()"}
+  - execute_event: {id: 1}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - select_topic: {kind: map_transition_confirm, action_id: 0}
+  - advance_runtime: {seconds: 2, follow_map_move: true}
+  - assert: {map: pillarpass.odm, party_position: {x: 13312, y: -16232, radius: 300}}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end; wait(0.5); close()"}
+  - execute_event: {id: 292}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - select_topic: {kind: map_transition_confirm, action_id: 0}
+  - advance_runtime: {seconds: 2, follow_map_move: true}
+  - assert: {map: unsworn_hideout.blv, party_position: {x: -232, y: -1400, radius: 300}}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end; wait(0.5); close()"}
+  - execute_event: {id: 1}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - select_topic: {kind: map_transition_confirm, action_id: 0}
+  - advance_runtime: {seconds: 2, follow_map_move: true}
+  - assert: {map: pillarpass.odm, party_position: {x: 13568, y: -6656, radius: 300}}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end; wait(0.5); close()"}
+  - execute_event: {id: 59}
+  - advance_runtime: {seconds: 0.3, present_dialogs: true}
+  - select_topic: {kind: map_transition_confirm, action_id: 0}
+  - advance_runtime: {seconds: 2, follow_map_move: true}
+  - assert: {map: foothillcave.blv, party_position: {x: 192, y: 0, radius: 300}}
+  - play_lua: {source: "for i=1,6 do if not close() then break end end"}

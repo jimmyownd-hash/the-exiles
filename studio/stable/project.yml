@@ -1,0 +1,27 @@
+format: 0
+id: dragoon_stable
+name: The Dragoons' Stable
+world: mm6
+kind: indoor
+profile: dungeon
+units: {plan_grid: 512, snap: 8}
+map_stats:
+  id: 9684
+  reference: 6d06.blv
+  slots:
+    - {monster: Skeleton, tier: 1, per_marker: [2, 4], weight: 60}
+    - {monster: BBat, tier: 2, per_marker: [2, 3], weight: 40}
+neighbours:
+  - id: exit:mesa
+    to: pillarpass.odm
+    kind: door
+    arrival: [13312, -19968, 2112]
+    arrival_hint: In the middle of the ring of stones on the flat top of the mountain.
+    direction: 90
+  - id: exit:pass
+    to: pillarpass.odm
+    kind: door
+    arrival: [13312, -16232, 800]
+    arrival_hint: In front of the stable door.
+    direction: 90
+notes: "A dungeon of the personal story mod The Exiles: the stable of the Ironfist Dragoons, who lost their horses at the gate."

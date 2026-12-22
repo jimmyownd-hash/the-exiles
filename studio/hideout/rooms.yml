@@ -1,0 +1,983 @@
+format: 0
+themes:
+- id: theme:brick
+  wall:
+    texture: d1wcntr
+    size: [128, 256]
+  floor:
+    texture: d5flora
+    size: [128, 128]
+  ceiling:
+    texture: bmplnk
+    size: [256, 256]
+- id: theme:den
+  wall:
+    texture: d2wlbctr
+    size: [128, 256]
+  floor:
+    texture: t4f1
+    size: [128, 128]
+  ceiling:
+    texture: bmplnk
+    size: [256, 256]
+- id: theme:rich
+  wall:
+    texture: d1wctra
+    size: [128, 256]
+  floor:
+    texture: t4f1
+    size: [128, 128]
+  ceiling:
+    texture: d2flor2
+    size: [128, 128]
+- id: theme:tunnel
+  wall:
+    texture: d2ceil4
+    size: [256, 256]
+  floor:
+    texture: D2flor5
+    size: [128, 128]
+  ceiling:
+    texture: d2ceil4
+    size: [256, 256]
+- id: theme:old
+  wall:
+    texture: tews
+    size: [128, 256]
+  floor:
+    texture: D8florF
+    size: [128, 128]
+  ceiling:
+    texture: tewd
+    size: [256, 256]
+- id: theme:look5
+  wall:
+    texture: d2wlbmed
+    size: [256, 256]
+  floor:
+    texture: t4f1
+    size: [128, 128]
+  ceiling:
+    texture: d2ceil1
+    size: [256, 256]
+  bands:
+  - height: 16
+    surface:
+      texture: bemdk2
+      size: [128, 16]
+  - height: 112
+    surface:
+      texture: mnwl1
+      size: [256, 96]
+  - height: 124
+    surface:
+      texture: bemh16c
+      size: [256, 12]
+  reveal:
+    texture: bmplnk
+    size: [256, 256]
+- id: theme:look6
+  wall:
+    texture: the__vdam
+    size: [128, 128]
+  floor:
+    texture: egyceila
+    size: [128, 128]
+  ceiling:
+    texture: ctceil2
+    size: [128, 128]
+  bands:
+  - height: 64
+    surface:
+      texture: bd1rail
+      size: [128, 64]
+  - height: 72
+    surface:
+      texture: ch3tprev
+      size: [64, 8]
+  reveal:
+    texture: bmplnk
+    size: [256, 256]
+- id: theme:look7
+  wall:
+    texture: mnwl1
+    size: [256, 256]
+  floor:
+    texture: t4f1
+    size: [128, 128]
+  ceiling:
+    texture: d2ceil1
+    size: [256, 256]
+  bands:
+  - height: 16
+    surface:
+      texture: bemdk2
+      size: [128, 16]
+  reveal:
+    texture: bmplnk
+    size: [256, 256]
+- id: theme:look8
+  wall:
+    texture: d1wlbctr
+    size: [256, 256]
+  floor:
+    texture: d5flora
+    size: [128, 128]
+  ceiling:
+    texture: d2ceil1
+    size: [256, 256]
+  bands:
+  - height: 96
+    surface:
+      texture: d1medbw
+      size: [256, 96]
+  - height: 112
+    surface:
+      texture: d5trima
+      size: [64, 16]
+- id: theme:look9
+  wall:
+    texture: the__vdam
+    size: [128, 128]
+  floor:
+    texture: cekr4
+    size: [128, 128]
+  ceiling:
+    texture: ctceil2
+    size: [128, 128]
+  bands:
+  - height: 64
+    surface:
+      texture: bd1rail
+      size: [128, 64]
+  - height: 72
+    surface:
+      texture: ch3tprev
+      size: [64, 8]
+  reveal:
+    texture: bmplnk
+    size: [256, 256]
+- id: theme:look10
+  wall:
+    texture: d8dore
+    size: [128, 128]
+  floor:
+    texture: graysq
+    size: [128, 128]
+  ceiling:
+    texture: d2ceil1
+    size: [256, 256]
+  reveal:
+    texture: d8dore
+    size: [128, 128]
+- id: theme:look11
+  wall:
+    texture: d2skulbs
+    size: [128, 128]
+  floor:
+    texture: d8florf
+    size: [128, 128]
+  ceiling:
+    texture: tewd
+    size: [256, 256]
+  bands:
+  - height: 256
+    surface:
+      texture: d2niche2
+      size: [256, 256]
+  reveal:
+    texture: tewd
+    size: [256, 256]
+- id: theme:look12
+  wall:
+    texture: d2wlbmed
+    size: [256, 256]
+  floor:
+    texture: d8florf
+    size: [128, 128]
+  ceiling:
+    texture: tewd
+    size: [256, 256]
+  bands:
+  - height: 192
+    surface:
+      texture: d2wlbmed
+      size: [256, 256]
+- id: theme:look13
+  wall:
+    texture: ch3tpbv
+    size: [128, 128]
+  floor:
+    texture: ctflor2
+    size: [128, 128]
+  ceiling:
+    texture: ctceil1
+    size: [128, 128]
+  bands:
+  - height: 64
+    surface:
+      texture: bd1rail
+      size: [128, 64]
+  - height: 128
+    surface:
+      texture: ch3topb
+      size: [64, 64]
+  reveal:
+    texture: ch3tpbv
+    size: [128, 128]
+defaults: {theme: 'theme:brick', ambient: 12}
+rooms:
+- id: room:foot
+  name: The cellar
+  outline:
+  - [-288, -256]
+  - [288, -256]
+  - [288, 256]
+  - [-288, 256]
+  floor: 0
+  ceiling: 224
+  theme: theme:brick
+  ambient: 18
+  store: true
+  platforms:
+  - id: plat:dustless
+    at: [176, -176]
+    size: [64, 64]
+    rise: 72
+    surface:
+      texture: cr64
+      size: [64, 64]
+  - id: plat:sign
+    at: [-120, 244]
+    size: [128, 16]
+    rise: 120
+    surface:
+      texture: sign11
+      size: [64, 32]
+- id: room:sneak
+  name: The low way
+  path:
+  - [0, 288, 0]
+  - [0, 560, -48]
+  - [-160, 720, -96]
+  - [-160, 960, -96]
+  width: 160
+  floor: 0
+  ceiling: 208
+  theme: theme:tunnel
+- id: room:cross
+  name: The den
+  outline:
+  - [-336, 992]
+  - [16, 992]
+  - [272, 1240]
+  - [272, 1576]
+  - [16, 1824]
+  - [-336, 1824]
+  - [-592, 1576]
+  - [-592, 1240]
+  floor: -96
+  ceiling: 192
+  theme: theme:look5
+  pillars:
+  - outline:
+    - [-380, 1188]
+    - [-324, 1188]
+    - [-324, 1244]
+    - [-380, 1244]
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+  - outline:
+    - [4, 1188]
+    - [60, 1188]
+    - [60, 1244]
+    - [4, 1244]
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+  - outline:
+    - [4, 1572]
+    - [60, 1572]
+    - [60, 1628]
+    - [4, 1628]
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+  - outline:
+    - [-380, 1572]
+    - [-324, 1572]
+    - [-324, 1628]
+    - [-380, 1628]
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+  platforms:
+  - id: plat:oath
+    at: [-160, 1408]
+    size: [144, 48]
+    rise: 72
+    surface:
+      texture: tews
+      size: [128, 256]
+  - id: plat:tab0
+    at: [-448, 1408]
+    size: [56, 104]
+    rise: 44
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:tab1
+    at: [128, 1408]
+    size: [56, 104]
+    rise: 44
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  beams:
+  - path:
+    - [-549, 1200]
+    - [229, 1200]
+    width: 24
+    depth: 24
+    bottom: 168
+    surface:
+      texture: bmplnk
+      size: &id001 [256, 256]
+  - path:
+    - [-591, 1408]
+    - [271, 1408]
+    width: 24
+    depth: 24
+    bottom: 168
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-549, 1616]
+    - [229, 1616]
+    width: 24
+    depth: 24
+    bottom: 168
+    surface:
+      texture: bmplnk
+      size: *id001
+- id: room:dice
+  name: The gaming room
+  outline:
+  - [-1504, 1088]
+  - [-624, 1088]
+  - [-624, 1728]
+  - [-1504, 1728]
+  floor: -96
+  ceiling: 160
+  theme: theme:look6
+  platforms:
+  - id: plat:dice
+    at: [-1064, 1408]
+    size: [224, 128]
+    rise: 44
+    surface:
+      texture: deskside
+      size: [64, 64]
+    top_surface:
+      texture: d6uniqa
+      size: [256, 256]
+    visible: false
+  - id: plat:stool0
+    at: [-1216, 1408]
+    size: [40, 40]
+    rise: 26
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  - id: plat:stool1
+    at: [-912, 1408]
+    size: [40, 40]
+    rise: 26
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  - id: plat:bar
+    at: [-1456, 1408]
+    size: [56, 320]
+    rise: 64
+    surface:
+      texture: dkwsde
+      size: [128, 256]
+    visible: false
+  beams:
+  - path:
+    - [-1284, 1089]
+    - [-1284, 1727]
+    width: 20
+    depth: 20
+    bottom: 140
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-1064, 1089]
+    - [-1064, 1727]
+    width: 20
+    depth: 20
+    bottom: 140
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-844, 1089]
+    - [-844, 1727]
+    width: 20
+    depth: 20
+    bottom: 140
+    surface:
+      texture: bmplnk
+      size: *id001
+- id: room:fence
+  name: The fence's shop
+  outline:
+  - [304, 1088]
+  - [1184, 1088]
+  - [1184, 1728]
+  - [304, 1728]
+  floor: -96
+  ceiling: 160
+  theme: theme:look7
+  store: true
+  platforms:
+  - id: plat:shelf0
+    at: [400, 1700]
+    size: [160, 40]
+    rise: 168
+    surface:
+      texture: bookcas1
+      size: [256, 256]
+    visible: false
+  - id: plat:shelf1
+    at: [1088, 1700]
+    size: [160, 40]
+    rise: 168
+    surface:
+      texture: bookcas1
+      size: [256, 256]
+    visible: false
+  - id: plat:counter
+    at: [744, 1296]
+    size: [320, 64]
+    rise: 48
+    surface:
+      texture: deskside
+      size: [64, 64]
+    top_surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  beams:
+  - path:
+    - [524, 1089]
+    - [524, 1727]
+    width: 22
+    depth: 22
+    bottom: 138
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [744, 1089]
+    - [744, 1727]
+    width: 22
+    depth: 22
+    bottom: 138
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [964, 1089]
+    - [964, 1727]
+    width: 22
+    depth: 22
+    bottom: 138
+    surface:
+      texture: bmplnk
+      size: *id001
+- id: room:cells
+  name: The back room
+  outline:
+  - [528, 1760]
+  - [1040, 1760]
+  - [1040, 2208]
+  - [528, 2208]
+  floor: -96
+  ceiling: 128
+  theme: theme:brick
+  platforms:
+  - id: plat:post
+    at: [784, 2160]
+    size: [24, 48]
+    rise: 112
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+  - id: plat:cstraw
+    at: [640, 2112]
+    size: [160, 128]
+    rise: 4
+    solid: false
+    surface:
+      texture: straw
+      size: [256, 256]
+- id: room:gallery
+  name: The quiet gallery
+  outline:
+  - [-352, 1856]
+  - [32, 1856]
+  - [32, 2944]
+  - [-352, 2944]
+  floor: -96
+  ceiling: 192
+  theme: theme:look8
+  platforms:
+  - id: plat:gsign
+    at: [-320, 1904]
+    size: [24, 96]
+    rise: 112
+    surface:
+      texture: sign11
+      size: [64, 32]
+  - id: plat:bell0
+    at: [-240, 2064]
+    size: [192, 128]
+    rise: 4
+    surface:
+      texture: t1f3
+      size: [128, 128]
+  - id: plat:bell1
+    at: [-80, 2224]
+    size: [192, 128]
+    rise: 4
+    surface:
+      texture: t1f3
+      size: [128, 128]
+  - id: plat:bell2
+    at: [-240, 2384]
+    size: [192, 128]
+    rise: 4
+    surface:
+      texture: t1f3
+      size: [128, 128]
+  - id: plat:bell3
+    at: [-80, 2544]
+    size: [192, 128]
+    rise: 4
+    surface:
+      texture: t1f3
+      size: [128, 128]
+  - id: plat:bell4
+    at: [-240, 2704]
+    size: [192, 128]
+    rise: 4
+    surface:
+      texture: t1f3
+      size: [128, 128]
+  - id: plat:gsign2
+    at: [0, 2880]
+    size: [24, 96]
+    rise: 112
+    surface:
+      texture: sign11
+      size: [64, 32]
+  beams:
+  - path:
+    - [-351, 2128]
+    - [31, 2128]
+    width: 22
+    depth: 22
+    bottom: 170
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-351, 2400]
+    - [31, 2400]
+    width: 22
+    depth: 22
+    bottom: 170
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-351, 2672]
+    - [31, 2672]
+    width: 22
+    depth: 22
+    bottom: 170
+    surface:
+      texture: bmplnk
+      size: *id001
+- id: room:alcove
+  name: The listening post
+  outline:
+  - [-704, 2304]
+  - [-384, 2304]
+  - [-384, 2560]
+  - [-704, 2560]
+  floor: -96
+  ceiling: 128
+  theme: theme:look8
+- id: room:hall
+  name: The guildmaster's hall
+  outline:
+  - [-424, 2976]
+  - [104, 2976]
+  - [480, 3296]
+  - [480, 3744]
+  - [104, 4064]
+  - [-424, 4064]
+  - [-800, 3744]
+  - [-800, 3296]
+  floor: -96
+  ceiling: 320
+  theme: theme:look9
+  ambient: 16
+  pillars:
+  - outline:
+    - [-508, 3236]
+    - [-452, 3236]
+    - [-452, 3292]
+    - [-508, 3292]
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+  - outline:
+    - [132, 3236]
+    - [188, 3236]
+    - [188, 3292]
+    - [132, 3292]
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+  - outline:
+    - [132, 3748]
+    - [188, 3748]
+    - [188, 3804]
+    - [132, 3804]
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+  - outline:
+    - [-508, 3748]
+    - [-452, 3748]
+    - [-452, 3804]
+    - [-508, 3804]
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+  levels:
+  - id: level:dais
+    outline:
+    - [-352, 3808]
+    - [32, 3808]
+    - [32, 4000]
+    - [-352, 4000]
+    floor: -64
+    surface:
+      texture: t4f1
+      size: [128, 128]
+  platforms:
+  - id: plat:carpet
+    at: [-160, 3488]
+    size: [512, 256]
+    rise: 2
+    solid: false
+    surface:
+      texture: carpt01
+      size: [512, 256]
+  - id: plat:desk
+    at: [-160, 3744]
+    size: [192, 64]
+    rise: 48
+    surface:
+      texture: deskside
+      size: [64, 64]
+    top_surface:
+      texture: desktop
+      size: [128, 64]
+    visible: false
+  - id: plat:case0
+    at: [-544, 3520]
+    size: [40, 192]
+    rise: 168
+    surface:
+      texture: bookcas2
+      size: [256, 256]
+  - id: plat:case1
+    at: [224, 3520]
+    size: [40, 192]
+    rise: 168
+    surface:
+      texture: bookcas2
+      size: [256, 256]
+  - id: plat:sigil
+    at: [-160, 4052]
+    size: [112, 24]
+    rise: 112
+    surface:
+      texture: the__eye
+      size: [128, 128]
+      fit: true
+    base: 88
+  beams:
+  - path:
+    - [-742, 3248]
+    - [422, 3248]
+    width: 28
+    depth: 32
+    bottom: 288
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-799, 3520]
+    - [479, 3520]
+    width: 28
+    depth: 32
+    bottom: 288
+    surface:
+      texture: bmplnk
+      size: *id001
+  - path:
+    - [-742, 3792]
+    - [422, 3792]
+    width: 28
+    depth: 32
+    bottom: 288
+    surface:
+      texture: bmplnk
+      size: *id001
+- id: room:strong
+  name: The strongroom
+  outline:
+  - [-1536, 3264]
+  - [-832, 3264]
+  - [-832, 3776]
+  - [-1536, 3776]
+  floor: -96
+  ceiling: 128
+  theme: theme:look10
+  platforms:
+  - id: plat:iou
+    at: [-1184, 3312]
+    size: [192, 56]
+    rise: 48
+    surface:
+      texture: cr64
+      size: [64, 64]
+- id: room:stair
+  name: The oath stair
+  path:
+  - [-1184, 3808, -96]
+  - [-1184, 4640, -416]
+  - [-1648, 4640, -480]
+  width: 192
+  floor: -96
+  ceiling: 128
+  theme: theme:tunnel
+- id: room:oath
+  name: The hall of the first oath
+  outline:
+  - [-2424, 4112]
+  - [-1992, 4112]
+  - [-1680, 4424]
+  - [-1680, 4856]
+  - [-1992, 5168]
+  - [-2424, 5168]
+  - [-2736, 4856]
+  - [-2736, 4424]
+  floor: -480
+  ceiling: -96
+  theme: theme:look11
+  ambient: 14
+  pillars:
+  - outline:
+    - [-2484, 4364]
+    - [-2412, 4364]
+    - [-2412, 4436]
+    - [-2484, 4436]
+  - outline:
+    - [-2004, 4364]
+    - [-1932, 4364]
+    - [-1932, 4436]
+    - [-2004, 4436]
+  - outline:
+    - [-2004, 4844]
+    - [-1932, 4844]
+    - [-1932, 4916]
+    - [-2004, 4916]
+  - outline:
+    - [-2484, 4844]
+    - [-2412, 4844]
+    - [-2412, 4916]
+    - [-2484, 4916]
+  levels:
+  - id: level:well
+    outline:
+    - [-2304, 4544]
+    - [-2112, 4544]
+    - [-2112, 4736]
+    - [-2304, 4736]
+    floor: -512
+    surface:
+      texture: mystrya
+      size: [128, 128]
+  platforms:
+  - id: plat:bob
+    at: [-1808, 4480]
+    size: [104, 56]
+    rise: 14
+    surface:
+      texture: d6wlactr
+      size: [128, 256]
+  - id: plat:names
+    at: [-2208, 4192]
+    size: [256, 32]
+    rise: 136
+    surface:
+      texture: tews
+      size: [128, 256]
+- id: room:port
+  name: The portrait room
+  outline:
+  - [-2528, 5200]
+  - [-1888, 5200]
+  - [-1888, 5680]
+  - [-2528, 5680]
+  floor: -480
+  ceiling: -224
+  theme: theme:look12
+  ambient: 16
+  platforms:
+  - id: plat:pa
+    at: [-2400, 5664]
+    size: [128, 24]
+    rise: 128
+    surface:
+      texture: the__tolly
+      size: [128, 128]
+      fit: true
+    base: 56
+  - id: plat:pb
+    at: [-2208, 5664]
+    size: [128, 24]
+    rise: 128
+    surface:
+      texture: the__bram
+      size: [128, 128]
+      fit: true
+    base: 56
+  - id: plat:pc
+    at: [-2016, 5664]
+    size: [128, 24]
+    rise: 128
+    surface:
+      texture: the__wen
+      size: [128, 128]
+      fit: true
+    base: 56
+  - id: plat:board
+    at: [-2208, 5472]
+    size: [160, 40]
+    rise: 48
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+- id: room:trophy
+  name: The trophy room
+  outline:
+  - [-3296, 4384]
+  - [-2768, 4384]
+  - [-2768, 4896]
+  - [-3296, 4896]
+  floor: -480
+  ceiling: -224
+  theme: theme:look13
+  ambient: 20
+  platforms:
+  - id: plat:tr_a
+    at: [-3192, 4488]
+    size: [72, 72]
+    rise: 56
+    surface:
+      texture: the__ring
+      size: [128, 128]
+      fit: true
+    top_surface:
+      texture: t1w11a
+      size: [128, 128]
+  - id: plat:tr_b
+    at: [-3032, 4488]
+    size: [72, 72]
+    rise: 56
+    surface:
+      texture: the__cloak
+      size: [128, 128]
+      fit: true
+    top_surface:
+      texture: t1w11a
+      size: [128, 128]
+  - id: plat:tr_c
+    at: [-2872, 4488]
+    size: [72, 72]
+    rise: 56
+    surface:
+      texture: the__medal
+      size: [128, 128]
+      fit: true
+    top_surface:
+      texture: t1w11a
+      size: [128, 128]
+- id: room:chute
+  name: The house's share
+  path:
+  - [-1240, 1760, -96]
+  - [-1240, 2600, -96]
+  - [-1400, 2800, -96]
+  - [-1400, 3232, -96]
+  width: 128
+  floor: -96
+  ceiling: 104
+  theme: theme:tunnel
+- id: room:back
+  name: The guildmaster's back door
+  path:
+  - [640, 2240, -96]
+  - [640, 3000, -96]
+  - [900, 3200, -96]
+  - [900, 3520, -96]
+  - [512, 3520, -96]
+  width: 128
+  floor: -96
+  ceiling: 104
+  theme: theme:tunnel
+openings:
+- {id: 'open:foot_sneak', from: 'room:foot', to: 'room:sneak', width: full, height: 200}
+- {id: 'open:sneak_cross', from: 'room:sneak', to: 'room:cross', width: full, height: 200}
+- {id: 'open:dice_cross', from: 'room:dice', to: 'room:cross', width: 160, height: 200}
+- {id: 'open:cross_fence', from: 'room:cross', to: 'room:fence', width: 160, height: 200}
+- {id: 'open:cross_gallery', from: 'room:cross', to: 'room:gallery', width: 160, height: 200}
+- {id: 'open:fence_cells', from: 'room:fence', to: 'room:cells', width: 160, height: 200}
+- {id: 'open:gallery_alcove', from: 'room:gallery', to: 'room:alcove', width: 192, height: 200}
+- {id: 'open:gallery_hall', from: 'room:gallery', to: 'room:hall', width: 224, height: 160, shape: arch, apex: 236}
+- {id: 'open:strong_hall', from: 'room:strong', to: 'room:hall', width: 160, height: 200}
+- {id: 'open:strong_stair', from: 'room:strong', to: 'room:stair', width: 160, height: 200}
+- {id: 'open:stair_oath', from: 'room:stair', to: 'room:oath', width: full, height: 224}
+- {id: 'open:oath_port', from: 'room:oath', to: 'room:port', width: 192, height: 152, shape: arch, apex: 224}
+- {id: 'open:trophy_oath', from: 'room:trophy', to: 'room:oath', width: 160, height: 200}
+- {id: 'open:dice_chute', from: 'room:dice', to: 'room:chute', width: full, height: 200}
+- {id: 'open:chute_strong', from: 'room:chute', to: 'room:strong', width: full, height: 200}
+- {id: 'open:cells_back', from: 'room:cells', to: 'room:back', width: full, height: 200}
+- {id: 'open:hall_back', from: 'room:hall', to: 'room:back', width: full, height: 200}

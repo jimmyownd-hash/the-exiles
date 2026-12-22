@@ -1,0 +1,634 @@
+format: 0
+start:
+  room: room:mouth
+  at: [192, 0]
+  facing: e
+doors:
+- id: door:nook
+  opening: open:hall_nook
+  surface:
+    texture: d2ceil4
+    size: [256, 256]
+  secret: true
+  notes: A slab of the cave's own rock.
+lights:
+- id: light:throat
+  room: room:throat
+  at: [1700, 0]
+  radius: 900
+  color: [235, 165, 95]
+  notes: The last torch the scouts left.
+- id: light:nest_rift
+  room: room:nest
+  at: [5080, -1500]
+  radius: 1300
+  color: [150, 84, 220]
+  notes: The rift itself, cold and blue, as the picture at the door promises.
+- id: light:exit_glow
+  room: room:mouth
+  offset: [-300, 0]
+  radius: 1400
+  color: [255, 255, 239]
+  notes: Daylight from the way out.
+- id: light:gallery
+  room: room:gallery
+  radius: 1000
+  color: [235, 170, 110]
+- id: light:grotto
+  room: room:grotto
+  radius: 1000
+  color: [60, 230, 190]
+  notes: The fungus glows green.
+- id: light:hall_a
+  room: room:hall
+  offset: [-320, 256]
+  radius: 900
+  color: [172, 212, 158]
+  notes: Fungus glow.
+- id: light:hall_b
+  room: room:hall
+  offset: [384, -256]
+  radius: 800
+  color: [172, 212, 158]
+- id: light:lair_a
+  room: room:lair
+  offset: [-640, 0]
+  radius: 1300
+  color: [150, 190, 130]
+- id: light:lair_b
+  room: room:lair
+  offset: [640, 128]
+  radius: 1300
+  color: [150, 190, 130]
+  notes: A dull red by the hoard.
+- id: light:mouth
+  room: room:mouth
+  radius: 1200
+  color: [255, 255, 255]
+  notes: Daylight from the mouth.
+- id: light:nest
+  room: room:nest
+  radius: 900
+  color: [96, 96, 170]
+- id: light:nook
+  room: room:nook
+  radius: 500
+  color: [226, 212, 158]
+- id: light:rift
+  room: room:nest
+  at: [5760, -1216]
+  radius: 900
+  color: [96, 96, 170]
+  notes: The violet light of the great rift.
+- id: light:roost
+  room: room:roost
+  radius: 900
+  color: [185, 199, 212]
+- id: light:store
+  room: room:store
+  radius: 800
+  color: [212, 212, 158]
+- id: light:store_lamp
+  room: room:store
+  at: [3820, 1840]
+  radius: 900
+  color: [235, 170, 95]
+- id: light:hall_warm
+  room: room:hall
+  at: [3300, 300]
+  radius: 1100
+  color: [170, 130, 95]
+- id: light:roost_day
+  room: room:roost
+  at: [700, -1500]
+  radius: 1200
+  color: [170, 190, 220]
+- id: light:lair_mid
+  room: room:lair
+  at: [7300, 300]
+  radius: 1500
+  color: [120, 160, 120]
+- id: light:mouth_moss
+  room: room:mouth
+  at: [700, 200]
+  radius: 1000
+  color: [150, 120, 90]
+- id: light:gallery_b
+  room: room:gallery
+  at: [2700, -1700]
+  radius: 900
+  color: [215, 150, 92]
+chests:
+- id: chest:cache
+  room: room:nook
+  offset: [0, -192]
+  kind: ch1
+  treasure_level: 2
+  random_items: 3
+  gold: 200
+- id: chest:eggs
+  room: room:nest
+  at: [5800, -1500]
+  kind: ch1
+  treasure_level: 2
+  random_items: 3
+  trap_level: 1
+- id: chest:hoard
+  room: room:lair
+  at: [8064, -64]
+  kind: ch1
+  treasure_level: 2
+  random_items: 4
+  gold: 300
+- id: chest:pack
+  room: room:gallery
+  at: [3136, -1840]
+  kind: ch1
+  treasure_level: 2
+  random_items: 2
+  gold: 150
+  notes: The dead scout's pack on the ledge.
+spawns:
+- id: spawn:descent_bats
+  room: room:descent
+  at: [5056, 128]
+  slot: 1
+- id: spawn:descent_bats_b
+  room: room:descent
+  at: [5568, -128]
+  slot: 1
+- id: spawn:gallery_bats
+  room: room:gallery
+  at: [3095, -1693]
+  slot: 1
+- id: spawn:gallery_cobras
+  room: room:gallery
+  at: [3095, -1560]
+  slot: 2
+- id: spawn:grotto_cobras_a
+  room: room:grotto
+  at: [1485, 1295]
+  slot: 2
+- id: spawn:grotto_cobras_b
+  room: room:grotto
+  at: [2099, 1682]
+  slot: 2
+- id: spawn:hall_cobras_a
+  room: room:hall
+  at: [3264, -64]
+  slot: 2
+- id: spawn:hall_cobras_b
+  room: room:hall
+  at: [4176, -64]
+  slot: 2
+- id: spawn:hall_spiders_a
+  room: room:hall
+  at: [3712, 704]
+  slot: 3
+- id: spawn:hall_spiders_b
+  room: room:hall
+  at: [4160, 320]
+  slot: 3
+- id: spawn:hall_spiders_c
+  room: room:hall
+  at: [3652, -320]
+  slot: 3
+- id: spawn:item_grotto
+  room: room:grotto
+  at: [1800, 1560]
+  kind: item
+  treasure_level: 2
+- id: spawn:item_hall
+  room: room:hall
+  at: [4192, -96]
+  kind: item
+  treasure_level: 1
+- id: spawn:item_lair_a
+  room: room:lair
+  at: [7120, 112]
+  kind: item
+  treasure_level: 1
+- id: spawn:item_lair_b
+  room: room:lair
+  at: [7936, -640]
+  kind: item
+  treasure_level: 2
+- id: spawn:item_nest
+  room: room:nest
+  at: [5200, -1650]
+  kind: item
+  treasure_level: 2
+- id: spawn:item_roost
+  room: room:roost
+  at: [250, -1300]
+  kind: item
+  treasure_level: 1
+- id: spawn:item_scout
+  room: room:hall
+  at: [3232, 672]
+  kind: item
+  treasure_level: 2
+- id: spawn:item_store
+  room: room:store
+  offset: [256, -128]
+  kind: item
+  treasure_level: 1
+- id: spawn:lair_cobras
+  room: room:lair
+  at: [7360, -896]
+  slot: 2
+- id: spawn:lair_cobras_b
+  room: room:lair
+  at: [7105, 800]
+  slot: 2
+- id: spawn:lair_spiders_a
+  room: room:lair
+  at: [6592, -512]
+  slot: 3
+- id: spawn:lair_spiders_b
+  room: room:lair
+  at: [6720, 640]
+  slot: 3
+- id: spawn:mouth_bats_a
+  room: room:mouth
+  offset: [128, 192]
+  slot: 1
+- id: spawn:mouth_bats_b
+  room: room:mouth
+  offset: [256, -192]
+  slot: 1
+- id: spawn:nest_spiders_a
+  room: room:nest
+  at: [5211, -1381]
+  slot: 3
+- id: spawn:nest_spiders_b
+  room: room:nest
+  at: [5655, -1217]
+  slot: 3
+- id: spawn:nest_spiders_c
+  room: room:nest
+  at: [5496, -1160]
+  slot: 3
+- id: spawn:roost_bats_a
+  room: room:roost
+  at: [400, -1500]
+  slot: 1
+- id: spawn:roost_bats_b
+  room: room:roost
+  at: [1094, -1668]
+  slot: 1
+- id: spawn:roost_bats_c
+  room: room:roost
+  at: [1033, -1269]
+  slot: 1
+- id: spawn:store_cobras
+  room: room:store
+  offset: [-192, 256]
+  slot: 2
+- id: spawn:store_spiders
+  room: room:store
+  offset: [128, 128]
+  slot: 3
+monsters:
+- id: mon:brood_a
+  room: room:lair
+  monster: 634
+  at: [7936, -320]
+  facing: w
+  hostile: true
+  group: 71
+- id: mon:brood_b
+  room: room:lair
+  monster: 634
+  at: [7936, 128]
+  facing: w
+  hostile: true
+  group: 71
+- id: mon:frozen_a
+  room: room:nest
+  monster: 634
+  at: [5600, -1056]
+  facing: n
+  hostile: true
+  group: 72
+  dormant: true
+  notes: Frozen mid-leap in the great rift.
+- id: mon:frozen_b
+  room: room:nest
+  monster: 634
+  at: [5888, -1344]
+  facing: w
+  hostile: true
+  group: 72
+  dormant: true
+- id: mon:frozen_c
+  room: room:nest
+  monster: 634
+  at: [5888, -1088]
+  facing: nw
+  hostile: true
+  group: 72
+  dormant: true
+- id: mon:mother
+  room: room:lair
+  monster: 20512
+  at: [6976, 144]
+  facing: w
+  hostile: true
+  group: 71
+  name: Spider Mother
+decorations:
+- id: deco:bones_hall
+  room: room:hall
+  decoration: dec19
+  at: [4128, -160]
+- id: deco:bones_lair_a
+  room: room:lair
+  decoration: dec19
+  at: [7700, 900]
+- id: deco:bones_lair_b
+  room: room:lair
+  decoration: dec19
+  at: [6464, 0]
+- id: deco:bones_nest
+  room: room:nest
+  decoration: dec19
+  at: [5200, -1300]
+- id: deco:bones_roost
+  room: room:roost
+  decoration: dec19
+  at: [330, -1180]
+- id: deco:frozen_scout
+  room: room:nest
+  decoration: dec05
+  at: [5728, -1120]
+  notes: The adventurer the spiders were leaping at, frozen with them.
+- id: deco:keg
+  room: room:store
+  decoration: smlbarel
+  at: [3936, 1856]
+- id: deco:mush_g1
+  room: room:grotto
+  decoration: mushrm01
+  at: [1300, 1800]
+- id: deco:mush_g2
+  room: room:grotto
+  decoration: mushrm02
+  at: [2300, 1350]
+- id: deco:mush_g3
+  room: room:grotto
+  decoration: mushrm03
+  at: [1500, 1150]
+- id: deco:mush_g4
+  room: room:grotto
+  decoration: mushrm01
+  at: [2200, 1900]
+- id: deco:mushroom_a
+  room: room:mouth
+  decoration: mushrm01
+  at: [1100, 380]
+- id: deco:mushroom_b
+  room: room:hall
+  decoration: mushrm02
+  at: [4260, 820]
+- id: deco:rift_crystal_1
+  room: room:nest
+  decoration: crclstr
+  at: [5080, -1560]
+- id: deco:rift_crystal_2
+  room: room:nest
+  decoration: crys5
+  at: [5300, -1650]
+- id: deco:rift_crystal_3
+  room: room:nest
+  decoration: crys6
+  at: [4990, -1150]
+- id: deco:rubble_1
+  room: room:nest
+  decoration: 6rock01
+  at: [5860, -1300]
+- id: deco:rubble_2
+  room: room:nest
+  decoration: 6rock02
+  at: [5850, -1050]
+- id: deco:rubble_3
+  room: room:nest
+  decoration: 6rock03
+  at: [5640, -1340]
+- id: deco:scout
+  room: room:hall
+  decoration: dec05
+  at: [3296, 736]
+- id: deco:skulls_lair
+  room: room:lair
+  decoration: dec19
+  at: [8000, -150]
+- id: deco:d1
+  room: room:grotto
+  decoration: the_exiles_glowcaps
+  at: [1250, 1500]
+  facing: 10
+- id: deco:d2
+  room: room:grotto
+  decoration: the_exiles_glowcaps
+  at: [1900, 1150]
+  facing: 80
+- id: deco:d3
+  room: room:grotto
+  decoration: the_exiles_glowcaps
+  at: [2150, 1700]
+  facing: 200
+- id: deco:d4
+  room: room:grotto
+  decoration: the_exiles_glowcaps
+  at: [1650, 1850]
+  facing: 140
+- id: deco:d5
+  room: room:grotto
+  decoration: the_exiles_glowcaps
+  at: [2350, 1450]
+  facing: 300
+- id: deco:d6
+  room: room:nest
+  decoration: the_exiles_crystals
+  at: [5150, -1480]
+  facing: 0
+- id: deco:d7
+  room: room:nest
+  decoration: the_exiles_crystals
+  at: [5480, -1560]
+  facing: 120
+- id: deco:d8
+  room: room:nest
+  decoration: the_exiles_crystals
+  at: [5900, -1100]
+  facing: 240
+- id: deco:d9
+  room: room:nest
+  decoration: the_exiles_eggs
+  at: [5250, -1150]
+  facing: 30
+- id: deco:d10
+  room: room:nest
+  decoration: the_exiles_eggs
+  at: [5760, -1500]
+  facing: 90
+- id: deco:d11
+  room: room:lair
+  decoration: the_exiles_cocoon
+  at: [6700, -700]
+  facing: 20
+- id: deco:d12
+  room: room:lair
+  decoration: the_exiles_cocoon
+  at: [7500, 850]
+  facing: 140
+- id: deco:d13
+  room: room:lair
+  decoration: the_exiles_cocoon
+  at: [7000, 500]
+  facing: 260
+- id: deco:d14
+  room: room:lair
+  decoration: the_exiles_cocoon
+  at: [7850, 150]
+  facing: 200
+- id: deco:d15
+  room: room:lair
+  decoration: the_exiles_eggs
+  at: [6500, 300]
+  facing: 60
+- id: deco:d16
+  room: room:lair
+  decoration: the_exiles_eggs
+  at: [7300, -500]
+  facing: 150
+- id: deco:d17
+  room: room:lair
+  decoration: the_exiles_eggs
+  at: [7700, 600]
+  facing: 10
+- id: deco:d18
+  room: room:lair
+  decoration: the_exiles_webveil
+  at: [6420, -120]
+  facing: 20
+- id: deco:d19
+  room: room:lair
+  decoration: the_exiles_webveil
+  at: [7250, 150]
+  facing: 75
+- id: deco:d20
+  room: room:lair
+  decoration: the_exiles_webveil
+  at: [7650, -350]
+  facing: 130
+- {id: 'deco:d21', room: 'room:lair', decoration: the_exiles_webwall, wall: 0, along: 0.5, height: 120}
+- {id: 'deco:d22', room: 'room:lair', decoration: the_exiles_webwall, wall: 2, along: 0.5, height: 120}
+- {id: 'deco:d23', room: 'room:lair', decoration: the_exiles_webwall, wall: 4, along: 0.5, height: 120}
+- {id: 'deco:d24', room: 'room:lair', decoration: the_exiles_webwall, wall: 6, along: 0.5, height: 120}
+- {id: 'deco:d25', room: 'room:nest', decoration: the_exiles_webwall, wall: 1, along: 0.5, height: 90}
+- {id: 'deco:d26', room: 'room:nest', decoration: the_exiles_webwall, wall: 3, along: 0.5, height: 90}
+- {id: 'deco:d27', room: 'room:hall', decoration: the_exiles_webwall, wall: 2, along: 0.5, height: 80}
+- {id: 'deco:d28', room: 'room:hall', decoration: the_exiles_webwall, wall: 5, along: 0.5, height: 80}
+- id: deco:d29
+  room: room:hall
+  decoration: the_exiles_cocoon
+  at: [3900, -300]
+  facing: 40
+- id: deco:d30
+  room: room:hall
+  decoration: the_exiles_webveil
+  at: [4150, 150]
+  facing: 85
+- id: deco:d31
+  room: room:store
+  decoration: the_exiles_grainheap
+  at: [4080, 1900]
+  facing: 0
+- id: deco:d32
+  room: room:store
+  decoration: the_exiles_grainheap
+  at: [3500, 1950]
+  facing: 120
+- id: deco:d33
+  room: room:store
+  decoration: the_exiles_hanglamp
+  at: [3820, 1840]
+  facing: 0
+  height: 150
+  hangs: true
+- id: deco:st0
+  room: room:mouth
+  decoration: stlmite1
+  at: [330, -380]
+- id: deco:st1
+  room: room:hall
+  decoration: stlmite2
+  at: [3150, 760]
+- id: deco:st2
+  room: room:hall
+  decoration: stlmite1
+  at: [4300, -420]
+- id: deco:st3
+  room: room:hall
+  decoration: stlmite3
+  at: [3400, -200]
+- id: deco:st4
+  room: room:roost
+  decoration: stlmite1
+  at: [260, -1650]
+- id: deco:st5
+  room: room:roost
+  decoration: stlmite2
+  at: [1150, -1850]
+- id: deco:st6
+  room: room:roost
+  decoration: stlmite3
+  at: [1250, -1250]
+- id: deco:st7
+  room: room:gallery
+  decoration: stlmite1
+  at: [2560, -1860]
+- id: deco:st8
+  room: room:gallery
+  decoration: stlmite3
+  at: [3560, -1560]
+- {id: 'deco:d34', room: 'room:mouth', decoration: the_exiles_webwall, wall: 1, along: 0.5, height: 110}
+- {id: 'deco:d35', room: 'room:mouth', decoration: the_exiles_webwall, wall: 4, along: 0.5, height: 110}
+- {id: 'deco:d36', room: 'room:roost', decoration: the_exiles_webwall, wall: 2, along: 0.5, height: 110}
+- {id: 'deco:d37', room: 'room:gallery', decoration: the_exiles_webwall, wall: 3, along: 0.5, height: 110}
+- id: deco:d38
+  room: room:mouth
+  decoration: the_exiles_roots
+  at: [500, 300]
+  facing: 40
+  height: 240
+  hangs: true
+- id: deco:d39
+  room: room:mouth
+  decoration: the_exiles_roots
+  at: [1050, -150]
+  facing: 40
+  height: 240
+  hangs: true
+- id: deco:d40
+  room: room:roost
+  decoration: the_exiles_roots
+  at: [700, -1700]
+  facing: 40
+  height: 330
+  hangs: true
+exits:
+- id: exit:mouth
+  room: room:mouth
+  wall: west
+  size: [256, 256]
+  surface:
+    texture: D2LgDor
+    size: [256, 256]
+  to: exit:pass
+relations:
+- of: [20512]
+  toward: party
+  relation: hostile

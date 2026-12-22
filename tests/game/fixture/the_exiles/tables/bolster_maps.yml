@@ -1,0 +1,11 @@
+# Same as New Sorpigal (151) and the Abandoned Temple (153) in OpenYAMM's bolster_maps: continent 3 (Enroth).
+- number: 9682
+  note: Pillar Pass
+  continent: 3
+  weather: x
+  profs_max_rarity: 10
+- number: 9681
+  note: Foothill Cave
+  continent: 3
+  spells: x
+  summons: x

@@ -1,0 +1,402 @@
+{
+"manger": [
+63.9,
+-1.9,
+false
+],
+"saddlerack": [
+100.3,
+-1.3,
+false
+],
+"trough": [
+42.0,
+0.0,
+false
+],
+"bunk": [
+52.0,
+0.0,
+false
+],
+"desk": [
+71.0,
+0.0,
+false
+],
+"banner": [
+184.0,
+0.0,
+true
+],
+"lances": [
+182.1,
+3.9,
+true
+],
+"tack": [
+63.6,
+10.4,
+true
+],
+"haypile": [
+119.0,
+0.0,
+false
+],
+"quintain": [
+156.0,
+0.0,
+false
+],
+"dutypost": [
+142.0,
+0.0,
+false
+],
+"tiltpost": [
+119.5,
+0.0,
+false
+],
+"ghosthorse": [
+184.0,
+0.0,
+false
+],
+"loom": [
+150.0,
+0.0,
+false
+],
+"woolbale": [
+58.0,
+0.0,
+false
+],
+"fleeces": [
+46.0,
+0.0,
+false
+],
+"crooks": [
+139.6,
+2.0,
+true
+],
+"pew": [
+84.0,
+0.0,
+false
+],
+"chimes": [
+97.0,
+0.0,
+false
+],
+"bellstand": [
+61.3,
+-0.3,
+false
+],
+"dicetable": [
+73.0,
+0.0,
+false
+],
+"bar": [
+93.0,
+0.0,
+false
+],
+"shelf": [
+168.0,
+0.0,
+false
+],
+"counter": [
+91.3,
+0.0,
+false
+],
+"coinheap": [
+48.0,
+0.0,
+false
+],
+"webwall": [
+180.0,
+0.0,
+true
+],
+"webcorner": [
+140.0,
+0.0,
+true
+],
+"webveil": [
+240.0,
+0.0,
+false
+],
+"cocoon": [
+169.7,
+-1.2,
+false
+],
+"eggs": [
+31.9,
+0.0,
+false
+],
+"crystals": [
+121.4,
+-4.0,
+false
+],
+"glowcaps": [
+52.6,
+0.0,
+false
+],
+"grainheap": [
+52.0,
+0.0,
+false
+],
+"hanglamp": [
+92.0,
+0.0,
+false
+],
+"roots": [
+162.2,
+12.0,
+false
+],
+"smalltable": [
+66.0,
+0.0,
+false
+],
+"stool": [
+29.1,
+-1.1,
+false
+],
+"oldpillar": [
+271.0,
+0.0,
+false
+],
+"emptystone": [
+75.0,
+0.0,
+false
+],
+"wolfstone": [
+146.0,
+0.0,
+false
+],
+"hitchrail": [
+84.0,
+0.0,
+false
+],
+"crookpost": [
+168.5,
+-0.1,
+false
+],
+"bridles": [
+34.3,
+0.0,
+false
+],
+"dullhorn": [
+29.4,
+18.2,
+false
+],
+"palis": [
+302.4,
+-110.0,
+false
+],
+"hidetent": [
+299.5,
+-15.8,
+false
+],
+"totem": [
+330.0,
+-30.0,
+false
+],
+"spit": [
+106.0,
+-10.0,
+false
+],
+"bcage": [
+120.0,
+6.0,
+false
+],
+"warflag": [
+328.4,
+-30.0,
+false
+],
+"snest": [
+66.1,
+-17.1,
+false
+],
+"shed": [
+28.1,
+-6.2,
+false
+],
+"serpidol": [
+274.9,
+-30.0,
+false
+],
+"leanto": [
+175.0,
+-20.0,
+false
+],
+"loot": [
+117.0,
+-4.0,
+false
+],
+"lookpost": [
+396.4,
+-40.4,
+false
+],
+"hullribs": [
+342.7,
+-9.0,
+false
+],
+"reedhut": [
+310.3,
+-40.3,
+false
+],
+"fishrack": [
+137.9,
+-15.0,
+false
+],
+"bookpost": [
+94.0,
+-6.0,
+false
+],
+"perch": [
+139.0,
+-20.0,
+false
+],
+"oldgun": [
+73.0,
+-10.2,
+false
+],
+"upboat": [
+53.0,
+0.0,
+false
+],
+"pithead": [
+306.1,
+-32.8,
+false
+],
+"orecart": [
+103.0,
+-3.0,
+false
+],
+"oreheap": [
+123.1,
+-10.0,
+false
+],
+"sawbuck": [
+135.0,
+-11.0,
+false
+],
+"logstack": [
+130.2,
+-16.2,
+false
+],
+"plankpile": [
+107.0,
+-6.0,
+false
+],
+"ventcone": [
+113.0,
+-20.0,
+false
+],
+"crust": [
+26.0,
+-8.0,
+false
+],
+"wattle": [
+188.4,
+-90.1,
+false
+],
+"thorn": [
+190.4,
+-92.2,
+false
+],
+"reedwall": [
+240.9,
+-80.0,
+false
+],
+"wreckwall": [
+224.2,
+-90.1,
+false
+],
+"screen": [
+222.0,
+-80.0,
+false
+],
+"bedroll": [
+33.8,
+-2.0,
+false
+],
+"washline": [
+199.0,
+-40.0,
+false
+],
+"drift": [
+72.1,
+-7.9,
+false
+],
+"wrack": [
+15.4,
+-6.0,
+false
+]
+}

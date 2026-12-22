@@ -1,0 +1,57 @@
+# The camp's people on MM6 portraits; the six tent retainers are hired in their tents (a profession, no topics). Brother Aldous (7109) stands in the Seer's house (450) and speaks for him.
+- number: 7101
+  name: Lord Ironfist
+  portrait: 33
+  house: 2101
+- number: 7102
+  name: Lord Kilburn
+  portrait: 994
+  house: 2101
+- number: 7103
+  name: Quartermaster
+  portrait: 254
+  house: 2102
+- number: 7104
+  name: Messenger
+  portrait: 405
+- number: 7105
+  name: Sir Gallant
+  portrait: 429
+- number: 7106
+  name: Retainer's Wife
+  portrait: 354
+- number: 7107
+  name: Huntsman
+  portrait: 125
+- number: 7108
+  name: Peasant
+  portrait: 399
+- number: 7111
+  name: Osgar
+  house: 2111
+  profession: 29
+- number: 7112
+  name: Hilda
+  house: 2112
+  profession: 33
+- number: 7113
+  name: Wat
+  house: 2113
+  profession: 5
+- number: 7114
+  name: Edric
+  house: 2114
+  profession: 35
+- number: 7115
+  name: Bram
+  house: 2115
+  profession: 25
+- number: 7116
+  name: Alden
+  house: 2116
+  profession: 63
+- number: 7109
+  name: Brother Aldous
+  portrait: 887
+  house: 450
+  title: The Seer's Acolyte

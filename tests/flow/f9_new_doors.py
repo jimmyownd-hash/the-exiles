@@ -1,0 +1,7 @@
+mp('dragoon_stable.blv')
+click(31)
+lua('wait(3)'); door(3,'open')
+mp('unsworn_hideout.blv')
+click(45); click(47); lua('wait(3)'); door(21,'open'); door(22,'open')
+mp('shepherds_fold.blv')
+click(27); click(29); lua('wait(3)'); door(6,'open'); door(7,'open')

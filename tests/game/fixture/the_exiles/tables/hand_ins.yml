@@ -1,0 +1,197 @@
+# Every step that ends a journal quest: the game shows its quest marker (grey ?, gold when ready).
+- topic: 61242
+  requires_qbits:
+  - 150062
+  forbids_qbits:
+  - 150063
+  consume_item: 0
+  consume_count: 1
+  reward_item: 180
+  reward_gold: 0
+  reward_experience: 0
+  set_qbits:
+  - 150063
+  - 150051
+  clear_qbits:
+  - 150062
+  text: 'The messenger sent you? Good. I have more mouths than hands, and this land is wider than I thought. From today you are my vanguard: you go where my knights cannot be spared. Here, take this stone for your trouble. Then speak to Lord Kilburn. He will have work for you.'
+  show: quest_state
+- topic: 61209
+  requires_qbits:
+  - 150005
+  - 150031
+  - 150032
+  - 150033
+  - 150034
+  forbids_qbits: []
+  consume_item: 0
+  consume_count: 1
+  reward_item: 0
+  reward_gold: 2000
+  reward_experience: 2000
+  set_qbits:
+  - 150006
+  - 150054
+  clear_qbits:
+  - 150005
+  text: The pillars are up? And the banner is flying? Splendid! From this day the land belongs to King Ragnar. For the time being, of course, I shall look after it for him. Here is your reward. Please take it. One more thing. My huntsman has come across someone in the valley. Ask him about it; you will find him by the tents on the south side of the camp.
+  show: quest_state
+- topic: 61211
+  requires_qbits:
+  - 150009
+  forbids_qbits: []
+  consume_item: 14104
+  consume_count: 1
+  reward_item: 14105
+  reward_gold: 1000
+  reward_experience: 3000
+  set_qbits:
+  - 150010
+  - 150064
+  clear_qbits:
+  - 150009
+  text: The first hut in the valley is finished at last! It is only straw and sticks, but it is a hut. Take this badge. Whoever sees it will know that you were my vanguard. As for the valley, I mean to name it after my cousin. The town had better carry our family name for now. If it comes to nothing, the King's name will not be shamed. The peasant says the island is larger than it looks, and that on still nights he smells smoke from the north-west. If there are others here, I want to know before they know of me. Go west past the tarn, over the saddle, and look. Do not let yourselves be seen.
+  show: quest_state
+  not_ready_text: No stake, no foundation. No foundation, no hut. And that peasant says that with no hut, no one will come. Be off with you.
+- topic: 61244
+  requires_qbits:
+  - 150064
+  - 150066
+  forbids_qbits:
+  - 150065
+  consume_item: 0
+  consume_count: 1
+  reward_item: 0
+  reward_gold: 2000
+  reward_experience: 2000
+  set_qbits:
+  - 150065
+  clear_qbits:
+  - 150064
+  text: Banners, camps, and a walled town with a dragon over it. So we are not alone. Whoever holds that town will hold this island; that much is plain. We must grow stronger before they come looking for us. You have done well. Take this.
+  show: quest_state
+  not_ready_text: Well? What lies beyond the forest?
+- topic: 61224
+  requires_qbits:
+  - 150007
+  forbids_qbits:
+  - 150098
+  consume_item: 0
+  consume_count: 1
+  reward_item: 0
+  reward_gold: 0
+  reward_experience: 2000
+  set_qbits:
+  - 150098
+  - 150008
+  - 150055
+  clear_qbits:
+  - 150007
+  text: Your lord wishes to know how to bring in people who will serve him? That secret is not to be had for nothing. Very well, I will go to his tent myself. I mean to bargain with him face to face. Tell your lord I am on my way.
+  show: quest_state
+- topic: 61263
+  requires_qbits:
+  - 150001
+  forbids_qbits: []
+  consume_item: 14101
+  consume_count: 3
+  reward_item: 0
+  reward_gold: 1000
+  reward_experience: 2000
+  set_qbits:
+  - 150002
+  - 150052
+  clear_qbits:
+  - 150001
+  text: All of them are accounted for now, one way or another. I have marked them in the roll. My lord told me to give you this reward. Please take it. The Quartermaster in the supply tent on the west rise is worried sick about the grain. Go and see him.
+  show: quest_state
+- topic: 61253
+  requires_qbits:
+  - 150080
+  forbids_qbits: []
+  consume_item: 14107
+  consume_count: 1
+  reward_item: 0
+  reward_gold: 500
+  reward_experience: 1500
+  set_qbits:
+  - 150081
+  clear_qbits:
+  - 150080
+  text: 'That is it. Torn, and the wolf has lost an ear, but that is it. My thanks. Here, and do not argue: a knight pays his debts.'
+  show: quest_state
+  not_ready_text: No sign of it? Look where the spiders keep what they take.
+- topic: 61217
+  requires_qbits:
+  - 150003
+  forbids_qbits: []
+  consume_item: 14102
+  consume_count: 1
+  reward_item: 0
+  reward_gold: 1000
+  reward_experience: 3000
+  set_qbits:
+  - 150004
+  - 150053
+  clear_qbits:
+  - 150003
+  text: Let me see the seal... yes, this is our grain! Well done. Here is your reward. Please take it. From today the supply tent is open for business, so come and buy whatever you need. As for the prices, well, there is no other shop here. My lord has been asking for you. Go up to his tent.
+  show: quest_state
+  not_ready_text: Without the grain I can only boil bark soup for everyone. Hurry to the cave at the foot of the hill.
+- topic: 61246
+  requires_qbits:
+  - 150070
+  - 150071
+  - 150072
+  - 150073
+  - 150074
+  forbids_qbits:
+  - 150075
+  consume_item: 0
+  consume_count: 1
+  reward_item: 0
+  reward_gold: 1000
+  reward_experience: 1000
+  set_qbits:
+  - 150075
+  clear_qbits:
+  - 150070
+  text: Four more. I will put them with the others. Perhaps one day the gate opens and I ride home with a full bag. Perhaps not. Here, the lord pays me for carrying letters I cannot carry; you have earned this more than I have.
+  show: quest_state
+  not_ready_text: Have you gathered them all? The box has room.
+- topic: 61223
+  requires_qbits:
+  - 150011
+  forbids_qbits: []
+  consume_item: 14106
+  consume_count: 1
+  reward_item: 0
+  reward_gold: 500
+  reward_experience: 0
+  set_qbits:
+  - 150012
+  clear_qbits:
+  - 150011
+  text: What a fang! No wonder that knight said the snakes here are bigger than those of Varn. Here is the bounty my lord promised. Please take it.
+  show: quest_state
+  not_ready_text: That snake is still alive. I saw it again yesterday among the rocks.
+- topic: 61258
+  requires_qbits:
+  - 150085
+  - 150086
+  - 150087
+  - 150088
+  forbids_qbits:
+  - 150089
+  consume_item: 0
+  consume_count: 1
+  reward_item: 0
+  reward_gold: 500
+  reward_experience: 1500
+  set_qbits:
+  - 150089
+  clear_qbits:
+  - 150085
+  text: Deer in the hollow, goats on the ridge, and something with claws on the rock. Now I know where to hunt and where not to. That will feed the camp through the winter. Take this, and my thanks.
+  show: quest_state
+  not_ready_text: Three places. The hollow, the rock, the ridge.

@@ -1,0 +1,70 @@
+# Six items on existing MM6 art (picture and ground sprite copied from the named MM6 item).
+- number: 14101
+  picture: ring1   # same art as MM6's Fine Ring
+  name: Retainer's Token
+  value: 0
+  equip_stat: N / A
+  skill_group: Misc
+  unidentified_name: Retainer's Token
+  sprite: 334
+  description: "Quest Item: A copper clasp. The name of a small village in Varn is carved on the back."
+  content_flags: QuestItem
+- number: 14102
+  picture: pouch1   # same art as MM6's Leather Pouch
+  name: Sealed Grain Sack
+  value: 0
+  equip_stat: N / A
+  skill_group: Misc
+  unidentified_name: Sealed Grain Sack
+  sprite: 349
+  description: "Quest Item: A sack of grain under the wax seal of the supply tent, stamped with the Ironfist arms."
+  content_flags: QuestItem
+- number: 14103
+  picture: scroll5   # same art as MM6's letters
+  name: Lord Ironfist's Letter
+  value: 0
+  equip_stat: N / A
+  skill_group: Misc
+  unidentified_name: Lord Ironfist's Letter
+  sprite: 337
+  description: "Quest Item: A sealed letter addressed \"To my great and munificent lord, King Ragnar of Varn\"."
+  content_flags: QuestItem
+- number: 14104
+  picture: club1   # same art as MM6's Root Club
+  name: Foundation Stake
+  value: 0
+  equip_stat: N / A
+  skill_group: Misc
+  unidentified_name: Foundation Stake
+  sprite: 318
+  description: "Quest Item: A sharpened stake with spider silk still clinging to it."
+  content_flags: QuestItem
+- number: 14105
+  picture: amulet4   # same art as MM6's Ancient Amulet
+  name: Vanguard Badge
+  value: 0
+  equip_stat: N / A
+  skill_group: Misc
+  unidentified_name: Vanguard Badge
+  sprite: 335
+  description: "An old copper badge bearing the Ironfist arms. There is no name on the back."
+- number: 14106
+  picture: tooth   # same art as MM6's Tooth
+  name: Snake's Fang
+  value: 0
+  equip_stat: N / A
+  skill_group: Misc
+  unidentified_name: Snake's Fang
+  sprite: 386
+  description: "Quest Item: A fang longer than a man's hand."
+  content_flags: QuestItem
+- number: 14107
+  picture: scroll5   # a rolled cloth: same art as the letter (MM6 scroll), to check by eye
+  name: White Wolf Banner
+  value: 0
+  equip_stat: N / A
+  skill_group: Misc
+  unidentified_name: White Wolf Banner
+  sprite: 337
+  description: "Quest Item: Lord Kilburn's banner. A white wolf on blue, torn, one ear missing."
+  content_flags: QuestItem

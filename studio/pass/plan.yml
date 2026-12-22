@@ -1,0 +1,143 @@
+format: 0
+level: L1
+pitch: "The first year after the exile. The party appears by a faint glimmer under the shut gate in the north, where a lone messenger keeps watch by a pillar. A switchback road runs down to the exiles' camp on its plateau. A tarn on the west shelf falls in two falls to the valley's stream. A ridge and a ravine in the east; in the south the quiet valley with the wandering peasant's hut, the site of the first hut, a pond, a rock field and the cave in the foothills where the stolen grain went."
+datum: sea_level
+spaces:
+  - {id: zone:gate, name: The gate, kind: zone, purpose: "The defile, the gate, the messenger's pillar and the arrival glimmer. No spawns."}
+  - id: zone:pass_road
+    name: The pass road
+    kind: zone
+    purpose: "The switchback road from the gate to the camp, and the wreck of the pack train."
+    population:
+      - {id: pop:road_suckers, slot: 2, groups: 1, per_marker: [3, 5]}
+  - {id: zone:camp, name: The exiles' camp, kind: zone, purpose: "The starting-area town on its plateau: tents, the smith, the drill ground, the cookfire. No spawns."}
+  - {id: zone:lookout, name: The Homeward Lookout, kind: zone, purpose: "A crag over the camp from which the gate can be seen."}
+  - id: zone:shelf
+    name: The tarn shelf
+    kind: zone
+    purpose: "The west shelf with the tarn; lost retainers 1 and 2."
+    population:
+      - {id: pop:tarn_suckers, slot: 2, groups: 1, per_marker: [3, 5]}
+      - {id: pop:shelf_suckers, slot: 3, groups: 1, per_marker: [3, 5]}
+  - id: zone:west_crag
+    name: The west crag
+    kind: zone
+    purpose: "The west boundary point, high over the tarn."
+    population:
+      - {id: pop:crag_suckers, slot: 3, groups: 1, per_marker: [3, 5]}
+  - id: zone:east_ridge
+    name: The east ridge
+    kind: zone
+    purpose: "The east boundary point."
+    population:
+      - {id: pop:ridge_suckers, slot: 2, groups: 1, per_marker: [3, 5]}
+  - id: zone:ravine
+    name: The ravine
+    kind: zone
+    purpose: "A sheer-walled dead end under the ridge: the wounded third retainer and a nest of snakes."
+    population:
+      - {id: pop:ravine_cobras, slot: 1, groups: 1, per_marker: [3, 5]}
+  - id: zone:valley_edge
+    name: Edge of the valley
+    kind: zone
+    purpose: "The peasant's hut, the building site, later the settlers' straw huts."
+    population:
+      - {id: pop:edge_cobras, slot: 1, groups: 1, per_marker: [3, 5]}
+  - id: zone:valley
+    name: The valley
+    kind: zone
+    purpose: "Great trees, the stream, the pond, the spring, the lone oak hill (south boundary point)."
+    population:
+      - {id: pop:valley_suckers, slot: 3, groups: 2, per_marker: [3, 5]}
+      - {id: pop:hill_suckers, slot: 3, groups: 1, per_marker: [3, 5]}
+  - id: zone:rocks
+    name: The rock field
+    kind: zone
+    purpose: "Needles of rock in the south-west: the King Cobra of the bounty and a trapped chest."
+    population:
+      - {id: pop:rocks_cobras, slot: 1, groups: 2, per_marker: [3, 5]}
+  - id: zone:cave_mouth
+    name: Cave mouth
+    kind: zone
+    purpose: "The way into the Foothill Cave."
+    population:
+      - {id: pop:cave_cobras, slot: 1, groups: 1, per_marker: [3, 5]}
+  - id: zone:west_downs
+    name: The west downs
+    kind: zone
+    purpose: "Rolling hills west of the stream and the outcrop with a chest on top."
+    population:
+      - {id: pop:outcrop_cobras, slot: 1, groups: 1, per_marker: [3, 5]}
+      - {id: pop:downs_suckers, slot: 2, groups: 1, per_marker: [3, 5]}
+  - id: zone:dell
+    name: The hidden dell
+    kind: zone
+    purpose: "A hollow among the east downs: herbs, a fairy ring, a chest, a horseshoe."
+    population:
+      - {id: pop:dell_cobras, slot: 1, groups: 1, per_marker: [3, 5]}
+  - id: zone:south_downs
+    name: The south downs
+    kind: zone
+    purpose: "Low hills south of the valley lake."
+    population:
+      - {id: pop:southdowns_suckers, slot: 3, groups: 1, per_marker: [3, 5]}
+  - id: zone:east_downs
+    name: The east downs
+    kind: zone
+    purpose: "Hills between the cave and the dell."
+    population:
+      - {id: pop:eastdowns_cobras, slot: 1, groups: 1, per_marker: [3, 5]}
+  - id: zone:west_slopes
+    name: The west slopes
+    kind: zone
+    purpose: "Berry bushes under the tarn shelf."
+    population:
+      - {id: pop:slope_suckers, slot: 3, groups: 1, per_marker: [3, 5]}
+  - id: zone:gate_rocks
+    name: The rocks by the gate
+    kind: zone
+    purpose: "Berry bushes and snakes beside the pass road."
+    population:
+      - {id: pop:gate_cobras, slot: 1, groups: 1, per_marker: [3, 5]}
+  - id: zone:saddle
+    name: The saddle
+    kind: zone
+    purpose: "West of the tarn: the way through the forest toward the heart of the island. From here the scouts first see the rival lords' camps and Gateway with its dragon (end of chapter 1)."
+  - id: water:sea
+    name: The sea
+    kind: water
+  - {id: water:tarn, name: The tarn, kind: water}
+  - {id: water:pool, name: The plunge pool, kind: water}
+  - {id: water:upper_stream, name: The upper stream, kind: water}
+  - {id: water:stream, name: The valley stream, kind: water}
+  - {id: water:pond, name: The pond, kind: water}
+links:
+  - {id: link:pass_road, from: zone:gate, to: zone:camp, kind: road}
+  - {id: link:camp_street, from: zone:camp, to: zone:camp, kind: road}
+  - {id: link:valley_road, from: zone:camp, to: zone:valley_edge, kind: road}
+  - {id: link:valley_path, from: zone:valley_edge, to: zone:valley, kind: path}
+  - {id: link:shelf_path, from: zone:camp, to: zone:shelf, kind: path}
+  - {id: link:saddle_path, from: zone:shelf, to: zone:saddle, kind: path}
+  - {id: link:crag_path, from: zone:shelf, to: zone:west_crag, kind: path}
+  - {id: link:ridge_path, from: zone:camp, to: zone:east_ridge, kind: path}
+  - {id: link:lookout_path, from: zone:camp, to: zone:lookout, kind: path}
+  - {id: link:ravine_path, from: zone:valley_edge, to: zone:ravine, kind: path}
+  - {id: link:cave_path, from: zone:valley_edge, to: zone:cave_mouth, kind: path}
+  - {id: link:fold_path, from: zone:valley, to: zone:valley, kind: path}
+  - {id: link:stable_path, from: zone:valley, to: zone:valley, kind: path}
+  - {id: link:rocks_path, from: zone:valley_edge, to: zone:rocks, kind: path}
+entrances:
+  - id: entrance:glimmer
+    space: zone:gate
+    kind: arrival
+    facing: s
+    how: "The faint glimmer below the gate. The Seer's topic lands the party here; the rune stone there asks to return to the present."
+  - id: entrance:cave_door
+    space: zone:cave_mouth
+    kind: both
+    neighbour: exit:cave
+    facing: w
+    how: "In front of the cave mouth. The cave's exit lands the party here."
+height_bands:
+  - {id: band:all, range: [0, 8160]}
+sketch: {file: sketch.yml, grid: 512}

@@ -1,0 +1,11 @@
+format: 0
+sky_theme: tropical
+sky: 6sky01   # a clear blue sky, not the violet one
+fog: {weak_distance: 13000, strong_distance: 40000}
+notes: "The warm yellow sun of the arrival text: the past looks a little different. Mist volumes: the three time rifts, a pale violet haze around the hanging stones (heights from the land at each rift)."
+flags: {always_foggy: true}   # always the far haze of the line above, not the nearer one of the engine
+mist:
+  volumes:
+    - {position: [-1331, 18739, 3100], radius: [420, 420, 300], color_rgb: [168, 132, 214], visibility: 520, max_opacity: 0.55, noise: 0.45}
+    - {position: [-6861, 4301, 1640], radius: [420, 420, 300], color_rgb: [168, 132, 214], visibility: 520, max_opacity: 0.55, noise: 0.45}
+    - {position: [-5837, -18074, 660], radius: [420, 420, 300], color_rgb: [168, 132, 214], visibility: 520, max_opacity: 0.55, noise: 0.45}

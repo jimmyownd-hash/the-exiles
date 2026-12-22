@@ -1,0 +1,255 @@
+format: 0
+variables: [roll_taken, ridden, ride0, ride1, ride2, horn_taken, hay_up]
+events:
+- {id: 'evt:exit', preset: exit, source: 'exit:mouth', title: Leave the stable}
+- id: evt:exit_top
+  preset: exit
+  source: exit:crown
+  title: A slab with daylight round its edges
+  effects:
+  - {qbit: 150108}
+  - {text: 'You put your shoulders to the slab and come up in the middle of a ring of old stones, with the sea on three sides. So the empty mountain was never empty. It was a roof.'}
+- id: evt:trough
+  preset: script
+  source: deco:trough
+  title: The horse trough
+  condition:
+    not:
+      stat: {name: SpeedBonus, at_least: 10}
+  else_effects:
+  - {text: Refreshing!}
+  effects:
+  - set: {var: SpeedBonus, value: 10}
+  - {text: 'Cold, and it tastes faintly of horse. +10 Speed temporary.'}
+- id: evt:roll
+  preset: script
+  source: deco:desk
+  title: The sergeant's desk
+  condition:
+    not: {map_var: roll_taken}
+  else_effects:
+  - {text: 'An inkpot, long dry.'}
+  effects:
+  - set:
+      var: {map_var: roll_taken}
+      value: 1
+  - {give_item: 14118}
+  - {qbit: 150139}
+  - {message: 'The muster roll of the Ironfist Dragoons. Forty riders. Seven horses: Ash, Bramble, Cinder, Dapple, Ember, Fool''s Gold, Grey Lady. Beside every horse, in the same careful hand: absent, expected
+      back.'}
+- {id: 'evt:rack', preset: text, source: 'deco:rack', title: A saddle rack, text: 'Forty saddles, soaped and polished this week. Under them, in chalk: Mount first. Under that, in other chalk: mount WHAT.',
+  window: true}
+- {id: 'evt:chest_tack', preset: chest, source: 'chest:tack', title: Chest}
+- {id: 'evt:m_n1', preset: text, source: 'deco:m_n1', title: 'A manger: Ash', text: 'Carved over the manger: Ash. He bit everyone but the farrier. The oats are fresh.', window: true}
+- {id: 'evt:m_s1', preset: text, source: 'deco:m_s1', title: 'A manger: Bramble', text: 'Carved over the manger: Bramble. She could open any gate ever hung. The oats are fresh.', window: true}
+- {id: 'evt:m_n2', preset: text, source: 'deco:m_n2', title: 'A manger: Cinder', text: 'Carved over the manger: Cinder. He was afraid of geese. The oats are fresh.', window: true}
+- {id: 'evt:m_s2', preset: text, source: 'deco:m_s2', title: 'A manger: Dapple', text: 'Carved over the manger: Dapple. She carried two riders out of Varn, and one of them was the cook. The oats are fresh.',
+  window: true}
+- {id: 'evt:m_n3', preset: text, source: 'deco:m_n3', title: 'A manger: Ember', text: 'Carved over the manger: Ember. He would only go forward. It was a virtue until the cliff. The oats are fresh.', window: true}
+- {id: 'evt:m_s3', preset: text, source: 'deco:m_s3', title: 'A manger: Fool''s Gold', text: 'Carved over the manger: Fool''s Gold. Bought as a mare. The oats are fresh.', window: true}
+- {id: 'evt:m_s4', preset: text, source: 'deco:m_s4', title: 'A manger: Grey Lady', text: 'Carved over the manger: Grey Lady. The captain still brushes this stall. The oats are fresh.', window: true}
+- id: evt:loose
+  preset: door
+  source: door:loose
+  title: Loose boards
+  action: open
+  condition: {qbit: 150105}
+  locked_text: An eighth stall, and no name over it. The boards at the back sound hollow. How many horses were on the roll?
+- id: evt:rollcall
+  preset: script
+  source: deco:post
+  title: The duty post
+  condition:
+    all:
+    - {item: 14118}
+    - not: {qbit: 150105}
+  else_effects:
+  - {text: 'A post with forty nails in it, one for each man who has the watch. Someone ought to call the roll.'}
+  effects:
+  - {qbit: 150105}
+  - &id001 {show: 'deco:gh_n1'}
+  - &id002 {show: 'deco:gh_s1'}
+  - &id003 {show: 'deco:gh_n2'}
+  - &id004 {show: 'deco:gh_s2'}
+  - &id005 {show: 'deco:gh_n3'}
+  - &id006 {show: 'deco:gh_s3'}
+  - &id007 {show: 'deco:gh_s4'}
+  - {hide_actors: 2}
+  - {message: 'You read the roll aloud, name by name. Down the stable, bone hands come up in salute. At the last name you find the words written for you at the foot of the page, and you say them: The watch
+      is relieved. They fall out in good order, and are gone. The roll lists seven horses. You count eight stalls.'}
+- id: evt:rollcall_load
+  preset: script
+  trigger: load
+  condition: {qbit: 150105}
+  effects:
+  - *id001
+  - *id002
+  - *id003
+  - *id004
+  - *id005
+  - *id006
+  - *id007
+  - {hide_actors: 2}
+- {id: 'evt:t_walk', preset: text, source: 'deco:t_walk', title: 'A post: Walk', text: 'Burned into the post: WALK.', window: true}
+- id: evt:p_walk
+  preset: script
+  source: plat:p_walk
+  trigger: step
+  condition:
+    not: {map_var: ridden}
+  effects:
+  - set:
+      var: {map_var: ride0}
+      value: 1
+  - set:
+      var: {map_var: ride1}
+      value: 0
+  - set:
+      var: {map_var: ride2}
+      value: 0
+  - {text: The plate sinks a finger under your boot. Somewhere a chain takes up its slack.}
+- {id: 'evt:t_trot', preset: text, source: 'deco:t_trot', title: 'A post: Trot', text: 'Burned into the post: TROT.', window: true}
+- id: evt:p_trot
+  preset: script
+  source: plat:p_trot
+  trigger: step
+  condition:
+    all:
+    - {map_var: ride0}
+    - not: {map_var: ride1}
+    - not: {map_var: ridden}
+  effects:
+  - set:
+      var: {map_var: ride1}
+      value: 1
+  - {text: The chain rattles on. Faster now.}
+- {id: 'evt:t_canter', preset: text, source: 'deco:t_canter', title: 'A post: Canter', text: 'Burned into the post: CANTER.', window: true}
+- id: evt:p_canter
+  preset: script
+  source: plat:p_canter
+  trigger: step
+  condition:
+    all:
+    - {map_var: ride1}
+    - not: {map_var: ride2}
+    - not: {map_var: ridden}
+  effects:
+  - set:
+      var: {map_var: ride2}
+      value: 1
+  - {text: The chain rattles on. Faster now.}
+- {id: 'evt:t_charge', preset: text, source: 'deco:t_charge', title: 'A post: Charge', text: 'Burned into the post: CHARGE.', window: true}
+- id: evt:p_charge
+  preset: script
+  source: plat:p_charge
+  trigger: step
+  condition:
+    all:
+    - {map_var: ride2}
+    - not: {map_var: ridden}
+  else_effects:
+  - set:
+      var: {map_var: ride0}
+      value: 0
+  - set:
+      var: {map_var: ride1}
+      value: 0
+  - set:
+      var: {map_var: ride2}
+      value: 0
+  - {text: The chain runs back. No horse charges from a standstill.}
+  opens: ['door:arm']
+  effects:
+  - set:
+      var: {map_var: ridden}
+      value: 1
+  - {text: The gate in the west flies up. For a moment you could swear you heard hooves.}
+- id: evt:arm
+  preset: door
+  source: door:arm
+  title: A gate with a horse on it
+  action: open
+  condition: {map_var: ridden}
+  locked_text: 'Painted across the gate: earn it. A horse walks before it trots.'
+- {id: 'evt:quintain', preset: text, source: 'deco:quintain', title: The quintain, text: 'A straw knight on a swinging arm. Someone has sewn a moustache on him. Riders of the Ironfist Dragoons practise
+    here every morning, on foot, holding their own reins.', window: true}
+- {id: 'evt:chest_armory', preset: chest, source: 'chest:armory', title: Chest}
+- id: evt:pike_gone
+  preset: script
+  trigger: load
+  condition: {qbit: 150103}
+  effects:
+  - {hide_actors: 24}
+- id: evt:wyrm_dead
+  preset: script
+  trigger: timer
+  every: 2
+  condition:
+    all:
+    - kills: {group: 6}
+    - not: {qbit: 150106}
+  effects:
+  - {lua: evt.PlaySound(43044)}
+  - {qbit: 150106}
+  - {text: Something very old and very well fed stops moving. In its larder lie seven sets of horseshoes.}
+- id: evt:horn
+  preset: script
+  source: deco:hoard
+  title: A heap of bridles
+  condition: &id008
+    all:
+    - {qbit: 150106}
+    - not: {map_var: horn_taken}
+  else_effects: &id009
+  - {text: 'Seven bridles, laid out with care. You leave them as they are.'}
+  effects: &id010
+  - {hide: 'deco:hornlies'}
+  - set:
+      var: {map_var: horn_taken}
+      value: 1
+  - {give_item: 14119}
+  - {message: 'Seven bridles, and among them the company horn, dented but whole. The wyrm ate the horses and kept everything that shone. Up the chimney path, daylight falls on the wall.'}
+- id: evt:horn_b
+  preset: script
+  source: deco:hornlies
+  title: A heap of bridles
+  condition: *id008
+  else_effects: *id009
+  effects: *id010
+- id: evt:hornlies_load
+  preset: script
+  trigger: load
+  condition: {map_var: horn_taken}
+  effects:
+  - {hide: 'deco:hornlies'}
+- {id: 'evt:chest_hoard', preset: chest, source: 'chest:hoard', title: Chest}
+- id: evt:hay
+  preset: door
+  source: door:hay
+  title: A hay gate
+  action: open
+  condition: {map_var: hay_up}
+  locked_text: A gate of boards, wound shut from the other side. Hay dust sifts through the cracks.
+- id: evt:winch
+  preset: script
+  source: sw:winch
+  title: A hay winch
+  condition:
+    not: {map_var: hay_up}
+  else_effects:
+  - {text: 'Wound tight. Somebody has scratched on the drum: feed them first.'}
+  opens: ['door:hay']
+  effects:
+  - set:
+      var: {map_var: hay_up}
+      value: 1
+  - {text: 'You lean on the handle. Far down the hay road a gate goes up, in the stall of the horse that would only go forward.'}
+- {id: 'evt:k_ash', preset: text, source: 'plat:k_ash', title: A gnawed post, text: 'Tooth marks, in rows. Above them a list of names, each with a date and a finger. The farrier is not on it.', window: true}
+- {id: 'evt:k_bramble', preset: text, source: 'plat:k_bramble', title: Seven broken latches, text: 'Seven latches, each stronger than the last. Behind them the boards have been pushed out, and the hole
+    goes all the way to the bunk room. She used to come and steal the bread.', window: true}
+- {id: 'evt:k_goose', preset: text, source: 'plat:k_goose', title: A goose made of straw, text: 'Flattened, with one hoofprint in the middle of it. Somebody wrote on the wall: he won, in the end.', window: true}
+- {id: 'evt:k_ladle', preset: text, source: 'plat:k_ladle', title: A soup ladle on a cushion, text: 'Kept polished. The label says: Presented by the cook, who was the second rider, and who would like it
+    known that he was not screaming.', window: true}
+- {id: 'evt:k_gold', preset: text, source: 'plat:k_gold', title: A lump of gold in the straw, text: 'You pick it up. It is heavy, bright, and pyrite. You put it back where you found it, for the next one.',
+  window: true}
+- {id: 'evt:k_brush', preset: text, source: 'plat:k_brush', title: 'A brush, still wet', text: 'Forty thousand strokes, says the tally on the wall, and no horse. The captain is one short of today.', window: true}

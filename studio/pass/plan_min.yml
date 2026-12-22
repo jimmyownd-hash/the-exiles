@@ -1,0 +1,14 @@
+format: 0
+level: L1
+pitch: "Land test."
+datum: sea_level
+spaces:
+  - {id: zone:gate, name: The gate, kind: zone}
+  - {id: water:tarn, name: The tarn, kind: water}
+  - {id: water:pool, name: The plunge pool, kind: water}
+  - {id: water:pond, name: The valley pond, kind: water}
+  - {id: water:upper_stream, name: The upper stream, kind: water}
+  - {id: water:stream, name: The valley stream, kind: water}
+entrances:
+  - {id: entrance:glimmer, space: zone:gate, kind: arrival, facing: s}
+sketch: {file: sketch.yml, grid: 512}

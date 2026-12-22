@@ -1,0 +1,11 @@
+id: exiles_load
+world: mm6
+mods: {fixture: fixture}
+steps:
+  - new_game_flow: {}
+  - load_map: {map: outd3.odm}
+  - advance_runtime: {seconds: 2}
+  - load_map: {map: pillarpass.odm}
+  - advance_runtime: {seconds: 5}
+  - load_map: {map: foothillcave.blv}
+  - advance_runtime: {seconds: 5}

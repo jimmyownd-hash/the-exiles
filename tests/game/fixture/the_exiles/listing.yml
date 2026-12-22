@@ -1,0 +1,17 @@
+# How the mod shows on the Mods screen (schema: openyamm-studio/schema/listing.schema.json). Personal mod, in Chinese:
+# the Mods screen shows the listing as written (it has no translation).
+summary: "回到艾恩法斯特领主来到恩洛斯的第一年，帮助从瓦恩流亡而来的人们在山谷里扎下根。"
+description: |
+  在艾恩法斯特城堡附近的先知家里，先知的侍僧会把你们送回过去：那一年，莫格林·艾恩法斯特领主刚刚穿过石门，从瓦恩来到这片土地。
+
+  作为领主的先遣队，你们要在界柱山口和山脚洞穴帮助流亡者的营地：五个依次展开的任务，还有家书、丢失的旗子、兽道和时间裂缝。
+
+  需要魔法门6的世界。怪物强度按3到7级设计。
+adds:
+  - "界柱山口，一张野外地图"
+  - "山脚洞穴，一个地牢"
+  - "流亡者的营地：艾恩法斯特领主、科尔本勋爵、加兰特爵士和他们的人"
+  - "十一个日志任务"
+  - "中文翻译"
+tags: [quest, map, dungeon, translation]
+preview: listing/preview.png

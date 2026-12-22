@@ -1,0 +1,825 @@
+format: 0
+start:
+  room: room:mouth
+  at: [160, 0]
+  facing: w
+doors:
+- id: door:loose
+  opening: open:st_n4_slide
+  kind: slide_left
+  thickness: 16
+  surface:
+    texture: CedVWal1
+    size: [128, 128]
+  secret: true
+- id: door:arm
+  opening: open:tilt_armory
+  kind: slide_up
+  thickness: 16
+  surface:
+    texture: the__horsd
+    size: [128, 256]
+    fit: true
+- id: door:hay
+  opening: open:st_n3_loft
+  kind: slide_up
+  thickness: 16
+  surface:
+    texture: CedVWal1
+    size: [128, 128]
+switches:
+- {id: 'sw:winch', room: 'room:armory', kind: lever, wall: south, along: 0.8}
+chests:
+- id: chest:tack
+  room: room:tack
+  at: [-1248, 816]
+  kind: ch1
+  treasure_level: 3
+  random_items: 3
+  gold: 200
+- id: chest:armory
+  room: room:armory
+  at: [-3632, 1664]
+  kind: ch1
+  treasure_level: 4
+  random_items: 4
+  gold: 400
+  items: [14142]
+- id: chest:hoard
+  room: room:lair
+  at: [-7008, 1088]
+  kind: ch1
+  treasure_level: 4
+  random_items: 4
+  gold: 500
+monsters:
+- id: mon:pike
+  room: room:muster
+  monster: 586
+  at: [-1296, -160]
+  hostile: false
+  group: 24
+  npc: 7136
+  immobile: true
+  facing: 20
+- id: mon:trooper_a
+  room: room:muster
+  monster: 586
+  at: [-1680, 176]
+  hostile: false
+  group: 1
+- id: mon:trooper_b
+  room: room:muster
+  monster: 586
+  at: [-1840, -240]
+  hostile: false
+  group: 1
+- id: mon:cough_0
+  room: room:bunks
+  monster: 628
+  at: [-1616, -1088]
+  hostile: true
+  group: 3
+  name: Dead Trooper
+- id: mon:cough_1
+  room: room:bunks
+  monster: 628
+  at: [-1408, -960]
+  hostile: true
+  group: 3
+  name: Dead Trooper
+- id: mon:cough_2
+  room: room:bunks
+  monster: 628
+  at: [-1504, -1152]
+  hostile: true
+  group: 3
+  name: Dead Trooper
+- id: mon:watch_0
+  room: room:long
+  monster: 628
+  at: [-2720, 96]
+  hostile: true
+  group: 2
+  facing: 0
+  name: Dead Trooper
+- id: mon:watch_1
+  room: room:long
+  monster: 629
+  at: [-2720, -96]
+  hostile: true
+  group: 2
+  facing: 0
+  name: Dead Trooper
+- id: mon:watch_2
+  room: room:long
+  monster: 628
+  at: [-3344, 96]
+  hostile: true
+  group: 2
+  facing: 0
+  name: Dead Trooper
+- id: mon:watch_3
+  room: room:long
+  monster: 629
+  at: [-3344, -96]
+  hostile: true
+  group: 2
+  facing: 0
+  name: Dead Trooper
+- id: mon:watch_4
+  room: room:long
+  monster: 628
+  at: [-3968, 96]
+  hostile: true
+  group: 2
+  facing: 0
+  name: Dead Trooper
+- id: mon:watch_5
+  room: room:long
+  monster: 629
+  at: [-3968, -96]
+  hostile: true
+  group: 2
+  facing: 0
+  name: Dead Trooper
+- id: mon:bat_0
+  room: room:slide
+  monster: 483
+  at: [-4256, 960]
+  hostile: true
+  group: 4
+  above_floor: 96
+- id: mon:bat_1
+  room: room:slide
+  monster: 483
+  at: [-4640, 1344]
+  hostile: true
+  group: 4
+  above_floor: 96
+- id: mon:bat_2
+  room: room:slide
+  monster: 483
+  at: [-5088, 1472]
+  hostile: true
+  group: 4
+  above_floor: 96
+- id: mon:young_0
+  room: room:lair
+  monster: 496
+  at: [-5696, 1024]
+  hostile: true
+  group: 5
+  name: Larder Cockatrice
+- id: mon:young_1
+  room: room:lair
+  monster: 496
+  at: [-5792, 1920]
+  hostile: true
+  group: 5
+  name: Larder Cockatrice
+- id: mon:tackrat_0
+  room: room:tack
+  monster: 621
+  at: [-1500, 900]
+  hostile: true
+  group: 7
+- id: mon:tackrat_1
+  room: room:tack
+  monster: 621
+  at: [-1700, 1040]
+  hostile: true
+  group: 7
+- id: mon:tackrat_2
+  room: room:tack
+  monster: 620
+  at: [-1600, 800]
+  hostile: true
+  group: 7
+- id: mon:tilt_0
+  room: room:tilt
+  monster: 629
+  at: [-2944, 1440]
+  hostile: true
+  group: 2
+  name: Dead Trooper
+- id: mon:tilt_1
+  room: room:tilt
+  monster: 628
+  at: [-2900, 1690]
+  hostile: true
+  group: 2
+  name: Dead Trooper
+- id: mon:tilt_2
+  room: room:tilt
+  monster: 628
+  at: [-1344, 1440]
+  hostile: true
+  group: 2
+  name: Dead Trooper
+- id: mon:tilt_3
+  room: room:tilt
+  monster: 629
+  at: [-1344, 1900]
+  hostile: true
+  group: 2
+  name: Dead Trooper
+- id: mon:bat2_0
+  room: room:slide
+  monster: 482
+  at: [-4256, 768]
+  hostile: true
+  group: 4
+  above_floor: 96
+- id: mon:bat2_1
+  room: room:slide
+  monster: 482
+  at: [-4860, 1472]
+  hostile: true
+  group: 4
+  above_floor: 96
+- id: mon:young2_0
+  room: room:lair
+  monster: 496
+  at: [-6400, 2100]
+  hostile: true
+  group: 5
+  name: Larder Cockatrice
+- id: mon:young2_1
+  room: room:lair
+  monster: 496
+  at: [-6200, 800]
+  hostile: true
+  group: 5
+  name: Larder Cockatrice
+- id: mon:chim_0
+  room: room:chimney
+  monster: 482
+  at: [-6368, 2800]
+  hostile: true
+  group: 8
+  above_floor: 96
+- id: mon:chim_1
+  room: room:chimney
+  monster: 482
+  at: [-5600, 3200]
+  hostile: true
+  group: 8
+  above_floor: 96
+- id: mon:chim_2
+  room: room:chimney
+  monster: 483
+  at: [-6000, 3090]
+  hostile: true
+  group: 8
+  above_floor: 96
+- id: mon:wyrm
+  room: room:lair
+  monster: 20506
+  at: [-6640, 1600]
+  hostile: true
+  group: 6
+  name: Old Glutton
+- id: mon:gaprat_0
+  room: room:gap
+  monster: 620
+  at: [-2432, -900]
+  hostile: true
+  group: 7
+- id: mon:gaprat_1
+  room: room:gap
+  monster: 620
+  at: [-2120, -1024]
+  hostile: true
+  group: 7
+decorations:
+- {id: 'deco:torch_0', room: 'room:muster', decoration: 6torch01, wall: north, along: 0.12, height: 130}
+- {id: 'deco:torch_1', room: 'room:muster', decoration: 6torch01, wall: north, along: 0.88, height: 130}
+- {id: 'deco:torch_2', room: 'room:muster', decoration: 6torch01, wall: south, along: 0.12, height: 130}
+- {id: 'deco:torch_3', room: 'room:muster', decoration: 6torch01, wall: south, along: 0.88, height: 130}
+- {id: 'deco:torch_4', room: 'room:bunks', decoration: 6torch01, wall: east, along: 0.5, height: 130}
+- {id: 'deco:torch_5', room: 'room:tack', decoration: 6torch01, wall: west, along: 0.5, height: 130}
+- {id: 'deco:torch_6', room: 'room:tilt', decoration: 6torch01, wall: north, along: 0.2, height: 130}
+- {id: 'deco:torch_7', room: 'room:tilt', decoration: 6torch01, wall: north, along: 0.5, height: 130}
+- {id: 'deco:torch_8', room: 'room:tilt', decoration: 6torch01, wall: north, along: 0.8, height: 130}
+- {id: 'deco:torch_9', room: 'room:tilt', decoration: 6torch01, wall: south, along: 0.93, height: 130}
+- {id: 'deco:torch_10', room: 'room:armory', decoration: 6torch01, wall: west, along: 0.5, height: 130}
+- {id: 'deco:long_n0', room: 'room:long', decoration: 6torch01, wall: north, along: 0.247, height: 130}
+- {id: 'deco:long_n1', room: 'room:long', decoration: 6torch01, wall: north, along: 0.487, height: 130}
+- {id: 'deco:long_n2', room: 'room:long', decoration: 6torch01, wall: north, along: 0.728, height: 130}
+- id: deco:fire
+  room: room:muster
+  decoration: ckfyr00
+  at: [-1048, 400]
+- id: deco:keg
+  room: room:muster
+  decoration: smlbarel
+  at: [-1200, -592]
+- id: deco:barrel
+  room: room:muster
+  decoration: bigbarel
+  at: [-1104, -560]
+- id: deco:banner
+  room: room:muster
+  decoration: fla3__01
+  at: [-2032, 416]
+- {id: 'deco:lantern', room: 'room:long', decoration: 6torch01, wall: south, along: 0.97, height: 130}
+- id: deco:hay_a
+  room: room:tilt
+  decoration: haybale2
+  at: [-3008, 1884]
+- id: deco:arm_barrel
+  room: room:armory
+  decoration: bigbarel
+  at: [-3664, 1840]
+- id: deco:arm_keg
+  room: room:armory
+  decoration: smlbarel
+  at: [-3560, 1840]
+- id: deco:bones_0
+  room: room:lair
+  decoration: dec19
+  at: [-6080, 640]
+- id: deco:bones_1
+  room: room:lair
+  decoration: dec19
+  at: [-5632, 1504]
+- id: deco:bones_2
+  room: room:lair
+  decoration: 7dec18
+  at: [-6624, 2208]
+- id: deco:bones_3
+  room: room:lair
+  decoration: dec19
+  at: [-5936, 2200]
+- id: deco:bones_4
+  room: room:lair
+  decoration: sklplrev
+  at: [-6976, 1920]
+- id: deco:hoard
+  room: room:lair
+  decoration: the_exiles_bridles
+  at: &id001 [-7024, 1376]
+  facing: 0
+  floor_height: -320
+  inside: plat:hoard
+- id: deco:hornlies
+  room: room:lair
+  decoration: the_exiles_dullhorn
+  at: *id001
+  facing: 0
+  floor_height: -320
+  inside: plat:hoard
+- id: deco:k_bucket
+  room: room:st_s4
+  decoration: Bucket
+  at: [-4392, -290]
+- id: deco:k_bucket2
+  room: room:st_n1
+  decoration: Bucket
+  at: [-2300, 280]
+- id: deco:rack
+  room: room:tack
+  decoration: the_exiles_saddlerack
+  at: [-1792, 928]
+  facing: 270
+  floor_height: -64
+  inside: plat:rack
+- id: deco:trough
+  room: room:muster
+  decoration: the_exiles_trough
+  at: [-1776, -600]
+  facing: 270
+  floor_height: -64
+  inside: plat:trough
+- id: deco:bunk_0
+  room: room:bunks
+  decoration: the_exiles_bunk
+  at: [-1744, -1280]
+  facing: 270
+  floor_height: -64
+  inside: plat:bunk_0
+- id: deco:bunk_1
+  room: room:bunks
+  decoration: the_exiles_bunk
+  at: [-1504, -1280]
+  facing: 270
+  floor_height: -64
+  inside: plat:bunk_1
+- id: deco:bunk_2
+  room: room:bunks
+  decoration: the_exiles_bunk
+  at: [-1264, -1280]
+  facing: 270
+  floor_height: -64
+  inside: plat:bunk_2
+- id: deco:bunk_3
+  room: room:bunks
+  decoration: the_exiles_bunk
+  at: [-1744, -832]
+  facing: 90
+  floor_height: -64
+  inside: plat:bunk_3
+- id: deco:bunk_4
+  room: room:bunks
+  decoration: the_exiles_bunk
+  at: [-1264, -832]
+  facing: 90
+  floor_height: -64
+  inside: plat:bunk_4
+- id: deco:desk
+  room: room:bunks
+  decoration: the_exiles_desk
+  at: [-1264, -1056]
+  facing: 180
+  floor_height: -64
+  inside: plat:desk
+- id: deco:post
+  room: room:long
+  decoration: the_exiles_dutypost
+  at: [-2240, -128]
+  facing: 90
+  floor_height: -64
+  inside: plat:post
+- id: deco:quintain
+  room: room:tilt
+  decoration: the_exiles_quintain
+  at: [-2144, 1664]
+  facing: 0
+  floor_height: -64
+  inside: plat:quintain
+- id: deco:m_n1
+  room: room:st_n1
+  decoration: the_exiles_manger
+  at: [-2296, 500]
+  facing: 270
+  floor_height: -64
+  inside: plat:m_n1
+- id: deco:m_s1
+  room: room:st_s1
+  decoration: the_exiles_manger
+  at: [-2296, -500]
+  facing: 90
+  floor_height: -64
+  inside: plat:m_s1
+- id: deco:m_n2
+  room: room:st_n2
+  decoration: the_exiles_manger
+  at: [-2904, 500]
+  facing: 270
+  floor_height: -64
+  inside: plat:m_n2
+- id: deco:m_s2
+  room: room:st_s2
+  decoration: the_exiles_manger
+  at: [-2904, -500]
+  facing: 90
+  floor_height: -64
+  inside: plat:m_s2
+- id: deco:m_n3
+  room: room:st_n3
+  decoration: the_exiles_manger
+  at: [-3512, 500]
+  facing: 270
+  floor_height: -64
+  inside: plat:m_n3
+- id: deco:m_s3
+  room: room:st_s3
+  decoration: the_exiles_manger
+  at: [-3512, -500]
+  facing: 90
+  floor_height: -64
+  inside: plat:m_s3
+- id: deco:m_s4
+  room: room:st_s4
+  decoration: the_exiles_manger
+  at: [-4120, -500]
+  facing: 90
+  floor_height: -64
+  inside: plat:m_s4
+- id: deco:t_walk
+  room: room:tilt
+  decoration: the_exiles_tiltpost
+  at: [-1400, 1864]
+  facing: 0
+  floor_height: -64
+  inside: plat:t_walk
+- id: deco:t_trot
+  room: room:tilt
+  decoration: the_exiles_tiltpost
+  at: [-2584, 1512]
+  facing: 0
+  floor_height: -64
+  inside: plat:t_trot
+- id: deco:t_canter
+  room: room:tilt
+  decoration: the_exiles_tiltpost
+  at: [-1848, 1512]
+  facing: 0
+  floor_height: -64
+  inside: plat:t_canter
+- id: deco:t_charge
+  room: room:tilt
+  decoration: the_exiles_tiltpost
+  at: [-2712, 1896]
+  facing: 0
+  floor_height: -64
+  inside: plat:t_charge
+- id: deco:log_0
+  room: room:muster
+  decoration: the_exiles_stool
+  at: [-1152, 448]
+  facing: 270
+  floor_height: -64
+  inside: plat:log_0
+- id: deco:log_1
+  room: room:muster
+  decoration: the_exiles_stool
+  at: [-1000, 296]
+  facing: 270
+  floor_height: -64
+  inside: plat:log_1
+- id: deco:log_2
+  room: room:muster
+  decoration: the_exiles_stool
+  at: [-1136, 352]
+  facing: 270
+  floor_height: -64
+  inside: plat:log_2
+- {id: 'deco:ban0', room: 'room:muster', decoration: the_exiles_banner, wall: north, along: 0.3, height: 96}
+- {id: 'deco:ban1', room: 'room:muster', decoration: the_exiles_banner, wall: north, along: 0.7, height: 96}
+- {id: 'deco:ban2', room: 'room:muster', decoration: the_exiles_banner, wall: south, along: 0.3, height: 96}
+- {id: 'deco:ban3', room: 'room:tilt', decoration: the_exiles_banner, wall: north, along: 0.35, height: 104}
+- {id: 'deco:ban4', room: 'room:tilt', decoration: the_exiles_banner, wall: north, along: 0.65, height: 104}
+- {id: 'deco:ban5', room: 'room:tilt', decoration: the_exiles_banner, wall: south, along: 0.5, height: 104}
+- {id: 'deco:lan0', room: 'room:armory', decoration: the_exiles_lances, wall: north, along: 0.28, height: 0}
+- {id: 'deco:lan1', room: 'room:armory', decoration: the_exiles_lances, wall: north, along: 0.74, height: 0}
+- {id: 'deco:lan2', room: 'room:tilt', decoration: the_exiles_lances, wall: south, along: 0.28, height: 0}
+- {id: 'deco:lan3', room: 'room:tilt', decoration: the_exiles_lances, wall: south, along: 0.66, height: 0}
+- {id: 'deco:lan4', room: 'room:muster', decoration: the_exiles_lances, wall: south, along: 0.78, height: 0}
+- {id: 'deco:tk0', room: 'room:tack', decoration: the_exiles_tack, wall: south, along: 0.22, height: 52}
+- {id: 'deco:tk1', room: 'room:tack', decoration: the_exiles_tack, wall: south, along: 0.8, height: 52}
+- {id: 'deco:tk2', room: 'room:tack', decoration: the_exiles_tack, wall: north, along: 0.15, height: 52}
+- {id: 'deco:tk3', room: 'room:st_n1', decoration: the_exiles_tack, wall: west, along: 0.3, height: 52}
+- {id: 'deco:tk4', room: 'room:st_s4', decoration: the_exiles_tack, wall: west, along: 0.6, height: 52}
+- id: deco:hay0
+  room: room:tilt
+  decoration: the_exiles_haypile
+  at: [-3000, 1420]
+  facing: 0
+  inside: plat:blk_hay0
+  floor_height: -64
+- id: deco:hay1
+  room: room:st_n4
+  decoration: the_exiles_haypile
+  at: [-4150, 460]
+  facing: 90
+- id: deco:hay2
+  room: room:muster
+  decoration: the_exiles_haypile
+  at: [-1980, 300]
+  facing: 300
+  inside: plat:blk_hay2
+  floor_height: -64
+- id: deco:lamp0
+  room: room:muster
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [-1504, -192]
+  facing: 0
+  height: 250
+- id: deco:lamp1
+  room: room:muster
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [-1504, 192]
+  facing: 0
+  height: 250
+- id: deco:lamp2
+  room: room:long
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [-2736, 0]
+  facing: 0
+  height: 150
+- id: deco:lamp3
+  room: room:long
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [-3344, 0]
+  facing: 0
+  height: 150
+- id: deco:lamp4
+  room: room:long
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [-3952, 0]
+  facing: 0
+  height: 150
+- id: deco:lamp5
+  room: room:tack
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [-1504, 850]
+  facing: 0
+  height: 126
+- id: deco:lamp6
+  room: room:bunks
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [-1504, -900]
+  facing: 0
+  height: 110
+- id: deco:lamp7
+  room: room:armory
+  decoration: the_exiles_hanglamp
+  hangs: true
+  at: [-3424, 1664]
+  facing: 0
+  height: 90
+- id: deco:gh_n1
+  room: room:st_n1
+  decoration: the_exiles_ghosthorse
+  hidden: true
+  at: [-2462, 420]
+  facing: 270
+- id: deco:gh_s1
+  room: room:st_s1
+  decoration: the_exiles_ghosthorse
+  hidden: true
+  at: [-2462, -420]
+  facing: 90
+- id: deco:gh_n2
+  room: room:st_n2
+  decoration: the_exiles_ghosthorse
+  hidden: true
+  at: [-3070, 420]
+  facing: 270
+- id: deco:gh_s2
+  room: room:st_s2
+  decoration: the_exiles_ghosthorse
+  hidden: true
+  at: [-3070, -420]
+  facing: 90
+- id: deco:gh_n3
+  room: room:st_n3
+  decoration: the_exiles_ghosthorse
+  hidden: true
+  at: [-3678, 420]
+  facing: 270
+- id: deco:gh_s3
+  room: room:st_s3
+  decoration: the_exiles_ghosthorse
+  hidden: true
+  at: [-3678, -420]
+  facing: 90
+- id: deco:gh_s4
+  room: room:st_s4
+  decoration: the_exiles_ghosthorse
+  hidden: true
+  at: [-4286, -420]
+  facing: 90
+- id: deco:stal0
+  room: room:lair
+  decoration: stlmite1
+  at: [-5700, 800]
+- id: deco:stal1
+  room: room:lair
+  decoration: stlmite2
+  at: [-6900, 700]
+- id: deco:stal2
+  room: room:lair
+  decoration: stlmite3
+  at: [-6200, 2350]
+- id: deco:crg0
+  room: room:crown
+  decoration: the_exiles_glowcaps
+  at: [-4860, 3420]
+  facing: 40
+- id: deco:crg1
+  room: room:crown
+  decoration: the_exiles_glowcaps
+  at: [-4560, 2980]
+  facing: 170
+- id: deco:crc
+  room: room:crown
+  decoration: the_exiles_crystals
+  at: [-4560, 3420]
+  facing: 200
+lights:
+- id: light:mouth
+  room: room:mouth
+  at: [200, 0]
+  radius: 1200
+  color: [206, 216, 226]
+- id: light:muster
+  room: room:muster
+  at: [-1504, 0]
+  radius: 1300
+  color: [204, 138, 74]
+- id: light:bunks
+  room: room:bunks
+  at: [-1504, -1024]
+  radius: 700
+  color: [150, 104, 60]
+- id: light:tack
+  room: room:tack
+  at: [-1504, 928]
+  radius: 700
+  color: [226, 158, 92]
+- id: light:long_0
+  room: room:long
+  at: [-2736, 0]
+  radius: 800
+  color: [112, 136, 186]
+- id: light:long_1
+  room: room:long
+  at: [-3344, 0]
+  radius: 800
+  color: [96, 128, 196]
+- id: light:long_2
+  room: room:long
+  at: [-3952, 0]
+  radius: 800
+  color: [84, 120, 206]
+- id: light:long_end
+  room: room:long
+  at: [-4480, 0]
+  radius: 600
+  color: [80, 120, 220]
+- id: light:tilt_a
+  room: room:tilt
+  at: [-1664, 1664]
+  radius: 1000
+  color: [230, 160, 92]
+- id: light:tilt_b
+  room: room:tilt
+  at: [-2624, 1664]
+  radius: 1000
+  color: [230, 160, 92]
+- id: light:armory
+  room: room:armory
+  at: [-3424, 1664]
+  radius: 600
+  color: [190, 134, 78]
+- id: light:slide
+  room: room:slide
+  at: [-4600, 1300]
+  radius: 700
+  color: [200, 92, 40]
+- id: light:lair_a
+  room: room:lair
+  at: [-5760, 1472]
+  radius: 1200
+  color: [250, 120, 48]
+- id: light:lair_b
+  room: room:lair
+  at: [-6880, 1216]
+  radius: 1100
+  color: [255, 96, 34]
+- id: light:chimney
+  room: room:chimney
+  at: [-6100, 3020]
+  radius: 800
+  color: [190, 110, 70]
+- id: light:crown
+  room: room:crown
+  at: [-4500, 3200]
+  radius: 1000
+  color: [190, 214, 236]
+- id: light:hoardglow
+  room: room:lair
+  at: [-6980, 1376]
+  radius: 260
+  color: [255, 170, 80]
+- id: light:loft
+  room: room:loft
+  at: [-3648, 900]
+  radius: 600
+  color: [170, 140, 95]
+- id: light:gap
+  room: room:gap
+  at: [-2400, -980]
+  radius: 500
+  color: [150, 125, 90]
+exits:
+- id: exit:mouth
+  room: room:mouth
+  wall: east
+  size: [192, 256]
+  surface:
+    texture: rhdr1
+    size: [192, 256]
+  to: exit:pass
+- id: exit:crown
+  room: room:crown
+  wall: east
+  size: [160, 224]
+  surface:
+    texture: d2trpdor
+    size: [160, 224]
+  to: exit:mesa
+relations:
+- of: [20506]
+  toward: party
+  relation: hostile

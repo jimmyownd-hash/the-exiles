@@ -1,0 +1,11 @@
+format: 2
+id: the_exiles
+name: x
+version: "0.1.0"
+api: "1.0"
+save_schema: 1
+author: jimmy
+description: x
+worlds: [mm6]
+tables:
+  - {table: loading_pictures, append: tables/loading_pictures.yml}

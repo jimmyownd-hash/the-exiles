@@ -1,0 +1,68 @@
+w("tables/maps.yml", f"""# DRAFT until the Map Studio pack step writes these rows. Values are copied from OpenYAMM's own MM6 map_stats:
+# Pillar Pass from Castle Ironfist (outd3), Foothill Cave from the Abandoned Temple (6d02). Only monsters of the wrong
+# era were swapped (Lizard Archers and Followers of Baa belong to MM6's present).
+- number: {MAP['pass_']}
+  world: mm6
+  file: pillarpass.odm
+  name: {E('m_pass')}
+  refill_days: 672
+  lock_difficulty: 2
+  trap_dice: 3
+  treasure_level: 6
+  encounter_chance: 10
+  encounter1_chance: 20
+  encounter1_picture: Cobra
+  encounter1_monster: Cobra
+  encounter1_difficulty: 1
+  encounter1_count: 3-5
+  encounter2_chance: 40
+  encounter2_picture: Bloodsucker
+  encounter2_monster: Bloodsucker
+  encounter2_difficulty: 3
+  encounter2_count: 3-6
+  encounter3_chance: 40
+  encounter3_picture: BBat
+  encounter3_monster: BBat
+  encounter3_difficulty: 2
+  encounter3_count: 4-6
+  music_track: 38
+- number: {MAP['cave']}
+  world: mm6
+  file: foothillcave.blv
+  name: {E('m_cave')}
+  perception_difficulty: 3
+  refill_days: 672
+  lock_difficulty: 1
+  trap_dice: 1
+  treasure_level: 6
+  encounter_chance: 10
+  encounter1_chance: 40
+  encounter1_picture: BSpider
+  encounter1_monster: BSpider
+  encounter1_difficulty: 2
+  encounter1_count: 2-4
+  encounter2_chance: 40
+  encounter2_picture: BBat
+  encounter2_monster: BBat
+  encounter2_difficulty: 2
+  encounter2_count: 4-6
+  encounter3_chance: 20
+  encounter3_picture: BRat
+  encounter3_monster: BRat
+  encounter3_difficulty: 2
+  encounter3_count: 3-5
+  music_track: 44
+""")
+w("tables/bolster_maps.yml", f"""# Same as Castle Ironfist (148) and the Abandoned Temple (153) in OpenYAMM's bolster_maps: continent 3 (Enroth).
+- number: {MAP['pass_']}
+  note: {E('m_pass')}
+  continent: 3
+  weather: x
+  profs_max_rarity: 10
+- number: {MAP['cave']}
+  note: {E('m_cave')}
+  continent: 3
+  spells: x
+  summons: x
+""")
+

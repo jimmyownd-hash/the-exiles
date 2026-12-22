@@ -1,0 +1,42 @@
+id: exiles_smoke
+world: mm6
+mode: faithful
+mods: {fixture: fixture}
+steps:
+  - new_game_flow: {}
+  - load_map: {map: pillarpass.odm}
+  - advance_runtime: {seconds: 4, present_dialogs: false}
+  - assert: {music_track: 100101}
+  - load_map: {map: pillarpass.odm, pos: [0, 7270, 1696]}
+  - advance_runtime: {seconds: 3}
+  - assert: {party_position: {x: 0, y: 7270, radius: 200, z_min: 1472, z_max: 1832}}  # court
+  - load_map: {map: pillarpass.odm, pos: [-512, 3584, 1472]}
+  - advance_runtime: {seconds: 3}
+  - assert: {party_position: {x: -512, y: 3584, radius: 200, z_min: 1248, z_max: 1608}}  # commons
+  - load_map: {map: pillarpass.odm, pos: [-4096, 5836, 1600]}
+  - advance_runtime: {seconds: 3}
+  - assert: {party_position: {x: -4096, y: 5836, radius: 200, z_min: 1376, z_max: 1736}}  # yard
+  - load_map: {map: pillarpass.odm, pos: [4505, 3788, 1344]}
+  - advance_runtime: {seconds: 3}
+  - assert: {party_position: {x: 4505, y: 3788, radius: 200, z_min: 1120, z_max: 1480}}  # drill
+  - load_map: {map: pillarpass.odm, pos: [4608, 7884, 1472]}
+  - advance_runtime: {seconds: 3}
+  - assert: {party_position: {x: 4608, y: 7884, radius: 200, z_min: 1248, z_max: 1608}}  # forge yard
+  - load_map: {map: pillarpass.odm, pos: [-2048, 2048, 1472]}
+  - advance_runtime: {seconds: 3}
+  - assert: {party_position: {x: -2048, y: 2048, radius: 200, z_min: 1248, z_max: 1608}}  # overlook
+  - load_map: {map: pillarpass.odm, pos: [-1024, -8192, 464]}
+  - advance_runtime: {seconds: 3}
+  - assert: {party_position: {x: -1024, y: -8192, radius: 200, z_min: 240, z_max: 600}}  # valley
+  - load_map: {map: pillarpass.odm, pos: [7424, -14848, 272]}
+  - advance_runtime: {seconds: 3}
+  - assert: {party_position: {x: 7424, y: -14848, radius: 200, z_min: 48, z_max: 408}}  # dell
+  - load_map: {map: pillarpass.odm, pos: [-20736, 8448, 2304]}
+  - advance_runtime: {seconds: 3}
+  - assert: {party_position: {x: -20736, y: 8448, radius: 200, z_min: 2080, z_max: 2440}}  # saddle
+  - load_map: {map: pillarpass.odm, pos: [0, 18176, 2944]}
+  - advance_runtime: {seconds: 3}
+  - assert: {party_position: {x: 0, y: 18176, radius: 200, z_min: 2720, z_max: 3080}}  # gate
+  - load_map: {map: foothillcave.blv}
+  - advance_runtime: {seconds: 3}
+  - assert: {music_track: 100102}

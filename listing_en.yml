@@ -1,0 +1,18 @@
+# How the mod shows on the Mods screen (schema: openyamm-studio/schema/listing.schema.json).
+summary: "Go back to Lord Ironfist's first year in Enroth and help the exiles from Varn settle in a mountain valley."
+description: |
+  Near Castle Ironfist the Seer's acolyte sends the party back to the year Lord Morglin Ironfist came through the gate.
+
+  As his vanguard you help the exiles' camp take root, and may join the Shadow Guild, the Dragoons and the Brotherhood of Shepherds and rise to their highest rank.
+
+  Needs OpenYAMM 3.29 or newer and the Might and Magic VI world. Saves made with 0.5.0 or later go on.
+adds:
+  - "Pillar Pass, an outdoor map"
+  - "Four dungeons: a cave and the halls of three guilds"
+  - "The exiles' camp: Lord Ironfist, Lord Kilburn, Sir Gallant and their people"
+  - "A main story, side quests, three guilds and the end of the first chapter"
+  - "Three guild sets of four pieces, and five leaders with camps and ways of fighting of their own"
+  - "Small finds in the wild: shells, pearls, letters in bottles, and a favour for a child"
+  - "Chinese translation"
+tags: [quest, map, dungeon, translation]
+preview: listing/preview.png
