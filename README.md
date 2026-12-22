@@ -1,4 +1,4 @@
-# The Exiles 0.9.2: handover
+# The Exiles 0.9.3
 
 An OpenYAMM 3.29 content mod for the MM6 world, chapter one. One outdoor map, four dungeons, a camp, three guilds.
 
@@ -26,7 +26,7 @@ The story uses characters of the Might and Magic series.
 Map Studio projects in `studio/`, art in `art/`, generators in the root and `tools/`. `bash tools/make_mod.sh` builds the
 mod; it expects an OpenYAMM checkout at the path in `core=` at its top, and a few helpers under /tmp from our workspace
 (such as /tmp/lua), so paths need adjusting. `port332.py` and `studio/pass/{wilds91,plots91}.py` hold what is new in 0.9.2;
-`listing_en.yml` is the listing of the English zip. Baked light is in `studio/*/bake`; moving a wall or
+`listing_en.yml` is the listing of the English zip. `tools/clean_edition.py` makes the release (0.9.3): no Heroes 1 audio, the maps play tracks of the game, the small sounds are made in the script. Baked light is in `studio/*/bake`; moving a wall or
 the ground means baking again (`tools/bake.py`).
 
 ## Tested
