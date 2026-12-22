@@ -1,0 +1,32 @@
+{
+  "backend": "5.3.1",
+  "extra_lights": [],
+  "geometry_helper_sha256": "ad6d96bcb290762a5a57b52f62f7b0fbab466e51cf32bad2c327db1a8f1aca81",
+  "producer_sha256": "2de2a8b8ec24ed0ffd916f372c9f402f89e4d6eaee7e71ccc6459cb0b898b836",
+  "profile": {
+    "ambient_colour": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "ambient_scale": 1.0,
+    "blur_radius": 2,
+    "bounce_scale": 3.2,
+    "bounces": 3,
+    "direct_scale": 1.32,
+    "emitters": [],
+    "glass": [],
+    "light_size": 20,
+    "map": "foothillcave.blv",
+    "max_lighting": 2.6,
+    "outward_distance": 4096,
+    "padding": 2,
+    "page_size": 2048,
+    "samples": 64,
+    "shadowless_faces": [],
+    "sky_bounce_scale": 3.2,
+    "sky_scale": 1.0,
+    "units_per_texel": 8,
+    "world": "mm6"
+  }
+}
