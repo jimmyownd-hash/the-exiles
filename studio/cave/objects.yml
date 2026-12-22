@@ -569,11 +569,11 @@ decorations:
 - id: deco:st2
   room: room:hall
   decoration: stlmite1
-  at: [4300, -420]
+  at: [4370, 540]
 - id: deco:st3
   room: room:hall
   decoration: stlmite3
-  at: [3400, -200]
+  at: [3630, -150]
 - id: deco:st4
   room: room:roost
   decoration: stlmite1
@@ -585,7 +585,7 @@ decorations:
 - id: deco:st6
   room: room:roost
   decoration: stlmite3
-  at: [1250, -1250]
+  at: [1330, -1190]
 - id: deco:st7
   room: room:gallery
   decoration: stlmite1

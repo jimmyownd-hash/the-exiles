@@ -798,8 +798,8 @@ rooms:
       size: [128, 128]
     visible: false
   - id: plat:k_brush
-    at: [-4120, -270]
-    size: [48, 32]
+    at: [-4112, -276]
+    size: [64, 88]
     rise: 44
     surface:
       texture: CedHWal1

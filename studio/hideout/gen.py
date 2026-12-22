@@ -79,7 +79,7 @@ D.ev('dice', 'script', 'plat:dice', title=T('The dice table', '骰子桌'), cond
               T('Two dice, a cup, and a chalked line: high or low. The house has not lost since the camp was founded.', '两颗骰子，一只杯子，桌上粉笔画着一条线：押大押小。自从营地建起来，庄家还没有输过。')),
      effects=[{'qbit': 150138}, {'gold': 350}, {'text': T('Under the table: 350 gold, a spare pair of loaded dice, and the camp clerk\'s missing spoon.', '桌子底下：350 枚金币，一对备用的灌铅骰子，还有营地书记丢的那把勺子。')}])
 for i, (x, y) in enumerate([(-1216, 1408), (-912, 1408)]): D.plat('stool%d' % i, 'dice', [x, y], [40, 40], 26, ('bmplnk', [256, 256]))
-D.plat('bar', 'dice', [-1456, 1408], [56, 320], 64, ('dkwsde', [128, 256])); D.deco('bar_keg', 'dice', 'bigbarel', [-1440, 1664]); D.deco('bar_keg2', 'dice', 'smlbarel', [-1440, 1152])
+D.plat('bar', 'dice', [-1456, 1408], [56, 320], 64, ('dkwsde', [128, 256])); D.deco('bar_keg', 'dice', 'bigbarel', [-880, 1140]); D.deco('bar_keg2', 'dice', 'smlbarel', [-1440, 1152])
 D.mon('dice_a', 'dice', 539, [-1248, 1568], 11); D.mon('dice_b', 'dice', 407, [-880, 1568], 11); D.mon('dice_c', 'dice', 638, [-1064, 1216], 11)
 D.chest('dice', 'dice', [-704, 1664], 3, 3, gold=200)
 # ---- the fence's shop
@@ -186,15 +186,15 @@ for i, (n, x, y) in enumerate([(407, 640, 2700)]): D.mon('back_%d' % i, 'back', 
 # ==== 0.7.0 the look. An honest cellar; behind it, everything honest people think thieves have: dark panelling, damask, brass;
 # an iron strongroom; under it, bones; and at the very end more gold than taste.
 D.look('cross', ('d2wlbmed', (256, 256)), ('t4f1', (128, 128)), ('d2ceil1', (256, 256)), [(16, ('bemdk2', (128, 16))), (112, ('mnwl1', (256, 96))), (124, ('bemh16c', (256, 12)))], reveal=('bmplnk', (256, 256)))
-D.look('dice', ('the__vdam', (128, 128)), ('egyceila', (128, 128)), ('ctceil2', (128, 128)), [(64, ('bd1rail', (128, 64))), (72, ('ch3tprev', (64, 8)))], reveal=('bmplnk', (256, 256)))
+D.look('dice', ('the__vdam', (128, 128)), ('egyceila', (128, 128)), ('ctceil2', (128, 128)), [(64, ('bd1rail', (128, 64))), (72, ('bemh16c', (256, 12)))], reveal=('bmplnk', (256, 256)))
 D.look('fence', ('mnwl1', (256, 256)), ('t4f1', (128, 128)), ('d2ceil1', (256, 256)), [(16, ('bemdk2', (128, 16)))], reveal=('bmplnk', (256, 256)))
 D.look('gallery alcove', ('d1wlbctr', (256, 256)), ('d5flora', (128, 128)), ('d2ceil1', (256, 256)), [(96, ('d1medbw', (256, 96))), (112, ('d5trima', (64, 16)))])
-D.look('hall', ('the__vdam', (128, 128)), ('cekr4', (128, 128)), ('ctceil2', (128, 128)), [(64, ('bd1rail', (128, 64))), (72, ('ch3tprev', (64, 8)))], reveal=('bmplnk', (256, 256)))
+D.look('hall', ('the__vdam', (128, 128)), ('cekr4', (128, 128)), ('ctceil2', (128, 128)), [(64, ('bd1rail', (128, 64))), (72, ('bemh16c', (256, 12)))], reveal=('bmplnk', (256, 256)))
 D.look('strong', ('d8dore', (128, 128)), ('graysq', (128, 128)), ('d2ceil1', (256, 256)), reveal=('d8dore', (128, 128)))
 D.look('oath', ('d2skulbs', (128, 128)), ('d8florf', (128, 128)), ('tewd', (256, 256)), [(256, ('d2niche2', (256, 256)))], reveal=('tewd', (256, 256)))
 D.look('port', ('d2wlbmed', (256, 256)), ('d8florf', (128, 128)), ('tewd', (256, 256)), [(192, ('d2wlbmed', (256, 256)))])
-D.look('trophy', ('ch3tpbv', (128, 128)), ('ctflor2', (128, 128)), ('ctceil1', (128, 128)), [(64, ('bd1rail', (128, 64))), (128, ('ch3topb', (64, 64)))], reveal=('ch3tpbv', (128, 128)))
-D.rafters('cross', 'x', 200, 24, 24); D.rafters('fence', 'y', 220, 22, 22); D.rafters('gallery', 'x', 272, 22, 22); D.rafters('hall', 'x', 272, 28, 32); D.rafters('dice', 'y', 220, 20, 20)
+D.look('trophy', ('cedvwal1', (128, 128)), ('ctflor2', (128, 128)), ('ctceil1', (128, 128)), [(64, ('bd1rail', (128, 64))), (128, ('bd1rail', (128, 64)))], reveal=('cedvwal1', (128, 128)))
+D.rafters('cross', 'x', 200, 28, 24); D.rafters('fence', 'y', 220, 22, 22); D.rafters('gallery', 'x', 272, 22, 22); D.rafters('hall', 'x', 272, 28, 32); D.rafters('dice', 'y', 220, 20, 20)
 D.swap('dicetable', 'dice'); D.swap('bar', 'bar', facing=0); D.swap('counter', 'counter', facing=270); D.swap('desk', 'desk', facing=90); D.swap('shelf', 'shelf0', 'shelf1', facing=270)
 D.swap('smalltable', 'tab0', 'tab1', facing=270); D.swap('stool', 'stool0', 'stool1'); D.posts('hall cross', ('bmplnk', (256, 256)))
 D.prop('coin0', 'strong', 'coinheap', [-1400, 3310], 0); D.prop('coin1', 'strong', 'coinheap', [-1470, 3560], 90); D.prop('coin2', 'trophy', 'coinheap', [-2840, 4840], 0)

@@ -161,8 +161,8 @@ themes:
       size: [128, 64]
   - height: 72
     surface:
-      texture: ch3tprev
-      size: [64, 8]
+      texture: bemh16c
+      size: [256, 12]
   reveal:
     texture: t1trima
     size: [64, 64]
@@ -785,7 +785,7 @@ rooms:
       texture: T1trimA
       size: [32, 32]
   - id: plat:yoke
-    at: [-1558, 1344]
+    at: [-1558, 1744]
     size: [12, 112]
     rise: 10
     surface:
