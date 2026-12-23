@@ -29,6 +29,7 @@ events:
   evt:exit_inn: 2
   evt:hearth: 11
   evt:lastbed: 7
+  evt:slate: 16
   evt:studio_peaceful_groups: 15
   evt:table: 10
   evt:tomb: 8

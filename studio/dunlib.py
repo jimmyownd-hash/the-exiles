@@ -40,6 +40,17 @@ class Dungeon:
     def light(s, i, room, at, r, c): return s.add('lights', id='light:' + i, room='room:' + room, at=list(at), radius=r, color=list(c))
     def mon(s, i, room, num, at, group, **kw):
         d = dict(id='mon:' + i, room='room:' + room, monster=num, at=list(at), hostile=True, group=group); d.update(kw); return s.add('monsters', **d)
+    def crew(s, camp, room, gid, parts):
+        """parts: (monster, part, [x, y] ...): who fights, and how (host_talk.py); host.json is read by tools/gen400.py"""
+        s.PARTS = getattr(s, 'PARTS', {}); s.AMB = getattr(s, 'AMB', [])
+        for m, role, *at in parts:
+            for p in at: i = 'c%d_%d' % (camp, len(s.PARTS)); s.mon(i, room, m, p, gid); s.PARTS['mon:' + i] = (role, camp)
+    def part(s, role, camp, *ids):
+        s.PARTS = getattr(s, 'PARTS', {})
+        for i in ids: s.PARTS['mon:' + i] = (role, camp)
+    def ambush(s, gid, at, r, en, zh): s.AMB = getattr(s, 'AMB', []); s.AMB.append([gid, at[0], at[1], r, s.T(en, zh)])
+    def host_done(s):
+        al = [m['id'] for m in s.O['monsters']]; json.dump({'roles': [[al.index(i), str(s.O['monsters'][al.index(i)]['monster']), r, c] for i, (r, c) in s.PARTS.items()], 'ambush': getattr(s, 'AMB', []), 'count': len(al)}, open('host.json', 'w'), ensure_ascii=False)
     def boss(s, i, room, own, base, at, group, **kw):   # our own kind once the mod's tables are mounted
         if s.PROPS: s.O['relations'] = [{'of': [own], 'toward': 'party', 'relation': 'hostile'}]
         return s.mon(i, room, own if s.PROPS else base, at, group, **kw)

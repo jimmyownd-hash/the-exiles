@@ -35,6 +35,7 @@ def build():
     brook = curve([(54.6, 32.4), (58, 30.6), (62, 32.6), (66.6, 32)], 4); path(H, brook, np.linspace(544, 256, len(brook)), .7, 1.6)
     path(H, curve([(75.4, 50.4), (73, 46), (69.4, 42.6), (66, 38)], 4), [300] * 13, .9, 1.2)
     for k, (_, _, _, h) in enumerate(POOLS, 1): flood(H, {'p': PONDS['pool%d' % k]}, {'p': h}, 64, (.2, .9))
+    level(H, ((101.0, 95.0, 1.4), (101.4, 98.2, .8), (72.4, 93.4, .7)))
     flood(H, {'lake': PONDS['lake']}, LEVEL); return done(H)
 MARKS = [('tree', *TREE), ('glade', *GLADE), ('isle', *ISLE), ('sawmill', 30.5, 88.5), ('spiders', 28, 60), ('start', 62, 106), ('heights', 96, 76)]
 if __name__ == '__main__': show(build(), PONDS, '/tmp/rose.png', np.dstack([np.full((N, N), c) for c in (.66, .34, .22)]), MARKS)

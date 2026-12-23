@@ -17,10 +17,10 @@ for _n, _pic, _sp, _v, _en, _z, _d, _dz, _q in (
 dump('tables/items.yml', _it)
 # ---- the map's rows
 _ms = yaml.safe_load(open(M + 'tables/maps.yml', encoding='utf-8')); _r0 = dict(next(r for r in _ms if r['number'] == 9682))
-_r0.update(number=9686, file='gateway.odm', name=zh('Gateway', '门户镇'), trap_dice=2, encounter1_picture='Dragonfly', encounter1_monster='Dragonfly', encounter2_picture='BSpider', encounter2_monster='BSpider', music_track=100101); _ms.append(_r0)
-for _i, _f, _e, _z, _a, _b in ((9689, 'rosewood', 'The Rosewood', '红林', 'BSpider', 'Dragonfly'), (9690, 'whitereach', 'The White Reach', '雪原', 'Dragonfly', 'BSpider'), (9691, 'redgorge', 'The Red Gorge', '赤峡', 'BSpider', 'Dragonfly')): _ms.append(dict(_r0, number=_i, file=_f + '.odm', name=zh(_e, _z), encounter1_picture=_a, encounter1_monster=_a, encounter2_picture=_b, encounter2_monster=_b))
+_r0.update(number=9686, file='gateway.odm', name=zh('Gateway', '门户镇'), trap_dice=2, encounter1_picture='Dragonfly', encounter1_monster='Dragonfly', encounter2_picture='BSpider', encounter2_monster='BSpider', music_track=100106); _ms.append(_r0)
+for _i, _f, _e, _z, _a, _b in ((9689, 'rosewood', 'The Rosewood', '红林', 'BSpider', 'Dragonfly'), (9690, 'whitereach', 'The White Reach', '雪原', 'Dragonfly', 'BSpider'), (9691, 'redgorge', 'The Red Gorge', '赤峡', 'BSpider', 'Dragonfly')): _ms.append(dict(_r0, number=_i, file=_f + '.odm', name=zh(_e, _z), music_track=100107 + _i - 9689, encounter1_picture=_a, encounter1_monster=_a, encounter2_picture=_b, encounter2_monster=_b))
 _ri = dict(next(r for r in _ms if r['number'] == 9685))
-for _i, _f, _e, _z, _t in ((9687, 'sunken_cloister', 'The Sunken Cloister', '沉没的回廊', 100102), (9688, 'dragon_hoard', "The Dragons' Hoard", '龙巢', 100102)): _ms.append(dict(_ri, number=_i, file=_f + '.blv', name=zh(_e, _z), music_track=_t))
+for _i, _f, _e, _z, _t in ((9687, 'sunken_cloister', 'The Sunken Cloister', '沉没的回廊', 100110), (9688, 'dragon_hoard', "The Dragons' Hoard", '龙巢', 100111)): _ms.append(dict(_ri, number=_i, file=_f + '.blv', name=zh(_e, _z), music_track=_t))
 dump('tables/maps.yml', _ms)
 _bm = yaml.safe_load(open(M + 'tables/bolster_maps.yml', encoding='utf-8')); _bm.append(dict(next(r for r in _bm if r['number'] == 9682), number=9686, note='Gateway', custom_sky='6sky10'))
 for _i, _e, _k in ((9689, 'Rosewood', '6sky01'), (9690, 'White Reach', '6sky10'), (9691, 'Red Gorge', '6sky10')): _bm.append(dict(_bm[-1], number=_i, note=_e, custom_sky=_k))
@@ -72,7 +72,7 @@ _no = max(r['number'] for r in _dr); _sp = max(r['sprite'] for r in _dr)
 for _k, _n in enumerate(GATE, 1):
     _dr.append({'number': _no + _k, 'name': 'the_exiles_' + _n, 'hint': zh(*_GH[_n]), **({'radius': 24} if _n in ('snowpine', 'snowfir', 'snowsap', 'darkpine') else {'radius': 0, 'flags': 'MoveThrough'}), 'height': round(_idx[_n][0]), 'sprite': _sp + _k}); _db['decorations'].append({'name': 'the_exiles_' + _n, 'model': f'assets/models/the_exiles_{_n}.glb', 'height': _idx[_n][0], **({'yaw': 'random'} if _n in ('snowpine', 'snowfir', 'snowsap', 'darkpine') else {'yaw': 'facing', 'yaw_offset': -1.5708, **({'collision': 'mesh'} if _n not in ('wheatbed', 'cabbagebed') else {})})})
 _in = {b['name'][11:]: b for b in yaml.safe_load(open(M + 'models/indoor_decorations.yml', encoding='utf-8'))['decorations']}; _had = {b['name'][11:] for b in _db['decorations']}
-for _n in sorted(set(re.findall(r"(?:lay|w)\('(\w+)'", ''.join(open('studio/' + f + '.py', encoding='utf-8').read() for f in ('gate/yards', 'gate/camps', 'gate/marsh', 'gate/town', 'rose/gen_sketch', 'white/gen_sketch', 'red/gen_sketch'))))):   # furniture carried out of doors
+for _n in sorted(set(re.findall(r"(?:lay|w)\('(\w+)'", ''.join(open('studio/' + f + '.py', encoding='utf-8').read() for f in ('gate/yards', 'gate/camps', 'gate/marsh', 'gate/town', 'rose/gen_sketch', 'white/gen_sketch', 'red/gen_sketch', 'rose/host', 'white/host', 'red/host', 'gate/host'))))):   # furniture carried out of doors
     if _n in _in and _n not in _had: _db['decorations'].append({k: v for k, v in _in[_n].items() if k != 'z_offset'} | ({'collision': 'mesh'} if _n in ('counter', 'desk', 'dicetable', 'quintain', 'trough') else {}))
 dump('tables/decorations.yml', _dr); dump('models/decorations.yml', _db)
 _ib = yaml.safe_load(open(M + 'models/indoor_decorations.yml', encoding='utf-8')); _ib['decorations'] += [{'name': 'the_exiles_' + n, 'model': f'assets/models/the_exiles_{n}.glb', 'height': _idx[n][0], 'yaw': 'facing', 'yaw_offset': -1.5708, 'z_offset': _idx[n][1]} for n in ('goldmound', 'bootheap', 'longtable', 'abbotchair', 'icefangs', 'bookcase', 'hangrock', 'hangrock2', 'icicles', 'icefount', 'goldchest', 'goldarms', 'goldcups', 'oldribs')]; dump('models/indoor_decorations.yml', _ib)
@@ -81,4 +81,5 @@ for _r in _np: _r['portrait'] = _faces.get(_r['number'], _r['portrait'])
 dump('tables/npcs.yml', _np); _hs = yaml.safe_load(open(M + 'tables/houses.yml', encoding='utf-8')); _keep = {'Tobit': 7111, 'Ember': 7112, 'Moss': 7113, 'Quill': 7114, 'Brother Ansgar': 7115, 'Hesta': 7116}
 for _r in _hs: _r.update({'proprietor_picture': _keep[_r['proprietor_name']]} if _r.get('proprietor_name') in _keep else {})
 dump('tables/houses.yml', _hs)
+exec(open('host_talk.py', encoding='utf-8').read())   # 1.1.0: how the monsters of chapter 2 fight
 json.dump(ZH, open('/tmp/exiles_zh.json', 'w', encoding='utf-8'), ensure_ascii=False)

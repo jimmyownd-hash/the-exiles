@@ -14,6 +14,7 @@ events:
   evt:chest_nest: 5
   evt:contract: 4
   evt:exit: 1
+  evt:oddcoin: 8
   evt:sign: 2
   evt:studio_peaceful_groups: 7
 containers:

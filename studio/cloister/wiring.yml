@@ -45,3 +45,9 @@ events:
 - {id: 'evt:chest_library', preset: chest, source: 'chest:library', title: Chest}
 - {id: 'evt:chest_crypt', preset: chest, source: 'chest:crypt', title: Chest}
 - {id: 'evt:chest_cellar', preset: chest, source: 'chest:cellar', title: Chest}
+- id: evt:slate
+  preset: script
+  source: plat:slate
+  title: A slate for the guests
+  effects:
+  - {lua: if thread then thread(6) end}

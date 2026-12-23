@@ -269,6 +269,252 @@ monsters:
   at: [-210, -200]
   hostile: true
   group: 9
+- id: mon:c1_3
+  room: room:stair
+  monster: 483
+  at: [800, 1650]
+  hostile: true
+  group: 2
+- id: mon:c1_4
+  room: room:stair
+  monster: 483
+  at: [800, 1380]
+  hostile: true
+  group: 2
+- id: mon:c1_5
+  room: room:stair
+  monster: 483
+  at: [620, 1120]
+  hostile: true
+  group: 2
+- id: mon:c2_9
+  room: room:warming
+  monster: 628
+  at: [-60, 1040]
+  hostile: true
+  group: 3
+- id: mon:c2_10
+  room: room:warming
+  monster: 628
+  at: [220, 1130]
+  hostile: true
+  group: 3
+- id: mon:c2_11
+  room: room:warming
+  monster: 547
+  at: [60, 1200]
+  hostile: true
+  group: 3
+- id: mon:c3_12
+  room: room:walk_s
+  monster: 547
+  at: [-300, -624]
+  hostile: true
+  group: 10
+- id: mon:c3_13
+  room: room:walk_s
+  monster: 547
+  at: [280, -624]
+  hostile: true
+  group: 10
+- id: mon:c3_14
+  room: room:walk_s
+  monster: 548
+  at: [0, -640]
+  hostile: true
+  group: 10
+- id: mon:c3_15
+  room: room:walk_e
+  monster: 547
+  at: [624, 160]
+  hostile: true
+  group: 10
+- id: mon:c3_16
+  room: room:walk_e
+  monster: 628
+  at: [624, -200]
+  hostile: true
+  group: 10
+- id: mon:c3_17
+  room: room:walk_w
+  monster: 628
+  at: [-624, 200]
+  hostile: true
+  group: 10
+- id: mon:c3_18
+  room: room:walk_w
+  monster: 628
+  at: [-624, -60]
+  hostile: true
+  group: 10
+- id: mon:c4_25
+  room: room:frater
+  monster: 629
+  at: [-160, -1130]
+  hostile: true
+  group: 4
+- id: mon:c4_26
+  room: room:frater
+  monster: 629
+  at: [260, -1130]
+  hostile: true
+  group: 4
+- id: mon:c4_27
+  room: room:frater
+  monster: 628
+  at: [-160, -1420]
+  hostile: true
+  group: 4
+- id: mon:c4_28
+  room: room:frater
+  monster: 628
+  at: [-160, -850]
+  hostile: true
+  group: 4
+- id: mon:c4_29
+  room: room:frater
+  monster: 628
+  at: [300, -1420]
+  hostile: true
+  group: 4
+- id: mon:c4_30
+  room: room:frater
+  monster: 628
+  at: [320, -850]
+  hostile: true
+  group: 4
+- id: mon:c5_35
+  room: room:library
+  monster: 548
+  at: [-1230, 330]
+  hostile: true
+  group: 5
+- id: mon:c5_36
+  room: room:library
+  monster: 547
+  at: [-1000, 330]
+  hostile: true
+  group: 5
+- id: mon:c5_37
+  room: room:library
+  monster: 547
+  at: [-1560, 320]
+  hostile: true
+  group: 5
+- id: mon:c6_43
+  room: room:chapter
+  monster: 20563
+  at: [-1330, -240]
+  hostile: true
+  group: 6
+- id: mon:c6_44
+  room: room:chapter
+  monster: 547
+  at: [-1168, -60]
+  hostile: true
+  group: 6
+- id: mon:c6_45
+  room: room:chapter
+  monster: 547
+  at: [-1168, -430]
+  hostile: true
+  group: 6
+- id: mon:c7_52
+  room: room:crypt
+  monster: 454
+  at: [-2180, -1300]
+  hostile: true
+  group: 11
+- id: mon:c7_53
+  room: room:crypt
+  monster: 454
+  at: [-1880, -1160]
+  hostile: true
+  group: 11
+- id: mon:c7_54
+  room: room:crypt
+  monster: 454
+  at: [-1900, -1300]
+  hostile: true
+  group: 11
+- id: mon:c7_55
+  room: room:crypt
+  monster: 421
+  at: [-2160, -1080]
+  hostile: true
+  group: 11
+- id: mon:c7_56
+  room: room:crypt
+  monster: 421
+  at: [-1900, -1040]
+  hostile: true
+  group: 11
+- id: mon:c7_57
+  room: room:crypt
+  monster: 422
+  at: [-2060, -1440]
+  hostile: true
+  group: 11
+- id: mon:c8_61
+  room: room:drain
+  monster: 589
+  at: [-1300, -1480]
+  hostile: true
+  group: 8
+- id: mon:c8_62
+  room: room:drain
+  monster: 589
+  at: [-760, -1760]
+  hostile: true
+  group: 8
+- id: mon:c8_63
+  room: room:drain
+  monster: 589
+  at: [-520, -1760]
+  hostile: true
+  group: 8
+- id: mon:c8_64
+  room: room:cellar
+  monster: 589
+  at: [0, -1700]
+  hostile: true
+  group: 8
+- id: mon:c8_65
+  room: room:cellar
+  monster: 589
+  at: [-120, -1760]
+  hostile: true
+  group: 8
+- id: mon:c8_66
+  room: room:cellar
+  monster: 628
+  at: [90, -1840]
+  hostile: true
+  group: 8
+- id: mon:c9_70
+  room: room:garth
+  monster: 133
+  at: [220, 180]
+  hostile: true
+  group: 9
+- id: mon:c9_71
+  room: room:garth
+  monster: 133
+  at: [-220, 180]
+  hostile: true
+  group: 9
+- id: mon:c10_72
+  room: room:dorter
+  monster: 547
+  at: [1210, 120]
+  hostile: true
+  group: 12
+- id: mon:c10_73
+  room: room:dorter
+  monster: 547
+  at: [1590, -120]
+  hostile: true
+  group: 12
 decorations:
 - {id: 'deco:t0', room: 'room:warming', decoration: 6torch01, wall: west, along: 0.5, height: 128}
 - {id: 'deco:t1', room: 'room:frater', decoration: 6torch01, wall: south, along: 0.15, height: 128}

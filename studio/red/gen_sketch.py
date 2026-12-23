@@ -16,7 +16,7 @@ S['roads'] = R; S['points'] = [{'id': 'entrance:start', 'at': [58, 21], 'facing'
 # ---------------------------------------------------------------- the way in: the first look down
 sign('sign_n', [56.6, 23.2], [('Gateway', '门户镇', 'n'), ('Stonefoot', '石脚寨', 's'), ('The rim road', '崖边路', 'e')])
 w('warflag', [59.6, 25.0], 90); w('warflag', [53.4, 25.2], 90); w('beastskull', [48.4, 49.6], 90, **say('A very large skull', '巨大的头骨', "'It was a small one,' says the ogre beside it, every time, before anybody can ask.", '“这还是只小的。”旁边的食人魔每回都抢着说，也不等人问。'))
-w('rockarch', [66.6, 32.2], 0, **call('A stone arch', '天然石拱', 'if red_look then red_look(1) end')); w('rockarch', [70.4, 66.0], 100)
+w('rockarch', [66.6, 32.2], 0, **call('A stone arch', '天然石拱', 'if red_look then red_look(1) end'))
 # ---------------------------------------------------------------- Stonefoot
 def segs(line, gaps, prop, c, tilt=56, **kw):
     out = []
@@ -85,7 +85,8 @@ for k in range(400):
     w(('hoodoo', 'hoodoo2')[_n % 2], at, _r.randrange(360)); _busy = _busy.union(_P3(at).buffer(2.6)); _n += 1
     if _n >= 26: break
 print('hoodoos', _n, 'lost', _lost)
-CLEAR = [(TX, TY, 9.4), (36, 40, 3), (56, 100, 3), (80, 45.4, 2.6), (28.4, 84.4, 3.6), (101.4, 57, 2.6), (89, 23, 2.4), (90, 91.4, 5), (83, 71.4, 2), (58, 21, 2), (66.6, 32.2, 1.6), (70.4, 66, 1.6)]
+exec(open(HERE + '/../ch2lib/hostlib.py', encoding='utf-8').read()); exec(open(HERE + '/host.py', encoding='utf-8').read())
+CLEAR = [(TX, TY, 9.4), (36, 40, 3), (56, 100, 3), (80, 45.4, 2.6), (28.4, 84.4, 3.6), (101.4, 57, 2.6), (89, 23, 2.4), (90, 91.4, 5), (83, 71.4, 2), (58, 21, 2), (66.6, 32.2, 1.6), (70.4, 66, 1.6)] + HOST_CLEAR
 exec(open(HERE + '/../ch2lib/plantlib.py', encoding='utf-8').read())
 RV = _L(land.RIVER); FRAME = _P([(19, 19), (109, 19), (109, 109), (19, 109)]); CONE_ = _Pt(*land.CONE).buffer(17); GORGE = RV.buffer(5).intersection(FRAME); TOP = FRAME.difference(RV.buffer(11)).difference(CONE_)
 def cells(g, step=22): return [g.intersection(_P([(x, y), (x + step, y), (x + step, y + step), (x, y + step)])) for x in range(19, 109, step) for y in range(19, 109, step)]

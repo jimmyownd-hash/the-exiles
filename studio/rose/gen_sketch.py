@@ -64,7 +64,8 @@ exec(open(HERE + '/../ch2lib/yardlib.py', encoding='utf-8').read())
 garden(50.0, 60.6, .6, .5, 'e', VEG, 'screen'); garden(59.6, 58.4, .5, .5, 'w', FL + VEG, 'screen'); lay('loom', [51.2, 51.6], 30, .26, title=T('A loom', '织机')); lay('chimes', [57.2, 54.0], 0, .2, **say('Chimes', '风铃', 'They ring when somebody tells a lie. They are ringing.', '有人撒谎，它就会响。这会儿正响着。')); lay('washline', [49.0, 57.4], 180, .26, **say('Washing', '晾着的衣服', 'Eleven shirts for somebody a hand high, and one for somebody who has let himself go.', '十一件巴掌大的小衬衫，还有一件是给一个长胖了的。'))
 lay('bedroll', [51.4, 50.6], 0, .2); lay('counter', [57.8, 60.6], 90, .32, **say('A stall', '货摊', 'Dew by the drop. Shadows, second-hand. Change given in acorns.', '露水论滴卖。二手影子。找零用橡果。')); lay('stool', [55.2, 60.8], 0, .1); lay('smalltable', [54.8, 61.2], 0, .16)
 print('lost', _lost)
-CLEAR = [(TX, TY, 9.2), (GX, GY, 3.6), (30.5, 88.5, 8.4), (IX, IY, 2.6), (28.4, 60, 2.6), (96, 76, 3.4), (97, 60, 1.6), (62, 106, 1.8), (30, 26.6, 1.2)] + [(c[0], c[1], a + .8) for c, a, b, h in land.POOLS]
+exec(open(HERE + '/../ch2lib/hostlib.py', encoding='utf-8').read()); exec(open(HERE + '/host.py', encoding='utf-8').read())
+CLEAR = [(TX, TY, 9.2), (GX, GY, 3.6), (30.5, 88.5, 8.4), (IX, IY, 2.6), (28.4, 60, 2.6), (96, 76, 3.4), (97, 60, 1.6), (62, 106, 1.8), (30, 26.6, 1.2)] + [(c[0], c[1], a + .8) for c, a, b, h in land.POOLS] + HOST_CLEAR
 exec(open(HERE + '/../ch2lib/plantlib.py', encoding='utf-8').read())
 RED = {'6tree03': 30, '6tree04': 40, '6tree05': 2}; FRAME = _P([(18, 18), (110, 18), (110, 110), (18, 110)]); LK = _P(land.SHORE)
 def cells(g, step=15): return [g.intersection(_P([(x, y), (x + step, y), (x + step, y + step), (x, y + step)])) for x in range(18, 110, step) for y in range(18, 110, step)]

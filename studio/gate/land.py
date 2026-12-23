@@ -114,7 +114,13 @@ def build():
     # a level way round the lake
     ring = [pol(a, max(shore(a), 19) + 1.9) for a in range(-172, 173, 6)]; ring = [p for p in ring if not (abs(p[1] - 60) < 16 and p[0] < 46)]
     path(H, ring, [300] * len(ring), .8, 1.3)
+    for x0, y0, x1, y1 in ((66.0, 54.4, 67.2, 55.6), (62.2, 67.0, 63.4, 68.2), (57.1, 51.8, 58.1, 53.0), (62.1, 51.6, 65.1, 53.6), (56.7, 66.6, 58.5, 68.3), (53.8, 53.7, 55.4, 55.5)):   # the houses at the edge of the mound stand level
+        d = np.hypot(np.maximum(0, np.maximum(x0 - xx, xx - x1)), np.maximum(0, np.maximum(y0 - yy, yy - y1))); H[:] = mix(H, np.full_like(H, 608), 1 - ss(.75, 2.3, d))
+    level(H, ((89.4, 38.6, .9), (28.8, 104.8, .7), (57.6, 67.4, 1.0), (55.4, 67.7, .5), (102.6, 95.6, .8)))
     return np.clip(np.round(H / 32) * 32, 0, 8160)
+def level(H, spots):   # a level place for whatever stands there: (x, y, radius), at the height the land has
+    for x, y, r in spots:
+        d = np.hypot(xx - x, yy - y); h = float(np.round(H[d < r + .3].mean() / 32) * 32); H[:] = mix(H, np.full_like(H, h), 1 - ss(r, r + 1.6, d))
 def path(H, line, hs, w, side):
     d, t = seg(line); s = [0]
     for a, b in zip(line, line[1:]): s.append(s[-1] + math.dist(a, b))

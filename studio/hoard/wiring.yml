@@ -18,3 +18,9 @@ events:
   - {lua: if hoard_paper then hoard_paper() end}
 - {id: 'evt:chest_nest', preset: chest, source: 'chest:nest', title: Chest}
 - {id: 'evt:chest_hoard', preset: chest, source: 'chest:hoard', title: Chest}
+- id: evt:oddcoin
+  preset: script
+  source: plat:oddcoin
+  title: One coin, by itself
+  effects:
+  - {lua: if thread then thread(7) end}

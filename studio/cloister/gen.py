@@ -109,4 +109,18 @@ for i, (x, y, f) in enumerate(((-1168, 40, 270), (-1168, -520, 90))): D.prop('pe
 for i, (x, y) in enumerate(((-420, 420), (420, -420))): D.prop('fang%d' % i, 'garth', 'icefangs', [x, y], 40 * i, block=(130, 130, 150))
 D.prop('ghostcat', 'dorter', 'fleeces', [1560, 40], 30)
 C_['levels'] = [{'id': 'level:sky', 'outline': [[-1168 + round(190 * __import__('math').cos((k + .5) * .785398)), -240 + round(190 * __import__('math').sin((k + .5) * .785398))] for k in range(8)], 'floor': F - 8, 'surface': D.sf(V_), 'notes': 'The same stars, underfoot.'}]
+# ---- how they fight: the choir sings, the servants still lay the table, the abbots do not lie as still as they should
+D.part('loose', 1, 'm0', 'm1', 'm2'); D.crew(1, 'stair', 2, [(483, 'loose', [800, 1650], [800, 1380], [620, 1120])])
+D.part('shield', 2, 'm4', 'm5'); D.part('soldier', 2, 'm3'); D.crew(2, 'warming', 3, [(628, 'soldier', [-60, 1040], [220, 1130]), (547, 'caster', [60, 1200])])
+D.crew(3, 'walk_s', 10, [(547, 'soldier', [-300, -624], [280, -624]), (548, 'captain', [0, -640])]); D.crew(3, 'walk_e', 10, [(547, 'soldier', [624, 160]), (628, 'soldier', [624, -200])]); D.crew(3, 'walk_w', 10, [(628, 'soldier', [-624, 200], [-624, -60])])
+D.part('caster', 4, 'm6', 'm9', 'm10'); D.part('soldier', 4, 'm7'); D.part('shield', 4, 'm8'); D.part('chanter', 4, 'm11'); D.crew(4, 'frater', 4, [(629, 'shield', [-160, -1130], [260, -1130]), (628, 'soldier', [-160, -1420], [-160, -850], [300, -1420], [320, -850])])
+D.part('soldier', 5, 'm12', 'm13'); D.part('shield', 5, 'm14'); D.part('caster', 5, 'm15'); D.crew(5, 'library', 5, [(548, 'chanter', [-1230, 330]), (547, 'caster', [-1000, 330], [-1560, 320])])
+OWN = lambda own, base: own if D.PROPS else base
+D.part('soldier', 6, 'm16', 'm17', 'm18', 'm19', 'm20'); D.crew(6, 'chapter', 6, [(OWN(20563, 549), 'choir', [-1330, -240])]); D.crew(6, 'chapter', 6, [(547, 'soldier', [-1168, -60], [-1168, -430])])
+D.part('captain', 7, 'm21'); D.part('shield', 7, 'm22', 'm23', 'm24'); D.part('chanter', 7, 'm26'); D.part('soldier', 7, 'm25'); D.crew(7, 'crypt', 11, [(454, 'loose', [-2180, -1300], [-1880, -1160], [-1900, -1300]), (421, 'loose', [-2160, -1080], [-1900, -1040]), (422, 'captain', [-2060, -1440])])
+D.ambush(11, [-2024, -1240], 230, 'The small stones shift, one after another. Nobody told the lay brothers that they might stay down.', '那些小石板一块接一块地挪开了。没人告诉过杂役修士，他们可以不用起来了。')
+D.part('ooze', 8, 'm27', 'm28'); D.part('soldier', 8, 'm29'); D.crew(8, 'drain', 8, [(589, 'soldier', [-1300, -1480], [-760, -1760], [-520, -1760])]); D.crew(8, 'cellar', 8, [(589, 'soldier', [0, -1700], [-120, -1760]), (628, 'soldier', [90, -1840])])
+D.part('soldier', 9, 'm30', 'm31', 'm32'); D.crew(9, 'garth', 9, [(133, 'soldier', [220, 180], [-220, 180])]); D.crew(10, 'dorter', 12, [(547, 'soldier', [1210, 120], [1590, -120])])
+D.plat('slate', 'cellar', [-250, -1640], [24, 72], 72, ('the__oak', [192, 192])); D.ev('slate', 'script', 'plat:slate', title=T('A slate for the guests', '住客石板'), effects=[{'lua': 'if thread then thread(6) end'}])
+D.host_done()
 D.write()

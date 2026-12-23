@@ -39,6 +39,7 @@ def build():
     H = mix(H, ICE, ss(.4, -.6, o)); ph = 96 * ss(.80, 1.0, ridged(11, 50)) * ss(-1.6, -3.4, o) * ss(3.0, 5, np.hypot(xx - SPIRE[0], yy - SPIRE[1])); H += ph          # pressure ridges on the ice
     H = mix(H, ICE, 1 - ss(2.2, 3.4, np.hypot(xx - SPIRE[0], yy - SPIRE[1])))
     ringw = [(LAKEC[0] + (shore(a) + 1.8) * math.cos(math.radians(a)), LAKEC[1] + (shore(a) + 1.8) / 1.12 * math.sin(math.radians(a))) for a in range(0, 361, 8)]; path(H, ringw, [ICE + 48] * len(ringw), 1.0, 1.4)
+    level(H, ((86.8, 60.6, .7), (54.4, 31.0, .7), (78.2, 92.8, 1.1), (34.0, 68.6, .8)))
     flood(H, PONDS, LEVEL, 64, (.6, 1.6)); return done(H)
 MARKS = [('spire', *SPIRE), ('tower', *TOWER), ('village', 37.5, 87), ('week', 78.6, 92), ('ship', 71.6, 66.5), ('start', 106, 58), ('glacier', 60, 28)]
 if __name__ == '__main__':

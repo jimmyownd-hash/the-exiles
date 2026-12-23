@@ -2257,6 +2257,15 @@ rooms:
     surface:
       texture: bmplnk
       size: *id006
+  platforms:
+  - id: plat:slate
+    at: [-250, -1640]
+    size: [24, 72]
+    rise: 72
+    surface:
+      texture: the__oak
+      size: [128, 128]
+      fit: true
 openings:
 - {id: 'open:belfry_stair', from: 'room:belfry', to: 'room:stair', shape: section}
 - {id: 'open:warming_stair', from: 'room:warming', to: 'room:stair', shape: section}

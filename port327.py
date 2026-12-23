@@ -265,7 +265,7 @@ for n, key, nm, cn, mp in ((2107, 'fold', "The Shepherds' Fold", '羊倌圈', 96
 # Homes stay quiet (player feedback, 0.7.1): only the four ways into a dungeon have a sound of their own.
 HS = {2107: 'faerie_ring', 2108: 'wagons', 2109: 'graveyard', 2110: 'demon_cave'}
 for h in houses:
-    if h['number'] in HS: h['enter_sound'] = 'the_exiles_h1_' + HS[h['number']]
+    if h['number'] in HS: h['enter_sound'] = 'the_exiles_fx_' + HS[h['number']]
 dump('tables/houses.yml', houses)
 dump('tables/npc_topics.yml', [topics[n] for n in sorted(topics)])
 dump('tables/npc_texts.yml', [{'number': n, 'text': texts[n]} for n in sorted(texts)])
@@ -571,22 +571,14 @@ open(M + 'maps/outd3.yml', 'w', encoding='utf-8').write(
                        'hint': hint, 'to': {'map': 'pillarpass.odm', 'at': [0, 17920, 2880], 'facing': 270}}],
                      allow_unicode=True, sort_keys=False))
 
-# Music: Heroes I tracks from the user's own copy (personal use only, not for the registry): the knights' town
-# theme over Pillar Pass and the Ironfist camp, the swamp theme in the Foothill Cave.
-os.makedirs(M + 'assets/music', exist_ok=True)
-for f in ('the_exiles_knights.mp3', 'the_exiles_cave.mp3', 'the_exiles_fold.mp3', 'the_exiles_hide.mp3', 'the_exiles_stable.mp3'):
-    shutil.copy('music_src/' + f, M + 'assets/music/' + f)
-dump('tables/music.yml', [
-    {'number': 100101, 'name': 'the_exiles_knights', 'description': 'Heroes I: the knights\' town theme'},
-    {'number': 100102, 'name': 'the_exiles_cave', 'description': 'Heroes I: the swamp theme'},
-    {'number': 100103, 'name': 'the_exiles_fold', 'description': "Heroes I: the sorceress' town theme"},
-    {'number': 100104, 'name': 'the_exiles_hide', 'description': "Heroes I: the warlock's town theme"},
-    {'number': 100105, 'name': 'the_exiles_stable', 'description': "Heroes I: the barbarian's town theme"}])
-# Heroes I's own adventure-map sounds, on the same things they played for there
-SND = {int(k): v for k, v in json.load(open('sound_src/index.json')).items()}
-os.makedirs(M + 'assets/audio', exist_ok=True)
-for v in SND.values(): shutil.copy(f'sound_src/the_exiles_h1_{v}.wav', M + 'assets/audio/')
-dump('tables/sounds.yml', [{'number': k, 'name': 'the_exiles_h1_' + v} for k, v in sorted(SND.items())])
+# Music and small sounds: made for this mod by Tyrkys with ElevenLabs (art/audio, his README beside them); free to share.
+os.makedirs(M + 'assets/music', exist_ok=True); os.makedirs(M + 'assets/audio', exist_ok=True)
+MUSIC = (('knights', 'Pillar Pass'), ('cave', 'Foothill Cave'), ('fold', "The Shepherds' Fold"), ('hide', 'The Unsworn Hideout'), ('stable', "The Dragoons' Stable"), ('gateway', 'Gateway'), ('rosewood', 'The Rosewood'), ('whitereach', 'The White Reach'), ('redgorge', 'The Red Gorge'), ('cloister', 'The Sunken Cloister'), ('hoard', "The Dragons' Hoard"))
+for f, _ in MUSIC: shutil.copy('art/audio/music/the_exiles_%s.mp3' % f, M + 'assets/music/')
+dump('tables/music.yml', [{'number': 100101 + k, 'name': 'the_exiles_' + f, 'description': d} for k, (f, d) in enumerate(MUSIC)])
+SND = {43007: 'demon_cave', 43015: 'nomads', 43021: 'obelisk', 43008: 'faerie_ring', 43009: 'gazebo', 43011: 'graveyard', 43013: 'map', 43014: 'statue', 43016: 'stones', 43017: 'wagons', 43020: 'buoy', 43022: 'dwelling', 43023: 'mine', 43024: 'spring', 43027: 'shrine', 43028: 'treasure', 43044: 'victory', 43047: 'tavern', 43048: 'alarm_bell', 43049: 'war_chant', 43050: 'fuse', 43051: 'rising'}
+for v in SND.values(): shutil.copy(f'art/audio/sound_effects/the_exiles_fx_{v}.wav', M + 'assets/audio/')
+dump('tables/sounds.yml', [{'number': k, 'name': 'the_exiles_fx_' + v} for k, v in sorted(SND.items())])
 MUS = {'pillarpass.odm': 100101, 'foothillcave.blv': 100102, 'shepherds_fold.blv': 100103, 'unsworn_hideout.blv': 100104, 'dragoon_stable.blv': 100105}
 ms = L('tables/maps.yml')
 for r in ms:
@@ -607,8 +599,8 @@ my = my.replace("  items: {begin: 14101, end: 14139}\n",
 my = my.replace("  - {world: mm6, file: foothillcave.blv, kind: new}\n",
                 "  - {world: mm6, file: foothillcave.blv, kind: new}\n"
                 "  - {world: mm6, file: outd3.odm, kind: overlay, operations: maps/outd3.yml}\n")
-my = my.replace("  placed_monster_names: {begin: 2101, end: 2119}\n", "  placed_monster_names: {begin: 2101, end: 2119}\n  music: {begin: 100101, end: 100109}\n")
-my = my.replace("  - {table: placed_monster_names, append: tables/placed_monster_names.yml}\n", "  - {table: placed_monster_names, append: tables/placed_monster_names.yml}\n  - {table: music, append: tables/music.yml}\n  - {table: map_navigation, append: tables/map_navigation.yml}\n  - {table: house_exits, append: tables/house_exits.yml}\n  - {table: sounds, append: tables/sounds.yml}\n").replace("  music: {begin: 100101, end: 100109}\n", "  music: {begin: 100101, end: 100109}\n  sounds: {begin: 43001, end: 43060}\n")
+my = my.replace("  placed_monster_names: {begin: 2101, end: 2119}\n", "  placed_monster_names: {begin: 2101, end: 2119}\n  music: {begin: 100101, end: 100119}\n")
+my = my.replace("  - {table: placed_monster_names, append: tables/placed_monster_names.yml}\n", "  - {table: placed_monster_names, append: tables/placed_monster_names.yml}\n  - {table: music, append: tables/music.yml}\n  - {table: map_navigation, append: tables/map_navigation.yml}\n  - {table: house_exits, append: tables/house_exits.yml}\n  - {table: sounds, append: tables/sounds.yml}\n").replace("  music: {begin: 100101, end: 100119}\n", "  music: {begin: 100101, end: 100119}\n  sounds: {begin: 43001, end: 43060}\n")
 my += ("# The camp's talk: every quest topic is a stage list in scripts/camp.lua (an NPC has six topic places).\n"
        "scripts:\n  - scripts/camp.lua\n"
        "bindings:\n  - {kind: sky, file: rendering/sky.yml}\n  - {kind: maw_balance, file: rulesets/maw/balance.yml}\n"

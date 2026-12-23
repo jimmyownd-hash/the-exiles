@@ -55,4 +55,14 @@ for rm, away, want in (('hoard', [(-2140, -160, 430)], 13), ('nest', [], 4), ('m
     print(rm, 'dripstone', len(got))
 D.prop('oldribs', 'hoard', 'oldribs', [-2480, 690], 30); D.prop('cr1', 'hoard', 'crystals', [-2330, -650], 120); D.prop('cr2', 'hoard', 'crystals', [-2730, 180], 220); D.light('lcr', 'hoard', [-2560, -330], 900, (96, 80, 190)) if False else D.light('lcr', 'hoard', [-2560, -330], 900, (70, 60, 150))
 D.swap('bootheap', 'bootpile', facing=270); D.swap('dutypost', 'sign', facing=0)
+# ---- how they fight: a gang that has been stealing from a dragon for eleven years, one coin at a time
+OWN = lambda own, base: own if D.PROPS else base
+D.part('loose', 1, 'm3'); D.crew(1, 'throat', 3, [(482, 'loose', [1300, 0], [1180, 30], [860, 120]), (483, 'loose', [980, -20])])
+D.crew(2, 'boots', 5, [(621, 'loose', [620, 700], [900, 860]), (620, 'loose', [700, 520], [560, 640], [840, 460], [1000, 620], [760, 900])])
+D.ambush(5, [800, 640], 260, 'Some of the boots are lived in.', '有些靴子里是住了人家的。')
+D.part('soldier', 3, 'm0', 'm1', 'm2', 'm12'); D.crew(3, 'crawl', 2, [(634, 'loose', [60, 860], [-100, 912], [-300, 930], [-560, 780]), (635, 'soldier', [-470, 900]), (636, 'captain', [-640, 720])])
+D.part('loose', 4, 'm4', 'm5', 'm11'); D.crew(4, 'gullet', 6, [(43, 'captain', [420, 1640]), (43, 'shield', [700, 1560], [560, 1640])])
+D.part('soldier', 5, 'm6', 'm7', 'm9', 'm10'); D.part('shield', 5, 'm8'); D.crew(5, 'nest', 4, [(OWN(20572, 639), 'meg', [-460, 1560]), (406, 'soldier', [-60, 1640], [-180, 1900]), (407, 'shield', [-300, 1740]), (406, 'lookout', [40, 1660]), (202, 'archer', [-600, 1700], [-440, 1890])])
+D.plat('oddcoin', 'nest', [-620, 1840], [32, 32], 44, ('CsTr128', [128, 128])); D.ev('oddcoin', 'script', 'plat:oddcoin', title=T('One coin, by itself', '单独放着的一枚金币'), effects=[{'lua': 'if thread then thread(7) end'}])
+D.host_done()
 D.write()

@@ -62,7 +62,8 @@ exec(open(HERE + '/../ch2lib/yardlib.py', encoding='utf-8').read())
 lay('desk', [33.4, 49.6], 180, .26, **say('A desk', '书桌', 'Three letters to Lord Alamar, each begun with "All is well". None is finished.', '三封写给阿拉马领主的信，开头都是“一切顺利”。没有一封写完。')); lay('stool', [33.4, 50.1], 0, .1); lay('logstack', [27.0, 49.8], 0, .3); lay('plankpile', [25.6, 50.0], 0, .28); lay('bedroll', [32.8, 48.8], 0, .2)
 lay('bedroll', [68.8, 66.4], 30, .2); lay('', [70.6, 64.6], r=.12, deco_='bigbarel'); lay('stool', [79.8, 92.6], 0, .1); lay('bookpost', [77.8, 90.8], 0, .2, **say('Old weeks', '用过的星期', 'A heap of used calendars. Week of the Imp. Week of the Rat. Week of the Rat, again. Somebody has written: SORRY.', '一堆用过的历书。小恶魔周。老鼠周。又是老鼠周。旁边有人写了一句：对不起。'))
 print('lost', _lost)
-CLEAR = [(SX, SY, 4), (71.6, 66.6, 3), (WX, WY, 5.4), (37.5, 87.2, 7.4), (CX, CY, 2.8), (92, 93, 2.6), (92.4, 32.8, 2.6), (106, 58, 2), (60.6, 26, 2), (97, 71.6, 1.4)]
+exec(open(HERE + '/../ch2lib/hostlib.py', encoding='utf-8').read()); exec(open(HERE + '/host.py', encoding='utf-8').read())
+CLEAR = [(SX, SY, 4), (71.6, 66.6, 3), (WX, WY, 5.4), (37.5, 87.2, 7.4), (CX, CY, 2.8), (92, 93, 2.6), (92.4, 32.8, 2.6), (106, 58, 2), (60.6, 26, 2), (97, 71.6, 1.4)] + HOST_CLEAR
 exec(open(HERE + '/../ch2lib/plantlib.py', encoding='utf-8').read())
 SNOW = {'rock12': 1} if _FIRST else {'the_exiles_snowpine': 5, 'the_exiles_snowfir': 3, 'the_exiles_snowsap': 3}; DARK = {'rock12': 1} if _FIRST else {'the_exiles_darkpine': 5, 'the_exiles_snowsap': 1, '6tree28': 1}
 FRAME = _P([(19, 19), (109, 19), (109, 109), (19, 109)]); VAL = _P([(86.5, 28), (108, 28), (108, 104), (90, 104), (87.5, 80), (86.5, 62)]); LAKE_ = _P([(land.LAKEC[0] + (land.shore(a) + 1.2) * math.cos(math.radians(a)), land.LAKEC[1] + (land.shore(a) + 1.2) / 1.12 * math.sin(math.radians(a))) for a in range(0, 360, 6)]); ICE_ = _L([(66, 14), (64, 22), (60, 30), (58, 40), (56, 47)]).buffer(8)

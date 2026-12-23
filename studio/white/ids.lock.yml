@@ -37,7 +37,10 @@ events:
   evt:thing:w_blacktower_1: 20
   evt:thing:w_bookpost_1: 30
   evt:thing:w_bookpost_2: 43
+  evt:thing:w_bookpost_3: 50
   evt:thing:w_desk_1: 42
+  evt:thing:w_dutypost_1: 48
+  evt:thing:w_dutypost_2: 49
   evt:thing:w_icehulk_1: 10
   evt:thing:w_iceknight_1: 7
   evt:thing:w_iceknight_2: 11

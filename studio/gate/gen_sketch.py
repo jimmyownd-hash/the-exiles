@@ -84,8 +84,8 @@ RBL = {'wall': 'rblst', 'window': 'rblst', 'door': 'rokdr', 'post_left': 'rblle'
 STC = {'wall': 'stcplan', 'window': 'stc2wdw', 'door': 'stc2dr', 'post_left': 'stcplan', 'post_right': 'stcplan', 'roof': 'straw', 'trim': 'bmplnk', 'base': 'rblst', 'gable': 'stcplan'}
 from shapely.geometry import Polygon as _Pw; from shapely.ops import unary_union as _Uw
 _wat0 = _Uw([_Pw(p).buffer(.4) for p in land.PONDS.values()])
-BOSS = {} if os.environ.get('NO_HOUSES') else dict(karel=20530, vet=20533, bow=20536, sump=20542)   # our own kinds, once the tables are staged
-for part in ('town.py', 'camps.py', 'marsh.py', 'yards.py', 'night.py', 'plants.py'): exec(open(os.path.join(HERE, part), encoding='utf-8').read())
+BOSS = {} if os.environ.get('NO_HOUSES') else dict(foreman=20545, karel=20530, vet=20533, bow=20536, sump=20542)   # our own kinds, once the tables are staged
+for _pt in ('town.py', 'camps.py', 'marsh.py', 'yards.py', 'night.py', '../ch2lib/hostlib.py', 'host.py', 'plants.py'): exec(open(os.path.join(HERE, _pt), encoding='utf-8').read())
 out = sys.argv[1] if len(sys.argv) > 1 else 'sketch.yml'
 yaml.safe_dump(S, open(out, 'w', encoding='utf-8'), sort_keys=False, default_flow_style=None, width=1000, allow_unicode=True)
 json.dump(ZH, open(HERE + '/zh.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)

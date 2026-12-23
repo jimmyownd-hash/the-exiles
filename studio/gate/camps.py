@@ -25,7 +25,7 @@ sign('sign_ne', [79.2, 43.6], [('Gateway', '门户镇', 's'), ('The Rosewood', '
 sign('sign_nw', [42.6, 44.0], [('Gateway', '门户镇', 's'), ('The White Reach', '雪原', 'n'), ('The lake road', '环湖路', 'e')])
 sign('sign_sw', [44.0, 78.4], [('Gateway', '门户镇', 'n'), ('The Red Gorge', '赤峡', 'w'), ('The lake road', '环湖路', 'e')])
 # ---- the knight's side: fields in steps, an orchard, a mill that turns when it feels like it
-w('windmill', [90.6, 96.2], 40, **call('A windmill', '风车', 'if gate_look then gate_look(8) end'))
+w('windmill', [102.6, 95.6], 200, **call('A windmill', '风车', 'if gate_look then gate_look(8) end'))
 FARM = ((95.2, 84.4), (92.4, 83.0), (98.6, 97.2), (87.4, 93.6))
 for k, (x, y) in enumerate(FARM):
     for i in range(3):
@@ -33,5 +33,5 @@ for k, (x, y) in enumerate(FARM):
             p = [x + (i - 1) * .52, y + (j - .5) * .6]
             if max(hz(p[0] + a * .2, p[1] + b * .2) for a in (-1, 1) for b in (-1, 1)) - min(hz(p[0] + a * .2, p[1] + b * .2) for a in (-1, 1) for b in (-1, 1)) < 60: w(('wheatbed', 'cabbagebed')[k % 2], p, 90)
 w('scarecrow', [94.4, 85.4], 200, **say('A scarecrow', '稻草人', "He wears the hat of the second lord. The crows are said to have voted for him.", '戴着第二位领主的帽子。据说乌鸦还投过他的票。'))
-model('farm', '2 Poor houseN', [100.6, 98.4], 'W', title=T('A farm', '农舍'), effects=[{'text': T("The farmer has painted out three names over the door and left the brush in the pot.", '农夫把门上的三个名字都刷掉了，刷子还泡在漆桶里。')}])
-actor('farmer', 607, [98.0, 98.4], group=201, hostile=False); actor('farmer_2', 596, [91.8, 84.6], group=201, hostile=False)
+model('farm', '2 Poor houseN', [97.5, 95.2], 'S', title=T('A farm', '农舍'), effects=[{'text': T("The farmer has painted out three names over the door and left the brush in the pot.", '农夫把门上的三个名字都刷掉了，刷子还泡在漆桶里。')}])
+actor('farmer', 607, [97.0, 96.6], group=201, hostile=False); actor('farmer_2', 596, [91.8, 84.6], group=201, hostile=False)

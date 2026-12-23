@@ -105,6 +105,168 @@ monsters:
   at: [120, 810]
   hostile: true
   group: 2
+- id: mon:c1_1
+  room: room:throat
+  monster: 482
+  at: [1300, 0]
+  hostile: true
+  group: 3
+- id: mon:c1_2
+  room: room:throat
+  monster: 482
+  at: [1180, 30]
+  hostile: true
+  group: 3
+- id: mon:c1_3
+  room: room:throat
+  monster: 482
+  at: [860, 120]
+  hostile: true
+  group: 3
+- id: mon:c1_4
+  room: room:throat
+  monster: 483
+  at: [980, -20]
+  hostile: true
+  group: 3
+- id: mon:c2_5
+  room: room:boots
+  monster: 621
+  at: [620, 700]
+  hostile: true
+  group: 5
+- id: mon:c2_6
+  room: room:boots
+  monster: 621
+  at: [900, 860]
+  hostile: true
+  group: 5
+- id: mon:c2_7
+  room: room:boots
+  monster: 620
+  at: [700, 520]
+  hostile: true
+  group: 5
+- id: mon:c2_8
+  room: room:boots
+  monster: 620
+  at: [560, 640]
+  hostile: true
+  group: 5
+- id: mon:c2_9
+  room: room:boots
+  monster: 620
+  at: [840, 460]
+  hostile: true
+  group: 5
+- id: mon:c2_10
+  room: room:boots
+  monster: 620
+  at: [1000, 620]
+  hostile: true
+  group: 5
+- id: mon:c2_11
+  room: room:boots
+  monster: 620
+  at: [760, 900]
+  hostile: true
+  group: 5
+- id: mon:c3_16
+  room: room:crawl
+  monster: 634
+  at: [60, 860]
+  hostile: true
+  group: 2
+- id: mon:c3_17
+  room: room:crawl
+  monster: 634
+  at: [-100, 912]
+  hostile: true
+  group: 2
+- id: mon:c3_18
+  room: room:crawl
+  monster: 634
+  at: [-300, 930]
+  hostile: true
+  group: 2
+- id: mon:c3_19
+  room: room:crawl
+  monster: 634
+  at: [-560, 780]
+  hostile: true
+  group: 2
+- id: mon:c3_20
+  room: room:crawl
+  monster: 635
+  at: [-470, 900]
+  hostile: true
+  group: 2
+- id: mon:c3_21
+  room: room:crawl
+  monster: 636
+  at: [-640, 720]
+  hostile: true
+  group: 2
+- id: mon:c4_25
+  room: room:gullet
+  monster: 43
+  at: [420, 1640]
+  hostile: true
+  group: 6
+- id: mon:c4_26
+  room: room:gullet
+  monster: 43
+  at: [700, 1560]
+  hostile: true
+  group: 6
+- id: mon:c4_27
+  room: room:gullet
+  monster: 43
+  at: [560, 1640]
+  hostile: true
+  group: 6
+- id: mon:c5_33
+  room: room:nest
+  monster: 20572
+  at: [-460, 1560]
+  hostile: true
+  group: 4
+- id: mon:c5_34
+  room: room:nest
+  monster: 406
+  at: [-60, 1640]
+  hostile: true
+  group: 4
+- id: mon:c5_35
+  room: room:nest
+  monster: 406
+  at: [-180, 1900]
+  hostile: true
+  group: 4
+- id: mon:c5_36
+  room: room:nest
+  monster: 407
+  at: [-300, 1740]
+  hostile: true
+  group: 4
+- id: mon:c5_37
+  room: room:nest
+  monster: 406
+  at: [40, 1660]
+  hostile: true
+  group: 4
+- id: mon:c5_38
+  room: room:nest
+  monster: 202
+  at: [-600, 1700]
+  hostile: true
+  group: 4
+- id: mon:c5_39
+  room: room:nest
+  monster: 202
+  at: [-440, 1890]
+  hostile: true
+  group: 4
 decorations:
 - id: deco:coin0
   room: room:hoard

@@ -35,6 +35,7 @@ events:
   evt:thing:pyr_s8: 24
   evt:thing:pyr_s9: 25
   evt:thing:pyr_table: 36
+  evt:thing:raid_chest: 61
   evt:thing:shelf_chest: 47
   evt:thing:sign_n: 1
   evt:thing:sign_n.arm1: 51
@@ -46,7 +47,9 @@ events:
   evt:thing:trestle: 10
   evt:thing:w_beastskull_1: 2
   evt:thing:w_counter_1: 50
+  evt:thing:w_desk_1: 62
   evt:thing:w_dicetable_1: 49
+  evt:thing:w_dutypost_1: 60
   evt:thing:w_loot_1: 37
   evt:thing:w_ogrehall_1: 5
   evt:thing:w_palis_46: 4
@@ -63,5 +66,6 @@ containers:
   chest:thing:bone_chest: 1
   chest:thing:gorge_chest: 3
   chest:thing:nest_chest: 0
+  chest:thing:raid_chest: 5
   chest:thing:shelf_chest: 4
   chest:thing:thief_chest: 2

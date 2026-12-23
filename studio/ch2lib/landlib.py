@@ -29,6 +29,9 @@ def path(H, line, hs, w, side):   # a way of its own height: hs along the points
     d, t = seg(line); s = [0]
     for a, b in zip(line, line[1:]): s.append(s[-1] + math.dist(a, b))
     H[:] = mix(H, np.interp(t, np.array(s) / s[-1], hs).astype(np.float32), 1 - ss(w, w + side, d))
+def level(H, spots):   # a level place for whatever stands there: (x, y, radius), at the height the land has
+    for x, y, r in spots:
+        d = np.hypot(xx - x, yy - y); h = float(np.round(H[d < r + .3].mean() / 32) * 32); H[:] = mix(H, np.full_like(H, h), 1 - ss(r, r + 1.6, d))
 def spot(H, x, y, r, h, side=2.5, rough=0, seed=1):   # a level place
     d = np.hypot(xx - x, yy - y) + rough * noise(6, seed); H[:] = mix(H, h, 1 - ss(r, r + side, d))
 def terrace(v, step, sharp=.6, wobble=0, seed=9):   # hills cut into steps

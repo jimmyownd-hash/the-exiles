@@ -165,6 +165,7 @@ events:
   evt:thing:w_pithead_4: 111
   evt:thing:w_plankpile_1: 147
   evt:thing:w_reedhut_1: 90
+  evt:thing:w_reedhut_2: 180
   evt:thing:w_ribcage_1: 167
   evt:thing:w_scarecrow_1: 170
   evt:thing:w_snowman_1: 164

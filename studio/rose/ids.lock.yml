@@ -14,6 +14,7 @@ events:
   evt:thing:heights_chest: 46
   evt:thing:isle_bench: 31
   evt:thing:isle_chest: 32
+  evt:thing:poach_chest: 55
   evt:thing:ring_0: 18
   evt:thing:ring_1: 19
   evt:thing:ring_10: 28
@@ -37,6 +38,8 @@ events:
   evt:thing:stone_6: 45
   evt:thing:w_chimes_1: 48
   evt:thing:w_counter_1: 50
+  evt:thing:w_desk_1: 59
+  evt:thing:w_dutypost_1: 54
   evt:thing:w_giantcap_1: 9
   evt:thing:w_greattree_1: 10
   evt:thing:w_loom_1: 47
@@ -47,6 +50,9 @@ events:
   evt:thing:w_mushhouse_5: 15
   evt:thing:w_mushhouse_6: 16
   evt:thing:w_mushhouse_7: 17
+  evt:thing:w_pithead_1: 57
+  evt:thing:w_ribcage_1: 56
+  evt:thing:w_ribcage_2: 58
   evt:thing:w_sawmill_1: 36
   evt:thing:w_stump_1: 37
   evt:thing:w_washline_1: 49
@@ -58,3 +64,4 @@ containers:
   chest:thing:gully_chest: 2
   chest:thing:heights_chest: 3
   chest:thing:isle_chest: 0
+  chest:thing:poach_chest: 4
