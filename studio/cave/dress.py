@@ -37,7 +37,7 @@ if PROPS:
     for w, a in ((2, .5), (5, .5)): p('hall', 'webwall', wall=w, along=a, height=80)
     p('hall', 'cocoon', [3900, -300], 40); p('hall', 'webveil', [4150, 150], 85)
     p('store', 'grainheap', [4080, 1900], 0); p('store', 'grainheap', [3500, 1950], 120); p('store', 'hanglamp', [3820, 1840], 0); o['decorations'][-1].update(height=150, hangs=True)
-for i, (rm, x, y, k) in enumerate([('mouth', 330, -380, 1), ('hall', 3150, 760, 2), ('hall', 4300, -420, 1), ('hall', 3400, -200, 3), ('roost', 260, -1650, 1), ('roost', 1150, -1850, 2), ('roost', 1250, -1250, 3), ('gallery', 2560, -1860, 1), ('gallery', 3560, -1560, 3)]):
+for i, (rm, x, y, k) in enumerate([('mouth', 330, -380, 1), ('hall', 3150, 760, 2), ('hall', 4370, 540, 1), ('hall', 3630, -150, 3), ('roost', 260, -1650, 1), ('roost', 1150, -1850, 2), ('roost', 1330, -1190, 3), ('gallery', 2560, -1860, 1), ('gallery', 3560, -1560, 3)]):
     o['decorations'].append({'id': 'deco:st%d' % i, 'room': 'room:' + rm, 'decoration': 'stlmite%d' % k, 'at': [x, y]})
 if PROPS:
     for rm, a in (('mouth', 1), ('mouth', 4), ('roost', 2), ('gallery', 3)): p(rm, 'webwall', wall=a, along=.5, height=110)

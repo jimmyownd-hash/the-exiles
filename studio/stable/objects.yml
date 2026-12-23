@@ -327,7 +327,7 @@ decorations:
 - id: deco:hay_a
   room: room:tilt
   decoration: haybale2
-  at: [-3008, 1884]
+  at: [-2972, 1884]
 - id: deco:arm_barrel
   room: room:armory
   decoration: bigbarel
@@ -373,11 +373,12 @@ decorations:
 - id: deco:k_bucket
   room: room:st_s4
   decoration: Bucket
-  at: [-4392, -290]
+  at: [-4112, -292]
+  floor_height: -20
 - id: deco:k_bucket2
-  room: room:st_n1
+  room: room:tack
   decoration: Bucket
-  at: [-2300, 280]
+  at: [-1790, 1146]
 - id: deco:rack
   room: room:tack
   decoration: the_exiles_saddlerack
@@ -690,7 +691,7 @@ decorations:
 - id: deco:stal2
   room: room:lair
   decoration: stlmite3
-  at: [-6200, 2350]
+  at: [-6470, 2270]
 - id: deco:crg0
   room: room:crown
   decoration: the_exiles_glowcaps

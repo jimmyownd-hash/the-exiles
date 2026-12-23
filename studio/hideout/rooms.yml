@@ -93,8 +93,8 @@ themes:
       size: [128, 64]
   - height: 72
     surface:
-      texture: ch3tprev
-      size: [64, 8]
+      texture: bemh16c
+      size: [256, 12]
   reveal:
     texture: bmplnk
     size: [256, 256]
@@ -152,8 +152,8 @@ themes:
       size: [128, 64]
   - height: 72
     surface:
-      texture: ch3tprev
-      size: [64, 8]
+      texture: bemh16c
+      size: [256, 12]
   reveal:
     texture: bmplnk
     size: [256, 256]
@@ -205,7 +205,7 @@ themes:
       size: [256, 256]
 - id: theme:look13
   wall:
-    texture: ch3tpbv
+    texture: cedvwal1
     size: [128, 128]
   floor:
     texture: ctflor2
@@ -220,10 +220,10 @@ themes:
       size: [128, 64]
   - height: 128
     surface:
-      texture: ch3topb
-      size: [64, 64]
+      texture: bd1rail
+      size: [128, 64]
   reveal:
-    texture: ch3tpbv
+    texture: cedvwal1
     size: [128, 128]
 defaults: {theme: 'theme:brick', ambient: 12}
 rooms:
@@ -340,7 +340,7 @@ rooms:
   - path:
     - [-549, 1200]
     - [229, 1200]
-    width: 24
+    width: 28
     depth: 24
     bottom: 168
     surface:
@@ -349,7 +349,7 @@ rooms:
   - path:
     - [-591, 1408]
     - [271, 1408]
-    width: 24
+    width: 28
     depth: 24
     bottom: 168
     surface:
@@ -358,7 +358,7 @@ rooms:
   - path:
     - [-549, 1616]
     - [229, 1616]
-    width: 24
+    width: 28
     depth: 24
     bottom: 168
     surface:

@@ -468,11 +468,11 @@ decorations:
 - id: deco:pail_a
   room: room:bath
   decoration: Bucket
-  at: [-1530, 1352]
+  at: [-1530, 1716]
 - id: deco:pail_b
   room: room:bath
   decoration: Bucket
-  at: [-1530, 1406]
+  at: [-1530, 1772]
 - id: deco:loom
   room: room:loom
   decoration: the_exiles_loom

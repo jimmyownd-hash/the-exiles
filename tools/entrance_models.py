@@ -126,22 +126,22 @@ def fold():
     for side in (-1, 1):
         for i in range(3):
             h0, h1 = z + i * 48, z + i * 48 + (46 if i < 2 else 48)
-            box('arch', BLOCK, *sorted((cx + side * W, cx + side * (W + 40 + (i % 2) * 6))), d0 + 1 + i, d1 - 2 + (i % 2) * 5, h0, h1, fit=True)
+            box('arch', BLOCK, *sorted((cx + side * W, cx + side * (W + 40 + (i % 2) * 6))), d0 - 6, d1 - 2 + (i % 2) * 5, h0 - (0 if i else 4), h1, fit=True)
     ang = np.linspace(0, math.pi, 8)
     for i, (a, b) in enumerate(zip(ang, ang[1:])):
         a += .012; b -= .012; q = lambda t, r: (cx + r * math.cos(t), spring + r * math.sin(t))
         ring = [q(a, R - 2), q(b, R - 2), q(b, R + 42), q(a, R + 42)]; dd = d1 + (8 if i == 3 else (i % 2) * 4)
-        hexa('arch', BLOCK, [(px, d0, pz) for px, pz in ring] + [(px, dd, pz) for px, pz in ring], fit=True)
-    box('step', BLOCK, cx - 138, cx + 138, back + 2, back + 74, z, z + 9, fit=True)
+        hexa('arch', BLOCK, [(px, d0 - 6, pz) for px, pz in ring] + [(px, dd, pz) for px, pz in ring], fit=True)
+    box('step', BLOCK, cx - 138, cx + 138, back - 10, back + 74, z, z + 9, fit=True)
     box('step', BLOCK, cx - 108, cx + 108, back + 74, back + 116, z, z + 5, fit=True)
     box('glow', WHITE, cx - 100, cx + 100, y + 2, y + 5, z + 9, z + 13)
-    beam('bellarm', IRON, (cx, back + 2, spring + R + 98), (cx, back + 112, spring + R + 98), 4)
+    beam('bellarm', IRON, (cx, back + 2, spring + R + 100), (cx, back + 118, spring + R + 100), 6)
     beam('bellarm', IRON, (cx, back + 2, spring + R + 62), (cx, back + 92, spring + R + 102), 3)
     bell('bell', cx, back + 108, spring + R + 34, 1.7)
     # one child's mitten, left on the step
-    hexa('mitten', RED, [(cx - 66, back + 42, z + 9), (cx - 42, back + 46, z + 9), (cx - 46, back + 66, z + 9), (cx - 66, back + 64, z + 9),
+    hexa('mitten', RED, [(cx - 66, back + 42, z + 7), (cx - 42, back + 46, z + 7), (cx - 46, back + 66, z + 7), (cx - 66, back + 64, z + 7),
                          (cx - 65, back + 44, z + 17), (cx - 44, back + 48, z + 17), (cx - 48, back + 62, z + 15), (cx - 65, back + 60, z + 15)])
-    box('mitten', RED, cx - 46, cx - 32, back + 50, back + 60, z + 9, z + 15); box('mitten', WHITE, cx - 72, cx - 64, back + 42, back + 65, z + 9, z + 18)
+    box('mitten', RED, cx - 46, cx - 32, back + 50, back + 60, z + 5, z + 15); box('mitten', WHITE, cx - 72, cx - 64, back + 42, back + 65, z + 3, z + 18)
     # a turf house: three gables in a row, earth walls between them, the grass coming down to the ground at both ends
     yF, yB = back, back - 1000; z0 = z - 40
     def gable(mesh, gx, hw, eave, apex, wall, proj, trim, yb):
@@ -162,11 +162,11 @@ def fold():
         # a small deep window: starlight in the one, a lamp in the other
         wx, wy = cx + s_ * 372, yF - 30
         panel('panes', WHITE if s_ < 0 else BRASS, (wx, wy + 2, z + 104), (-30, 0, 0), (0, 0, 34), out)
-        for dx in (-36, 36): box('window', WOOD, wx + dx - 5, wx + dx + 5, wy, wy + 14, z + 64, z + 144)
-        for dz in (64, 138): box('window', WOOD, wx - 46, wx + 46, wy, wy + 17, z + dz, z + dz + 8)
-        box('window', WOOD, wx - 3, wx + 3, wy + 3, wy + 9, z + 72, z + 138); box('window', WOOD, wx - 31, wx + 31, wy + 4, wy + 8, z + 102, z + 107)
+        for dx in (-36, 36): box('window', WOOD, wx + dx - 5, wx + dx + 5, wy - 6, wy + 14, z + 68, z + 142)
+        for dz in (64, 138): box('window', WOOD, wx - 46, wx + 46, wy - 10, wy + 17, z + dz, z + dz + 8)
+        box('window', WOOD, wx - 3, wx + 3, wy - 3, wy + 10, z + 69, z + 141); box('window', WOOD, wx - 34, wx + 34, wy - 13, wy + 7, z + 102, z + 107)
     # the loft hatch over the door with its hoist, and the smoke hole
-    box('window', WOOD, cx - 34, cx + 34, yF + 1, yF + 9, z + 366, z + 420)
+    box('window', WOOD, cx - 34, cx + 34, yF - 6, yF + 9, z + 366, z + 420)
     drum('smokehole', 'RblBW', cx + 372, yF - 420, z + 262, [(0, 46), (74, 38)], cap='the__iron')
     # the bell rack: eleven, and one smaller and lower
     rx, ry = cx - 420, back + 190; gz = z
@@ -186,9 +186,9 @@ def stable():
     cx, wall, z = 13312, -16723, 800; out = (0, 1, 0); left = (-1, 0, 0)   # looker's right is west
     panel('door', 'the__sopen', (cx, wall + 4, z + 128), (-60, 0, 0), (0, 0, 128), out)
     panel('door', 'the__sleaf', (cx + 128, wall + 12, z + 128), (-60, 0, 0), (0, 0, 128), out)
-    for x in (cx - 72, cx + 60): box('frame', WOOD, x, x + 12, wall + 2, wall + 26, z + 8, z + 268)
-    box('frame', WOOD, cx - 82, cx + 82, wall + 3, wall + 30, z + 260, z + 280)
-    box('step', BLOCK, cx - 84, cx + 84, wall + 1, wall + 64, z, z + 8, fit=True)
+    for x in (cx - 72, cx + 60): box('frame', WOOD, x, x + 12, wall - 3, wall + 26, z + 4, z + 268)
+    box('frame', WOOD, cx - 82, cx + 82, wall - 8, wall + 30, z + 260, z + 280)
+    box('step', BLOCK, cx - 84, cx + 84, wall - 6, wall + 64, z, z + 8, fit=True)
     # a porch: a gable run out from the roof on two posts, with the hayloft hatch and its hoist
     yF, yT = wall + 196, wall + 172; e, a_, hw = z + 284, z + 474, 212
     k = (a_ - e) / hw
@@ -204,7 +204,7 @@ def stable():
         box('porchb', WOOD, px - 9, px + 9, wall + 27, yF - 36, e - 26, e - 6)
     box('porchb', WOOD, cx - hw - 20, cx + hw + 20, yF - 32, yF - 10, e - 12, e + 12)
     face('porch', 'the__redbd', [(cx - hw, yF - 14, e + 6), (cx + hw, yF - 14, e + 6), (cx, yF - 14, a_)], out, None, 128)
-    box('porchb', WOOD, cx - 40, cx + 40, yF - 13, yF - 5, e + 30, e + 110)
+    box('porchb', WOOD, cx - 40, cx + 40, yF - 20, yF - 5, e + 30, e + 110)
     beam('porchb', WOOD, (cx, yF - 20, a_ - 48), (cx, yF + 76, a_ - 48), 7)
     beam('hoist', CANVAS, (cx, yF + 66, a_ - 54), (cx, yF + 66, e + 92), 1.8)
     drum('hoist', 'the__sack', cx, yF + 66, e + 24, [(0, 20), (12, 27), (46, 25), (64, 9), (72, 13)], n=8, tile=96)
@@ -213,13 +213,13 @@ def stable():
     for n, (p, q) in enumerate(zip(a, a[1:])): beam('shoe', 'the__silv', (cx - 15 * math.cos(p), wall + 36, z + 294 + 15 * math.sin(p)), (cx - 15 * math.cos(q), wall + 36, z + 294 + 15 * math.sin(q)), 4 - n * .2)
     # the rail of halters (looker's left)
     ry = wall + 190
-    for x in (cx + 250, cx + 490): beam('rail', WOOD, (x, ry, z - 24), (x, ry, z + 112), 8)
+    for x in (cx + 250, cx + 490): beam('rail', WOOD, (x, ry, z - 24), (x, ry, z + 115), 9)
     beam('rail', WOOD, (cx + 236, ry, z + 104), (cx + 504, ry, z + 104), 7)
     for i in range(7):
         x = cx + 272 + i * 33; drop = 62 + (i * 37) % 17
         loop = [(x - 9, z + 110), (x + 9, z + 110), (x + 13, z + 104 - drop * .55), (x + 5, z + 104 - drop), (x - 6, z + 104 - drop), (x - 13, z + 104 - drop * .55)]
         for p, q in zip(loop, loop[1:] + loop[:1]): beam('halters', CANVAS, (p[0], ry + 9, p[1]), (q[0], ry + 9, q[1]), 2.2)
-        box('tags', BRASS, x - 6, x + 6, ry + 8, ry + 13, z + 90 - drop, z + 104 - drop, fit=True)
+        box('tags', BRASS, x - 6, x + 6, ry + 10, ry + 14, z + 90 - drop, z + 104 - drop, fit=True)
     # one saddle on its stand, kept oiled (looker's right)
     sx, sy = cx - 312, wall + 170
     for dx in (-44, 44):
@@ -234,13 +234,13 @@ def stable():
         hexa('saddle', L, [(sx - 28, sy + d * 38, z + 38), (sx + 24, sy + d * 38, z + 34), (sx + 24, sy + d * 42, z + 34), (sx - 28, sy + d * 42, z + 38),
                            (sx - 34, sy + d * 20, z + 80), (sx + 32, sy + d * 20, z + 82), (sx + 32, sy + d * 24, z + 82), (sx - 34, sy + d * 24, z + 80)], tile=64)
     for dy in (-34, 34):
-        beam('stirrup', IRON, (sx, sy + dy * 1.35, z + 54), (sx, sy + dy * 1.35, z + 30), 2.5)
-        for p, q in (((-9, 30), (9, 30)), ((-9, 30), (-9, 12)), ((9, 30), (9, 12)), ((-11, 12), (11, 12))): beam('stirrup', IRON, (sx + p[0], sy + dy * 1.35, z + p[1]), (sx + q[0], sy + dy * 1.35, z + q[1]), 2.5)
+        beam('stirrup', IRON, (sx, sy + dy * 1.35, z + 54), (sx, sy + dy * 1.35, z + 30), 2)
+        for p, q, w in (((-13, 30), (13, 30), 4), ((-9, 30), (-9, 12), 2), ((9, 30), (9, 12), 2), ((-13, 12), (13, 12), 4)): beam('stirrup', IRON, (sx + p[0], sy + dy * 1.35, z + p[1]), (sx + q[0], sy + dy * 1.35, z + q[1]), w)
     # a water bucket and a sheaf of hay by the jamb
     drum('bucket', WOOD, cx - 128, wall + 120, z, [(0, 22), (40, 28)], cap='orwtr64')
     for x0, x1, y0, h0, h1 in ((cx - 452, cx - 352, wall + 40, -6, 52), (cx - 440, cx - 362, wall + 48, 52, 100)):
         box('hay', 'strroof1', x0, x1, y0, y0 + 64, z + h0, z + h1, tile=128)
-        for bx in (x0 + 20, x1 - 24): box('twine', CANVAS, bx, bx + 4, y0 - 3, y0 + 67, z + h0 + 1, z + h1 + 3)
+        for bx in (x0 + 20, x1 - 24): box('twine', CANVAS, bx, bx + 4, y0 - 3, y0 + 67, z + h0 + 4, z + h1 + 3)
     write('ent_stable')
 
 def hide():
@@ -255,7 +255,7 @@ def hide():
         i0, i1, o0, o1 = inner[q], inner[q + 1], outer[q], outer[q + 1]
         ring = [i0, i1, o1, o0]
         hexa('frame', T_, [(px, F0 + 40, pz) for px, pz in ring] + [(px, F1, pz) for px, pz in ring], tile=128)
-    box('frame', T_, cx - 104, cx + 104, F1 - 50, F0, z - 40, z + 6, tile=128)
+    box('frame', T_, cx - 104, cx + 104, F1 - 50, F0 + 6, z - 46, z + 6, tile=128)
     for n_, (dx, dy, dz, rx, ry, rz, yw) in enumerate((
             (-196, 74, 40, 128, 120, 170, .3), (204, 78, 30, 132, 118, 158, -.4), (-318, 150, -10, 120, 130, 128, .9), (330, 150, -40, 110, 130, 130, .2),
             (-88, 120, 322, 150, 118, 104, .1), (102, 128, 306, 142, 122, 96, -.2), (6, 236, 372, 190, 150, 130, .6), (-232, 230, 222, 140, 150, 120, -.3), (238, 236, 206, 140, 150, 120, .5),
@@ -272,13 +272,13 @@ def hide():
         g = ground(x, yy) - 8
         drum('barrels', WOOD, x, yy, g, [(0, 26 * s), (30 * s, 34 * s), (62 * s, 34 * s), (92 * s, 26 * s)])
         for h, r in ((14, 31), (76, 31)): drum('hoops', IRON, x, yy, g + h * s, [(0, r * s + 1.5), (7 * s, r * s + 1.5)], cap=WOOD)
-    crate('boxes', WOOD, cx - 206, back - 104, 66, turn=.2); crate('boxes', WOOD, cx - 252, back - 160, 70, turn=-.25); crate('boxes', WOOD, cx - 216, back - 110, 52, lift=66, turn=-.1)
+    crate('boxes', WOOD, cx - 206, back - 104, 66, turn=.2); crate('boxes', WOOD, cx - 262, back - 182, 70, turn=-.25); crate('boxes', WOOD, cx - 216, back - 110, 52, lift=66, turn=-.1)
     barrel(cx - 176, back - 184); barrel(cx + 176, back - 176); crate('boxes', WOOD, cx + 252, back - 168, 54, turn=.35)
     crate('clean', 'the__hbox', cx - 100, back - 236, 68, turn=.12)
     px, py = cx - 140, back - 116; g = ground(px, py)
     beam('post', WOOD, (px, py, g - 20), (px, py, g + 128), 6)
     panel('sign', 'the__heye', (px, py - 13, g + 118), (52, 0, 4), (0, 0, 26), out)
-    box('sign', WOOD, px - 54, px + 54, py - 7, py - 2, g + 90, g + 146)
+    box('sign', WOOD, px - 54, px + 54, py - 10, py - 2, g + 90, g + 146)
     sx, sy = cx + 74, back - 260; g = ground(sx, sy) + 3
     face('spoon', 'the__silv', [(sx + 14 * math.cos(a), sy + 9 * math.sin(a), g) for a in np.linspace(0, 2 * math.pi, 9)[:-1]], (0, 0, 1))
     beam('spoon', 'the__silv', (sx + 13, sy, g), (sx + 52, sy + 8, ground(sx + 52, sy + 8) + 3), 2.6)

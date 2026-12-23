@@ -412,7 +412,7 @@ decorations:
 - id: deco:bar_keg
   room: room:dice
   decoration: bigbarel
-  at: [-1440, 1664]
+  at: [-880, 1140]
 - id: deco:bar_keg2
   room: room:dice
   decoration: smlbarel

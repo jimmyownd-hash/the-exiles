@@ -134,7 +134,7 @@ D.ev('arm', 'door', 'door:arm', title=T('A gate with a horse on it', '刻着马�
 D.plat('quintain', 'tilt', [-2144, 1664], [48, 48], 144, ('CedVWal1', [128, 128]))
 D.read('quintain', 'plat:quintain', T('The quintain', '枪靶'), T('A straw knight on a swinging arm. Someone has sewn a moustache on him. Riders of the Ironfist Dragoons practise here every morning, on foot, holding their own reins.',
                                                              '一个装在转臂上的草扎骑士，不知谁给他缝了一撇胡子。龙骑士团的骑手每天早上都在这儿操练，徒步，自己牵着自己的缰绳。'))
-D.deco('hay_a', 'tilt', 'haybale2', [-3008, 1884])
+D.deco('hay_a', 'tilt', 'haybale2', [-2972, 1884])
 D.chest('armory', 'armory', [-3632, 1664], 4, 4, gold=400, items=[14142])
 D.deco('arm_barrel', 'armory', 'bigbarel', [-3664, 1840]); D.deco('arm_keg', 'armory', 'smlbarel', [-3560, 1840])
 # ---- below: bats, the wyrm and what it kept
@@ -190,9 +190,9 @@ D.plat('k_ladle', 'st_s2', [-3176, -280], [48, 32], 44, ('CedHWal1', [128, 128])
 D.read('k_ladle', 'plat:k_ladle', T('A soup ladle on a cushion', '垫子上的一把汤勺'), T('Kept polished. The label says: Presented by the cook, who was the second rider, and who would like it known that he was not screaming.', '擦得锃亮。标签上写着：厨子敬赠。他就是当年骑在后面的那位，并请各位知悉，当时他没有尖叫。'))
 D.plat('k_gold', 'st_s3', [-3784, -280], [40, 32], 36, ('CedHWal1', [128, 128]))
 D.read('k_gold', 'plat:k_gold', T('A lump of gold in the straw', '草堆里的一块金子'), T('You pick it up. It is heavy, bright, and pyrite. You put it back where you found it, for the next one.', '你们捡了起来。沉甸甸，亮闪闪，是黄铁矿。你们把它放回原处，留给下一位。'))
-D.deco('k_bucket', 'st_s4', 'Bucket', [-4392, -290])
-D.deco('k_bucket2', 'st_n1', 'Bucket', [-2300, 280])
-D.plat('k_brush', 'st_s4', [-4120, -270], [48, 32], 44, ('CedHWal1', [128, 128]))
+D.deco('k_bucket', 'st_s4', 'Bucket', [-4112, -292], floor_height=-20)   # on the bench, by the wet brush
+D.deco('k_bucket2', 'tack', 'Bucket', [-1790, 1146])
+D.plat('k_brush', 'st_s4', [-4112, -276], [64, 88], 44, ('CedHWal1', [128, 128]))
 D.read('k_brush', 'plat:k_brush', T('A brush, still wet', '一把刷子，还是湿的'), T('Forty thousand strokes, says the tally on the wall, and no horse. The captain is one short of today.', '墙上记着数：四万下，一匹马也没有。今天的份，队长还差最后一下。'))
 # ==== 0.7.0 the look. A cavalry house: tan ashlar over dark boards, timber overhead, crimson and brass; the stables cold and
 # grey with their dead; and below, where the wyrm sleeps, rock with fire in its cracks.
@@ -227,7 +227,7 @@ if D.PROPS:
     for e in D.E:
         if e['id'] == 'evt:rollcall': e['effects'][1:1] = show
         if e['id'] == 'evt:rollcall_load': e['effects'] = show + e['effects']
-for i, (x, y) in enumerate([(-5700, 800), (-6900, 700), (-6200, 2350)]): D.deco('stal%d' % i, 'lair', 'stlmite%d' % (i + 1), [x, y])
+for i, (x, y) in enumerate([(-5700, 800), (-6900, 700), (-6470, 2270)]): D.deco('stal%d' % i, 'lair', 'stlmite%d' % (i + 1), [x, y])
 # ---- light: amber where people live, blue among the dead, fire below
 for i, (x, y) in enumerate([(-4860, 3420), (-4560, 2980)]): D.prop('crg%d' % i, 'crown', 'glowcaps', [x, y], 40 + 130 * i)
 D.prop('crc', 'crown', 'crystals', [-4560, 3420], 200)
