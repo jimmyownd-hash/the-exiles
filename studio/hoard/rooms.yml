@@ -1,0 +1,363 @@
+format: 0
+themes:
+- id: theme:rock
+  wall:
+    texture: d2ceil4
+    size: [256, 256]
+  floor:
+    texture: D2flor5
+    size: [128, 128]
+  ceiling:
+    texture: d2ceil4
+    size: [256, 256]
+- id: theme:look1
+  wall:
+    texture: the__cvdk
+    size: [640, 640]
+  floor:
+    texture: the__cvfl
+    size: [256, 256]
+  ceiling:
+    texture: the__cvdk
+    size: [640, 640]
+- id: theme:look2
+  wall:
+    texture: the__cvrk
+    size: [640, 640]
+  floor:
+    texture: the__cvfl
+    size: [256, 256]
+  ceiling:
+    texture: the__cvdk
+    size: [640, 640]
+- id: theme:look3
+  wall:
+    texture: the__cvrk
+    size: [640, 640]
+  floor:
+    texture: the__cvfl
+    size: [256, 256]
+  ceiling:
+    texture: the__cvrk
+    size: [640, 640]
+- id: theme:look4
+  wall:
+    texture: the__cvrk
+    size: [640, 640]
+  floor:
+    texture: the__coin
+    size: [192, 192]
+  ceiling:
+    texture: the__cvrk
+    size: [640, 640]
+defaults: {theme: 'theme:rock', ambient: 9}
+rooms:
+- id: room:mouth
+  name: The mouth
+  outline:
+  - [1500, -220]
+  - [1900, -260]
+  - [2140, -60]
+  - [2120, 190]
+  - [1800, 280]
+  - [1500, 200]
+  floor: 0
+  ceiling: 236
+  ambient: 26
+  platforms:
+  - id: plat:sign
+    at: [1560, 150]
+    size: [24, 96]
+    rise: 88
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  theme: theme:look1
+  ceiling_points:
+  - [1812, 68, 389]
+  - [1981, 1, 395]
+  rough: {step: 160, depth: 44}
+- id: room:throat
+  name: The throat
+  path:
+  - [860, 340, -96]
+  - [860, 0, -64]
+  - [1468, 0, 0]
+  floor: -96
+  ceiling: 124
+  theme: theme:look1
+  section:
+    outline:
+    - [-80, 0]
+    - [80, 0]
+    - [116, 92]
+    - [40, 220]
+    - [-40, 220]
+    - [-116, 92]
+- id: room:boots
+  name: The boot room
+  outline:
+  - [728, 372]
+  - [992, 372]
+  - [1120, 560]
+  - [1060, 960]
+  - [760, 960]
+  - [480, 840]
+  - [480, 600]
+  floor: -96
+  ceiling: 140
+  ambient: 10
+  platforms:
+  - id: plat:bootpile
+    at: [980, 760]
+    size: [160, 120]
+    rise: 40
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  theme: theme:look1
+  ceiling_points:
+  - [798, 682, 322]
+  - [995, 638, 237]
+  rough: {step: 160, depth: 44}
+- id: room:crawl
+  name: A crack for thin people
+  path:
+  - [448, 720, -96]
+  - [240, 720, -64]
+  - [0, 900, -20]
+  - [-420, 940, 24]
+  - [-600, 720, 0]
+  - [-828, 720, 0]
+  floor: -96
+  ceiling: 110
+  theme: theme:look2
+  section:
+    outline:
+    - [-75, 0]
+    - [75, 0]
+    - [105, 87]
+    - [38, 206]
+    - [-38, 206]
+    - [-105, 87]
+- id: room:gullet
+  name: The gullet
+  path:
+  - [128, 1640, -352]
+  - [560, 1640, -288]
+  - [910, 1400, -192]
+  - [910, 992, -96]
+  floor: -352
+  ceiling: -126
+  theme: theme:look2
+  section:
+    outline:
+    - [-90, 0]
+    - [90, 0]
+    - [130, 95]
+    - [45, 226]
+    - [-45, 226]
+    - [-130, 95]
+- id: room:nest
+  name: The old nest
+  outline:
+  - [-540, 1380]
+  - [-200, 1300]
+  - [96, 1500]
+  - [96, 1800]
+  - [-160, 2000]
+  - [-560, 1960]
+  - [-700, 1810]
+  - [-700, 1510]
+  floor: -352
+  ceiling: -102
+  ambient: 9
+  theme: theme:look2
+  ceiling_points:
+  - [-252, 1447, 6]
+  - [-409, 1633, 195]
+  - [-172, 1623, 208]
+  - [-515, 1813, 56]
+  - [-238, 1882, 22]
+  rough: {step: 160, depth: 44}
+- id: room:fall
+  name: The slide of coins
+  path:
+  - [-1360, 1300, -480]
+  - [-1360, 1480, -448]
+  - [-1080, 1660, -400]
+  - [-732, 1660, -352]
+  floor: -480
+  ceiling: -248
+  theme: theme:look4
+  section:
+    outline:
+    - [-90, 0]
+    - [90, 0]
+    - [130, 97]
+    - [45, 232]
+    - [-45, 232]
+    - [-130, 97]
+- id: room:hoard
+  name: The hoard
+  outline:
+  - [-2700, -420]
+  - [-2200, -820]
+  - [-1500, -840]
+  - [-980, -500]
+  - [-860, 40]
+  - [-860, 900]
+  - [-1080, 1268]
+  - [-1640, 1268]
+  - [-1900, 1200]
+  - [-2500, 900]
+  - [-2860, 300]
+  floor: -480
+  ceiling: -180
+  ambient: 14
+  levels:
+  - id: level:bank
+    outline:
+    - [-2400, -240]
+    - [-2080, -470]
+    - [-1820, -430]
+    - [-1800, -100]
+    - [-2060, 130]
+    - [-2370, 120]
+    floor: -424
+    bank: 90
+    surface:
+      texture: the__coin
+      size: [192, 192]
+    edge:
+      texture: the__coin
+      size: [192, 192]
+    notes: Where she lies.
+  - id: level:dune0
+    outline:
+    - [-1261, 610]
+    - [-1316, 616]
+    - [-1380, 589]
+    - [-1414, 545]
+    - [-1399, 510]
+    - [-1344, 504]
+    - [-1280, 531]
+    - [-1246, 575]
+    floor: -428
+    bank: 110
+    surface:
+      texture: the__coin
+      size: [192, 192]
+    edge:
+      texture: the__coin
+      size: [192, 192]
+  - id: level:dune1
+    outline:
+    - [-2177, 409]
+    - [-2229, 459]
+    - [-2317, 486]
+    - [-2389, 475]
+    - [-2403, 431]
+    - [-2351, 381]
+    - [-2263, 354]
+    - [-2191, 365]
+    floor: -420
+    bank: 110
+    surface:
+      texture: the__coin
+      size: [192, 192]
+    edge:
+      texture: the__coin
+      size: [192, 192]
+  - id: level:dune2
+    outline:
+    - [-1193, -377]
+    - [-1238, -342]
+    - [-1291, -353]
+    - [-1319, -403]
+    - [-1307, -463]
+    - [-1262, -498]
+    - [-1209, -487]
+    - [-1181, -437]
+    floor: -436
+    bank: 110
+    surface:
+      texture: the__coin
+      size: [192, 192]
+    edge:
+      texture: the__coin
+      size: [192, 192]
+  - id: level:dune3
+    outline:
+    - [-1661, 1028]
+    - [-1722, 1046]
+    - [-1806, 1038]
+    - [-1863, 1007]
+    - [-1859, 972]
+    - [-1798, 954]
+    - [-1714, 962]
+    - [-1657, 993]
+    floor: -434
+    bank: 110
+    surface:
+      texture: the__coin
+      size: [192, 192]
+    edge:
+      texture: the__coin
+      size: [192, 192]
+  platforms:
+  - id: plat:stand
+    at: [-2620, 80]
+    size: [72, 72]
+    rise: 64
+    surface:
+      texture: CsTr128
+      size: [128, 128]
+  theme: theme:look3
+  ceiling_points:
+  - [-2253, -627, -89]
+  - [-2010, -656, 37]
+  - [-1703, -663, 7]
+  - [-2366, -371, 89]
+  - [-2103, -366, 343]
+  - [-1788, -444, 324]
+  - [-1570, -433, 392]
+  - [-1224, -319, 171]
+  - [-2548, -146, 86]
+  - [-2256, -136, 454]
+  - [-1921, -88, 754]
+  - [-1682, -131, 831]
+  - [-1375, -147, 496]
+  - [-1134, -122, 52]
+  - [-2675, 154, -10]
+  - [-2469, 207, 329]
+  - [-2105, 204, 791]
+  - [-1819, 224, 742]
+  - [-1514, 172, 790]
+  - [-1147, 148, 329]
+  - [-2211, 499, 425]
+  - [-1965, 573, 531]
+  - [-1703, 465, 809]
+  - [-1379, 475, 527]
+  - [-1142, 483, 307]
+  - [-2347, 790, -18]
+  - [-2177, 759, 131]
+  - [-1849, 864, 218]
+  - [-1546, 825, 480]
+  - [-1240, 848, 336]
+  - [-1609, 1117, 24]
+  - [-1402, 1170, -76]
+  - [-860, 40, 300]
+  - [-860, 900, 300]
+  rough: {step: 220, depth: 64}
+openings:
+- {id: 'open:mouth_throat', from: 'room:mouth', to: 'room:throat', shape: section}
+- {id: 'open:throat_boots', from: 'room:throat', to: 'room:boots', shape: section}
+- {id: 'open:boots_crawl', from: 'room:boots', to: 'room:crawl', shape: section}
+- {id: 'open:boots_gullet', from: 'room:boots', to: 'room:gullet', shape: section}
+- {id: 'open:gullet_nest', from: 'room:gullet', to: 'room:nest', shape: section}
+- {id: 'open:nest_fall', from: 'room:nest', to: 'room:fall', shape: section}
+- {id: 'open:fall_hoard', from: 'room:fall', to: 'room:hoard', shape: section}
+- {id: 'open:crawl_hoard', from: 'room:crawl', to: 'room:hoard', shape: section}

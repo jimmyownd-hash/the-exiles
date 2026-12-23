@@ -1,0 +1,6 @@
+format: 0
+sky_theme: arid
+sky: 6sky10
+fog: {weak_distance: 12000, strong_distance: 42000}
+notes: The same yellow sun as Pillar Pass.
+flags: {always_foggy: true}

@@ -1,0 +1,308 @@
+{
+"townhallS": {
+"map": "outd1.odm",
+"size": [
+640,
+768,
+416
+],
+"z": 0
+},
+"genstorS": {
+"map": "outd1.odm",
+"size": [
+512,
+863,
+448
+],
+"z": 160
+},
+"1 mid houseN_1": {
+"map": "outd1.odm",
+"size": [
+576,
+768,
+576
+],
+"z": 160
+},
+"LightN": {
+"map": "outd1.odm",
+"size": [
+960,
+960,
+512
+],
+"z": 160
+},
+"templeE": {
+"map": "outd1.odm",
+"size": [
+1344,
+1024,
+768
+],
+"z": 160
+},
+"shrineS": {
+"map": "outc2.odm",
+"size": [
+544,
+416,
+416
+],
+"z": 160
+},
+"E2MdHouseN_2": {
+"map": "oute2.odm",
+"size": [
+576,
+512,
+416
+],
+"z": 192
+},
+"E2Fountain2": {
+"map": "oute2.odm",
+"size": [
+768,
+768,
+448
+],
+"z": 192
+},
+"newtonS": {
+"map": "oute2.odm",
+"size": [
+1024,
+1280,
+1152
+],
+"z": 640
+},
+"signE": {
+"map": "oute2.odm",
+"size": [
+224,
+768,
+576
+],
+"z": 0
+},
+"volc_tavernS": {
+"map": "outb1.odm",
+"size": [
+896,
+736,
+496
+],
+"z": 320
+},
+"volc_smithW": {
+"map": "outb1.odm",
+"size": [
+992,
+928,
+448
+],
+"z": 320
+},
+"volc_HseMW": {
+"map": "outb1.odm",
+"size": [
+512,
+512,
+640
+],
+"z": 320
+},
+"Tavern2E": {
+"map": "outc3.odm",
+"size": [
+800,
+896,
+704
+],
+"z": 256
+},
+"StoreE": {
+"map": "outc3.odm",
+"size": [
+768,
+768,
+640
+],
+"z": 256
+},
+"desert_h2N": {
+"map": "outb3.odm",
+"size": [
+640,
+512,
+512
+],
+"z": 224
+},
+"Tent2N": {
+"map": "outb3.odm",
+"size": [
+512,
+512,
+384
+],
+"z": 224
+},
+"C1TavernSnowS": {
+"map": "outc1.odm",
+"size": [
+416,
+544,
+704
+],
+"z": 96
+},
+"C1HouseR1SnowN": {
+"map": "outc1.odm",
+"size": [
+1408,
+896,
+736
+],
+"z": 96
+},
+"GuardTwr_2": {
+"map": "outc1.odm",
+"size": [
+384,
+384,
+984
+],
+"z": 96
+},
+"C1CaptainS": {
+"map": "outc1.odm",
+"size": [
+896,
+736,
+496
+],
+"z": 160
+},
+"D2_HousePN_1": {
+"map": "outd2.odm",
+"size": [
+576,
+640,
+416
+],
+"z": 160
+},
+"Tent1S": {
+"map": "outd2.odm",
+"size": [
+512,
+512,
+384
+],
+"z": 156
+},
+"Tent3S": {
+"map": "outd2.odm",
+"size": [
+512,
+512,
+384
+],
+"z": 160
+},
+"D2_TempleS": {
+"map": "outd2.odm",
+"size": [
+1280,
+1280,
+704
+],
+"z": 320
+},
+"arcane_guild": {
+"map": "oute3.odm",
+"size": [
+704,
+832,
+992
+],
+"z": 560
+},
+"EntranceN": {
+"map": "oute3.odm",
+"size": [
+704,
+96,
+576
+],
+"z": 160
+},
+"WellS": {
+"map": "oute3.odm",
+"size": [
+176,
+176,
+256
+],
+"z": 160
+},
+"training2N": {
+"map": "outc2.odm",
+"size": [
+1024,
+768,
+448
+],
+"z": 160
+},
+"lighthouse": {
+"map": "outc2.odm",
+"size": [
+384,
+640,
+1600
+],
+"z": 96
+},
+"2 Poor houseN": {
+"map": "outc2.odm",
+"size": [
+512,
+512,
+384
+],
+"z": 160
+},
+"hsemid1W": {
+"map": "outa1.odm",
+"size": [
+768,
+768,
+640
+],
+"z": 320
+},
+"RichMagic": {
+"map": "oute1.odm",
+"size": [
+896,
+896,
+768
+],
+"z": 192
+},
+"guardtower": {
+"map": "outb2.odm",
+"size": [
+384,
+384,
+960
+],
+"z": 160
+}
+}

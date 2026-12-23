@@ -14,7 +14,8 @@ HERE = Path(__file__).resolve().parents[1]
 CORE = Path('/home/claude/oy327'); LIGHT = CORE / 'tools/lighting'; GAME = HERE / 'tools/bake_game.py'
 OUT = Path('/home/claude/bk'); STAGE = OUT / 'stage'
 MAPS = {'pass': 'pillarpass.odm', 'cave': 'foothillcave.blv', 'hideout': 'unsworn_hideout.blv',
-        'stable': 'dragoon_stable.blv', 'fold': 'shepherds_fold.blv'}
+        'stable': 'dragoon_stable.blv', 'fold': 'shepherds_fold.blv', 'cloister': 'sunken_cloister.blv', 'hoard': 'dragon_hoard.blv',
+        'gate': 'gateway.odm', 'rose': 'rosewood.odm', 'white': 'whitereach.odm', 'red': 'redgorge.odm'}
 MOD = HERE / 'out/mods/the_exiles'
 
 

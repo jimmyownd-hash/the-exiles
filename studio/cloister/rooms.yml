@@ -1,0 +1,2287 @@
+format: 0
+themes:
+- id: theme:stone
+  wall:
+    texture: t1w11a
+    size: [128, 256]
+  floor:
+    texture: OFlr1
+    size: [128, 128]
+  ceiling:
+    texture: t1c2
+    size: [64, 64]
+- id: theme:raw
+  wall:
+    texture: d2ceil4
+    size: [256, 256]
+  floor:
+    texture: D2flor5
+    size: [128, 128]
+  ceiling:
+    texture: d2ceil4
+    size: [256, 256]
+- id: theme:look2
+  wall:
+    texture: the__abst
+    size: [320, 320]
+  floor:
+    texture: the__abfl
+    size: [288, 288]
+  ceiling:
+    texture: the__abst
+    size: [320, 320]
+  bands:
+  - height: 20
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  reveal:
+    texture: the__abtr
+    size: [96, 96]
+- id: theme:look3
+  wall:
+    texture: the__abst
+    size: [320, 320]
+  floor:
+    texture: the__abfl
+    size: [288, 288]
+  ceiling:
+    texture: the__abst
+    size: [320, 320]
+  bands:
+  - height: 20
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - height: 134
+    surface:
+      texture: the__abst
+      size: [320, 320]
+  - height: 142
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  reveal:
+    texture: the__abtr
+    size: [96, 96]
+- id: theme:look4
+  wall:
+    texture: the__abst
+    size: [320, 320]
+  floor:
+    texture: the__abfl
+    size: [288, 288]
+  ceiling:
+    texture: the__ice
+    size: [512, 512]
+  bands:
+  - height: 20
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - height: 134
+    surface:
+      texture: the__abst
+      size: [320, 320]
+  - height: 142
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - height: 330
+    surface:
+      texture: the__abst
+      size: [320, 320]
+  - height: 352
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - height: 900
+    surface:
+      texture: the__ice
+      size: [512, 512]
+  reveal:
+    texture: the__abtr
+    size: [96, 96]
+- id: theme:look5
+  wall:
+    texture: the__abst
+    size: [320, 320]
+  floor:
+    texture: the__abfl
+    size: [288, 288]
+  ceiling:
+    texture: the__vault
+    size: [512, 512]
+  bands:
+  - height: 20
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  reveal:
+    texture: the__abtr
+    size: [96, 96]
+- id: theme:look6
+  wall:
+    texture: the__cvdk
+    size: [560, 560]
+  floor:
+    texture: the__abfl
+    size: [288, 288]
+  ceiling:
+    texture: the__cvdk
+    size: [560, 560]
+  bands:
+  - height: 20
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  reveal:
+    texture: the__abtr
+    size: [96, 96]
+- id: theme:look7
+  wall:
+    texture: the__cvdk
+    size: [560, 560]
+  floor:
+    texture: the__abfl
+    size: [256, 256]
+  ceiling:
+    texture: the__cvdk
+    size: [560, 560]
+defaults: {theme: 'theme:stone', ambient: 10}
+rooms:
+- id: room:belfry
+  name: Under the bell
+  outline:
+  - [-160, 1664]
+  - [160, 1664]
+  - [160, 1984]
+  - [-160, 1984]
+  floor: 0
+  ceiling: 300
+  ambient: 14
+  theme: theme:look2
+  ceiling_levels:
+  - ceiling: 700
+    top_scale: 0
+    edge:
+      texture: the__oak
+      size: [192, 192]
+    surface:
+      texture: the__oak
+      size: [192, 192]
+- id: room:stair
+  name: The bell stair
+  path:
+  - [400, 1120, -640]
+  - [800, 1120, -520]
+  - [800, 1824, -240]
+  - [192, 1824, 0]
+  floor: -640
+  ceiling: -404
+  theme: theme:look7
+  section:
+    outline:
+    - [-88, 0]
+    - [88, 0]
+    - [118, 99]
+    - [44, 236]
+    - [-44, 236]
+    - [-118, 99]
+- id: room:warming
+  name: The warming house
+  outline:
+  - [-200, 768]
+  - [368, 768]
+  - [368, 1280]
+  - [-200, 1280]
+  floor: -640
+  ceiling: -396
+  platforms:
+  - id: plat:hearth
+    at: [288, 1200]
+    size: [112, 112]
+    rise: 40
+    surface:
+      texture: CsBr128
+      size: [128, 128]
+  - id: plat:pil_warming_00
+    at: [-190.0, 880]
+    size: [18, 28]
+    rise: 224
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_warming_01
+    at: [358.0, 880]
+    size: [18, 28]
+    rise: 224
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_warming_10
+    at: [-190.0, 1160]
+    size: [18, 28]
+    rise: 224
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_warming_11
+    at: [358.0, 1160]
+    size: [18, 28]
+    rise: 224
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  theme: theme:look2
+  ceiling_levels:
+  - ceiling: -240
+    top_scale: [0, 1]
+    edge: &id001
+      texture: the__abst
+      size: [320, 320]
+    surface: *id001
+  beams:
+  - path:
+    - [-198, 880]
+    - [84.0, 880]
+    width: 20
+    depth: 18
+    bottom: -414
+    bottom_end: -259
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [366, 880]
+    - [84.0, 880]
+    width: 20
+    depth: 18
+    bottom: -414
+    bottom_end: -259
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-198, 1160]
+    - [84.0, 1160]
+    width: 20
+    depth: 18
+    bottom: -414
+    bottom_end: -259
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [366, 1160]
+    - [84.0, 1160]
+    width: 20
+    depth: 18
+    bottom: -414
+    bottom_end: -259
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+- id: room:garth
+  name: The garth
+  outline:
+  - [-480, -480]
+  - [480, -480]
+  - [480, 480]
+  - [-480, 480]
+  floor: -640
+  ceiling: 0
+  ambient: 12
+  levels:
+  - id: level:ice
+    outline:
+    - [-288, -288]
+    - [288, -288]
+    - [288, 288]
+    - [-288, 288]
+    floor: -664
+    surface:
+      texture: the__deep
+      size: [256, 256]
+    notes: What was a herb garden, under a hand of clear water.
+  theme: theme:look4
+  ceiling_levels:
+  - ceiling: 360
+    top_scale: 0.42
+    edge:
+      texture: the__ice
+      size: [512, 512]
+    surface:
+      texture: the__ice
+      size: [512, 512]
+  beams:
+  - path:
+    - [474, 474]
+    - [214, 214]
+    width: 40
+    depth: 40
+    bottom: -48
+    bottom_end: 304
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [474, -474]
+    - [214, -214]
+    width: 40
+    depth: 40
+    bottom: -48
+    bottom_end: 304
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-474, 474]
+    - [-214, 214]
+    width: 40
+    depth: 40
+    bottom: -48
+    bottom_end: 304
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-474, -474]
+    - [-214, -214]
+    width: 40
+    depth: 40
+    bottom: -48
+    bottom_end: 304
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  walls:
+  - wall: north
+    panels:
+    - offset: 284
+      length: 80
+      bottom: 372
+      height: 124
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+    - offset: 596
+      length: 80
+      bottom: 372
+      height: 124
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+  - wall: south
+    panels:
+    - offset: 284
+      length: 80
+      bottom: 372
+      height: 124
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+    - offset: 596
+      length: 80
+      bottom: 372
+      height: 124
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+  - wall: east
+    panels:
+    - offset: 284
+      length: 80
+      bottom: 372
+      height: 124
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+    - offset: 596
+      length: 80
+      bottom: 372
+      height: 124
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+  - wall: west
+    panels:
+    - offset: 284
+      length: 80
+      bottom: 372
+      height: 124
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+    - offset: 596
+      length: 80
+      bottom: 372
+      height: 124
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+  platforms:
+  - id: plat:pier00
+    at: [-156, 467]
+    size: [40, 24]
+    rise: 326
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pier01
+    at: [-156, -467]
+    size: [40, 24]
+    rise: 326
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pier02
+    at: [467, -156]
+    size: [24, 40]
+    rise: 326
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pier03
+    at: [-467, -156]
+    size: [24, 40]
+    rise: 326
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pier10
+    at: [156, 467]
+    size: [40, 24]
+    rise: 326
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pier11
+    at: [156, -467]
+    size: [40, 24]
+    rise: 326
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pier12
+    at: [467, 156]
+    size: [24, 40]
+    rise: 326
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pier13
+    at: [-467, 156]
+    size: [24, 40]
+    rise: 326
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:blk_fount
+    at: [0, 0]
+    size: [210, 210]
+    rise: 70
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  - id: plat:blk_fang0
+    at: [-420, 420]
+    size: [130, 130]
+    rise: 150
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  - id: plat:blk_fang1
+    at: [420, -420]
+    size: [130, 130]
+    rise: 150
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+- id: room:walk_n
+  name: The north walk
+  outline:
+  - [-736, 512]
+  - [736, 512]
+  - [736, 736]
+  - [-736, 736]
+  floor: -640
+  ceiling: -404
+  theme: theme:look3
+  ceiling_levels:
+  - ceiling: -296
+    top_scale: [1, 0]
+  beams:
+  - path:
+    - [-468, 514]
+    - [-468, 624.0]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-468, 734]
+    - [-468, 624.0]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-156, 514]
+    - [-156, 624.0]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-156, 734]
+    - [-156, 624.0]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [156, 514]
+    - [156, 624.0]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [156, 734]
+    - [156, 624.0]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [468, 514]
+    - [468, 624.0]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [468, 734]
+    - [468, 624.0]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  platforms:
+  - id: plat:pil_walk_n_00
+    at: [-468, 522.0]
+    size: [28, 18]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_n_01
+    at: [-468, 726.0]
+    size: [28, 18]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_n_10
+    at: [-156, 522.0]
+    size: [28, 18]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_n_11
+    at: [-156, 726.0]
+    size: [28, 18]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_n_20
+    at: [156, 522.0]
+    size: [28, 18]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_n_21
+    at: [156, 726.0]
+    size: [28, 18]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_n_30
+    at: [468, 522.0]
+    size: [28, 18]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_n_31
+    at: [468, 726.0]
+    size: [28, 18]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+- id: room:walk_s
+  name: The south walk
+  outline:
+  - [-736, -736]
+  - [736, -736]
+  - [736, -512]
+  - [-736, -512]
+  floor: -640
+  ceiling: -404
+  theme: theme:look3
+  ceiling_levels:
+  - ceiling: -296
+    top_scale: [1, 0]
+  beams:
+  - path:
+    - [-468, -734]
+    - [-468, -624.0]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-468, -514]
+    - [-468, -624.0]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-156, -734]
+    - [-156, -624.0]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-156, -514]
+    - [-156, -624.0]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [156, -734]
+    - [156, -624.0]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [156, -514]
+    - [156, -624.0]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [468, -734]
+    - [468, -624.0]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [468, -514]
+    - [468, -624.0]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  platforms:
+  - id: plat:pil_walk_s_00
+    at: [-468, -726.0]
+    size: [28, 18]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_s_01
+    at: [-468, -522.0]
+    size: [28, 18]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_s_10
+    at: [-156, -726.0]
+    size: [28, 18]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_s_11
+    at: [-156, -522.0]
+    size: [28, 18]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_s_20
+    at: [156, -726.0]
+    size: [28, 18]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_s_21
+    at: [156, -522.0]
+    size: [28, 18]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_s_30
+    at: [468, -726.0]
+    size: [28, 18]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_s_31
+    at: [468, -522.0]
+    size: [28, 18]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+- id: room:walk_w
+  name: The west walk
+  outline:
+  - [-736, -480]
+  - [-512, -480]
+  - [-512, 480]
+  - [-736, 480]
+  floor: -640
+  ceiling: -404
+  theme: theme:look3
+  ceiling_levels:
+  - ceiling: -296
+    top_scale: [0, 1]
+  beams:
+  - path:
+    - [-734, -156]
+    - [-624.0, -156]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-514, -156]
+    - [-624.0, -156]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-734, 156]
+    - [-624.0, 156]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-514, 156]
+    - [-624.0, 156]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  platforms:
+  - id: plat:pil_walk_w_00
+    at: [-726.0, -156]
+    size: [18, 28]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_w_01
+    at: [-522.0, -156]
+    size: [18, 28]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_w_10
+    at: [-726.0, 156]
+    size: [18, 28]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_w_11
+    at: [-522.0, 156]
+    size: [18, 28]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+- id: room:walk_e
+  name: The east walk
+  outline:
+  - [512, -480]
+  - [736, -480]
+  - [736, 480]
+  - [512, 480]
+  floor: -640
+  ceiling: -404
+  theme: theme:look3
+  ceiling_levels:
+  - ceiling: -296
+    top_scale: [0, 1]
+  beams:
+  - path:
+    - [514, -156]
+    - [624.0, -156]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [734, -156]
+    - [624.0, -156]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [514, 156]
+    - [624.0, 156]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [734, 156]
+    - [624.0, 156]
+    width: 20
+    depth: 18
+    bottom: -421
+    bottom_end: -315
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  platforms:
+  - id: plat:pil_walk_e_00
+    at: [522.0, -156]
+    size: [18, 28]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_e_01
+    at: [726.0, -156]
+    size: [18, 28]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_e_10
+    at: [522.0, 156]
+    size: [18, 28]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_walk_e_11
+    at: [726.0, 156]
+    size: [18, 28]
+    rise: 216
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+- id: room:dorter
+  name: The dormitory
+  outline:
+  - [768, -416]
+  - [1856, -416]
+  - [1856, 416]
+  - [768, 416]
+  floor: -640
+  ceiling: -404
+  ambient: 9
+  platforms:
+  - id: plat:lastbed
+    at: [1760, 0]
+    size: [96, 176]
+    rise: 36
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:bed00
+    at: [880, -328]
+    size: [88, 152]
+    rise: 34
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:bed01
+    at: [880, 328]
+    size: [88, 152]
+    rise: 34
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:bed10
+    at: [1072, -328]
+    size: [88, 152]
+    rise: 34
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:bed11
+    at: [1072, 328]
+    size: [88, 152]
+    rise: 34
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:bed20
+    at: [1264, -328]
+    size: [88, 152]
+    rise: 34
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:bed21
+    at: [1264, 328]
+    size: [88, 152]
+    rise: 34
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:bed30
+    at: [1456, -328]
+    size: [88, 152]
+    rise: 34
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:bed31
+    at: [1456, 328]
+    size: [88, 152]
+    rise: 34
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:bed40
+    at: [1648, -328]
+    size: [88, 152]
+    rise: 34
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  - id: plat:bed41
+    at: [1648, 328]
+    size: [88, 152]
+    rise: 34
+    surface:
+      texture: CedHWal1
+      size: [128, 128]
+    visible: false
+  theme: theme:look2
+  ceiling_levels:
+  - ceiling: -170
+    top_scale: [1, 0]
+    edge: &id002
+      texture: the__oak
+      size: [192, 192]
+    surface: *id002
+  beams:
+  - path:
+    - [900, -414]
+    - [900, 0.0]
+    width: 26
+    depth: 26
+    bottom: -430
+    bottom_end: -197
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [900, 414]
+    - [900, 0.0]
+    width: 26
+    depth: 26
+    bottom: -430
+    bottom_end: -197
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [1104, -414]
+    - [1104, 0.0]
+    width: 26
+    depth: 26
+    bottom: -430
+    bottom_end: -197
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [1104, 414]
+    - [1104, 0.0]
+    width: 26
+    depth: 26
+    bottom: -430
+    bottom_end: -197
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [1312, -414]
+    - [1312, 0.0]
+    width: 26
+    depth: 26
+    bottom: -430
+    bottom_end: -197
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [1312, 414]
+    - [1312, 0.0]
+    width: 26
+    depth: 26
+    bottom: -430
+    bottom_end: -197
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [1520, -414]
+    - [1520, 0.0]
+    width: 26
+    depth: 26
+    bottom: -430
+    bottom_end: -197
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [1520, 414]
+    - [1520, 0.0]
+    width: 26
+    depth: 26
+    bottom: -430
+    bottom_end: -197
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [1724, -414]
+    - [1724, 0.0]
+    width: 26
+    depth: 26
+    bottom: -430
+    bottom_end: -197
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [1724, 414]
+    - [1724, 0.0]
+    width: 26
+    depth: 26
+    bottom: -430
+    bottom_end: -197
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [900, -414]
+    - [900, 414]
+    width: 24
+    depth: 26
+    bottom: -458
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [1104, -414]
+    - [1104, 414]
+    width: 24
+    depth: 26
+    bottom: -458
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [1312, -414]
+    - [1312, 414]
+    width: 24
+    depth: 26
+    bottom: -458
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [1520, -414]
+    - [1520, 414]
+    width: 24
+    depth: 26
+    bottom: -458
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [1724, -414]
+    - [1724, 414]
+    width: 24
+    depth: 26
+    bottom: -458
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  walls:
+  - wall: east
+    panels:
+    - offset: 120
+      length: 80
+      bottom: 92
+      height: 128
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+    - offset: 376
+      length: 80
+      bottom: 92
+      height: 128
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+    - offset: 632
+      length: 80
+      bottom: 92
+      height: 128
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+  - wall: north
+    panels:
+    - offset: 90
+      length: 72
+      bottom: 92
+      height: 120
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+    - offset: 298
+      length: 72
+      bottom: 92
+      height: 120
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+    - offset: 714
+      length: 72
+      bottom: 92
+      height: 120
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+    - offset: 920
+      length: 72
+      bottom: 92
+      height: 120
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+  - wall: south
+    panels:
+    - offset: 90
+      length: 72
+      bottom: 92
+      height: 120
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+    - offset: 298
+      length: 72
+      bottom: 92
+      height: 120
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+    - offset: 714
+      length: 72
+      bottom: 92
+      height: 120
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+    - offset: 920
+      length: 72
+      bottom: 92
+      height: 120
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+- id: room:frater
+  name: The refectory
+  outline:
+  - [-480, -1504]
+  - [608, -1504]
+  - [608, -768]
+  - [-480, -768]
+  floor: -640
+  ceiling: -380
+  platforms:
+  - id: plat:chair
+    at: [72, -1440]
+    size: [96, 64]
+    rise: 120
+    surface:
+      texture: the__oak
+      size: [128, 128]
+      fit: true
+    visible: false
+  - id: plat:table0
+    at: [64, -1312]
+    size: [288, 72]
+    rise: 48
+    surface:
+      texture: the__oak
+      size: [128, 128]
+      fit: true
+    visible: false
+  - id: plat:table1
+    at: [64, -960]
+    size: [288, 72]
+    rise: 48
+    surface:
+      texture: the__oak
+      size: [128, 128]
+      fit: true
+    visible: false
+  theme: theme:look2
+  ceiling_levels:
+  - ceiling: -140
+    top_scale: [1, 0]
+    edge: &id003
+      texture: the__oak
+      size: [192, 192]
+    surface: *id003
+  beams:
+  - path:
+    - [-320, -1502]
+    - [-320, -1136.0]
+    width: 26
+    depth: 26
+    bottom: -406
+    bottom_end: -167
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [-320, -770]
+    - [-320, -1136.0]
+    width: 26
+    depth: 26
+    bottom: -406
+    bottom_end: -167
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [-96, -1502]
+    - [-96, -1136.0]
+    width: 26
+    depth: 26
+    bottom: -406
+    bottom_end: -167
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [-96, -770]
+    - [-96, -1136.0]
+    width: 26
+    depth: 26
+    bottom: -406
+    bottom_end: -167
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [128, -1502]
+    - [128, -1136.0]
+    width: 26
+    depth: 26
+    bottom: -406
+    bottom_end: -167
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [128, -770]
+    - [128, -1136.0]
+    width: 26
+    depth: 26
+    bottom: -406
+    bottom_end: -167
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [352, -1502]
+    - [352, -1136.0]
+    width: 26
+    depth: 26
+    bottom: -406
+    bottom_end: -167
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [352, -770]
+    - [352, -1136.0]
+    width: 26
+    depth: 26
+    bottom: -406
+    bottom_end: -167
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [520, -1502]
+    - [520, -1136.0]
+    width: 26
+    depth: 26
+    bottom: -406
+    bottom_end: -167
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [520, -770]
+    - [520, -1136.0]
+    width: 26
+    depth: 26
+    bottom: -406
+    bottom_end: -167
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [-320, -1502]
+    - [-320, -770]
+    width: 24
+    depth: 28
+    bottom: -436
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [-96, -1502]
+    - [-96, -770]
+    width: 24
+    depth: 28
+    bottom: -436
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [128, -1502]
+    - [128, -770]
+    width: 24
+    depth: 28
+    bottom: -436
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [352, -1502]
+    - [352, -770]
+    width: 24
+    depth: 28
+    bottom: -436
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [520, -1502]
+    - [520, -770]
+    width: 24
+    depth: 28
+    bottom: -436
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  walls:
+  - wall: south
+    panels:
+    - offset: 60
+      length: 84
+      bottom: 96
+      height: 140
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+    - offset: 290
+      length: 84
+      bottom: 96
+      height: 140
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+    - offset: 510
+      length: 84
+      bottom: 96
+      height: 140
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+    - offset: 740
+      length: 84
+      bottom: 96
+      height: 140
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+    - offset: 950
+      length: 84
+      bottom: 96
+      height: 140
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+  - wall: east
+    panels:
+    - offset: 330
+      length: 84
+      bottom: 96
+      height: 140
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+  - wall: west
+    panels:
+    - offset: 188
+      length: 360
+      bottom: 60
+      height: 180
+      surface:
+        texture: the__tap
+        size: [256, 128]
+        fit: true
+- id: room:library
+  name: The writing room
+  outline:
+  - [-1696, 192]
+  - [-768, 192]
+  - [-768, 736]
+  - [-1696, 736]
+  floor: -640
+  ceiling: -408
+  platforms:
+  - id: plat:daybook
+    at: [-1488, 464]
+    size: [96, 64]
+    rise: 56
+    surface:
+      texture: the__oak
+      size: [128, 128]
+      fit: true
+    visible: false
+  - id: plat:blk_sh0
+    at: [-1640, 712]
+    size: [124, 42]
+    rise: 170
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  - id: plat:blk_sh1
+    at: [-1500, 712]
+    size: [124, 42]
+    rise: 170
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  - id: plat:blk_sh2
+    at: [-1360, 712]
+    size: [124, 42]
+    rise: 170
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  - id: plat:blk_sh3
+    at: [-1220, 712]
+    size: [124, 42]
+    rise: 170
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  - id: plat:blk_sh4
+    at: [-1080, 712]
+    size: [124, 42]
+    rise: 170
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  - id: plat:blk_sh5
+    at: [-940, 712]
+    size: [124, 42]
+    rise: 170
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  - id: plat:blk_sh6
+    at: [-1460, 216]
+    size: [124, 42]
+    rise: 170
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  - id: plat:blk_sh7
+    at: [-1320, 216]
+    size: [124, 42]
+    rise: 170
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  - id: plat:blk_sh8
+    at: [-1040, 216]
+    size: [124, 42]
+    rise: 170
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  - id: plat:blk_sh9
+    at: [-900, 216]
+    size: [124, 42]
+    rise: 170
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  theme: theme:look2
+  ceiling_levels:
+  - ceiling: -240
+    top_scale: [1, 0]
+    edge: &id004
+      texture: the__oak
+      size: [192, 192]
+    surface: *id004
+  beams:
+  - path:
+    - [-1560, 194]
+    - [-1560, 464.0]
+    width: 24
+    depth: 24
+    bottom: -432
+    bottom_end: -265
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [-1560, 734]
+    - [-1560, 464.0]
+    width: 24
+    depth: 24
+    bottom: -432
+    bottom_end: -265
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [-1390, 194]
+    - [-1390, 464.0]
+    width: 24
+    depth: 24
+    bottom: -432
+    bottom_end: -265
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [-1390, 734]
+    - [-1390, 464.0]
+    width: 24
+    depth: 24
+    bottom: -432
+    bottom_end: -265
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [-1070, 194]
+    - [-1070, 464.0]
+    width: 24
+    depth: 24
+    bottom: -432
+    bottom_end: -265
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [-1070, 734]
+    - [-1070, 464.0]
+    width: 24
+    depth: 24
+    bottom: -432
+    bottom_end: -265
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [-900, 194]
+    - [-900, 464.0]
+    width: 24
+    depth: 24
+    bottom: -432
+    bottom_end: -265
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [-900, 734]
+    - [-900, 464.0]
+    width: 24
+    depth: 24
+    bottom: -432
+    bottom_end: -265
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [-1560, 194]
+    - [-1560, 734]
+    width: 22
+    depth: 24
+    bottom: -458
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [-1390, 194]
+    - [-1390, 734]
+    width: 22
+    depth: 24
+    bottom: -458
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [-1070, 194]
+    - [-1070, 734]
+    width: 22
+    depth: 24
+    bottom: -458
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  - path:
+    - [-900, 194]
+    - [-900, 734]
+    width: 22
+    depth: 24
+    bottom: -458
+    surface:
+      texture: the__beam
+      size: [256, 64]
+  walls:
+  - wall: west
+    panels:
+    - offset: 100
+      length: 84
+      bottom: 92
+      height: 124
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+    - offset: 360
+      length: 84
+      bottom: 92
+      height: 124
+      surface:
+        texture: the__pane
+        size: [64, 64]
+        fit: true
+- id: room:chapter
+  name: The chapter house
+  outline:
+  - [-1336, -592]
+  - [-1000, -592]
+  - [-768, -384]
+  - [-768, -96]
+  - [-1000, 112]
+  - [-1336, 112]
+  - [-1568, -96]
+  - [-1568, -384]
+  floor: -640
+  ceiling: -360
+  theme: theme:look5
+  ceiling_levels:
+  - ceiling: -80
+    top_scale: 0.3
+    edge:
+      texture: the__vault
+      size: [512, 512]
+    surface:
+      texture: the__vault
+      size: [512, 512]
+  beams:
+  - path:
+    - [-1333, -587]
+    - [-1218, -346]
+    width: 22
+    depth: 22
+    bottom: -380
+    bottom_end: -104
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-1003, -587]
+    - [-1118, -346]
+    width: 22
+    depth: 22
+    bottom: -380
+    bottom_end: -104
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-774, -382]
+    - [-1048, -283]
+    width: 22
+    depth: 22
+    bottom: -380
+    bottom_end: -104
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-774, -98]
+    - [-1048, -197]
+    width: 22
+    depth: 22
+    bottom: -380
+    bottom_end: -104
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-1003, 107]
+    - [-1118, -134]
+    width: 22
+    depth: 22
+    bottom: -380
+    bottom_end: -104
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-1333, 107]
+    - [-1218, -134]
+    width: 22
+    depth: 22
+    bottom: -380
+    bottom_end: -104
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-1562, -98]
+    - [-1288, -197]
+    width: 22
+    depth: 22
+    bottom: -380
+    bottom_end: -104
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-1562, -382]
+    - [-1288, -283]
+    width: 22
+    depth: 22
+    bottom: -380
+    bottom_end: -104
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  platforms:
+  - id: plat:blk_pew0
+    at: [-1168, 40]
+    size: [150, 40]
+    rise: 40
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  - id: plat:blk_pew1
+    at: [-1168, -520]
+    size: [150, 40]
+    rise: 40
+    surface:
+      texture: bmplnk
+      size: [256, 256]
+    visible: false
+  levels:
+  - id: level:sky
+    outline:
+    - [-992, -167]
+    - [-1095, -64]
+    - [-1241, -64]
+    - [-1344, -167]
+    - [-1344, -313]
+    - [-1241, -416]
+    - [-1095, -416]
+    - [-992, -313]
+    floor: -648
+    surface:
+      texture: the__vault
+      size: [512, 512]
+    notes: The same stars, underfoot.
+- id: room:down
+  name: The way to the abbots
+  path:
+  - [-2000, -900, -960]
+  - [-2000, -240, -784]
+  - [-1600, -240, -640]
+  floor: -960
+  ceiling: -750
+  theme: theme:look7
+  section:
+    outline:
+    - [-88, 0]
+    - [88, 0]
+    - [118, 88]
+    - [44, 210]
+    - [-44, 210]
+    - [-118, 88]
+- id: room:crypt
+  name: Where the abbots lie
+  outline:
+  - [-2368, -1664]
+  - [-1680, -1664]
+  - [-1680, -932]
+  - [-2368, -932]
+  floor: -960
+  ceiling: -740
+  theme: theme:look6
+  ambient: 7
+  platforms:
+  - id: plat:tomb
+    at: [-2024, -1552]
+    size: [192, 96]
+    rise: 56
+    surface:
+      texture: the__slab
+      size: [128, 128]
+      fit: true
+  - id: plat:grave0
+    at: [-2288, -1552]
+    size: [120, 72]
+    rise: 40
+    surface:
+      texture: the__slab
+      size: [128, 128]
+      fit: true
+  - id: plat:grave1
+    at: [-1760, -1552]
+    size: [120, 72]
+    rise: 40
+    surface:
+      texture: the__slab
+      size: [128, 128]
+      fit: true
+  - id: plat:grave2
+    at: [-2288, -1040]
+    size: [120, 72]
+    rise: 40
+    surface:
+      texture: the__slab
+      size: [128, 128]
+      fit: true
+  - id: plat:grave3
+    at: [-1760, -1040]
+    size: [120, 72]
+    rise: 40
+    surface:
+      texture: the__slab
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_crypt_00
+    at: [-2355.0, -1560]
+    size: [24, 32]
+    rise: 200
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_crypt_01
+    at: [-1693.0, -1560]
+    size: [24, 32]
+    rise: 200
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_crypt_10
+    at: [-2355.0, -1296]
+    size: [24, 32]
+    rise: 200
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_crypt_11
+    at: [-1693.0, -1296]
+    size: [24, 32]
+    rise: 200
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_crypt_20
+    at: [-2355.0, -1040]
+    size: [24, 32]
+    rise: 200
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  - id: plat:pil_crypt_21
+    at: [-1693.0, -1040]
+    size: [24, 32]
+    rise: 200
+    surface:
+      texture: the__abtr
+      size: [128, 128]
+      fit: true
+  ceiling_levels:
+  - ceiling: -610
+    top_scale: [0, 1]
+    edge: &id005
+      texture: the__cvdk
+      size: [560, 560]
+    surface: *id005
+  beams:
+  - path:
+    - [-2366, -1560]
+    - [-2024.0, -1560]
+    width: 20
+    depth: 18
+    bottom: -758
+    bottom_end: -629
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-1682, -1560]
+    - [-2024.0, -1560]
+    width: 20
+    depth: 18
+    bottom: -758
+    bottom_end: -629
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-2366, -1296]
+    - [-2024.0, -1296]
+    width: 20
+    depth: 18
+    bottom: -758
+    bottom_end: -629
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-1682, -1296]
+    - [-2024.0, -1296]
+    width: 20
+    depth: 18
+    bottom: -758
+    bottom_end: -629
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-2366, -1040]
+    - [-2024.0, -1040]
+    width: 20
+    depth: 18
+    bottom: -758
+    bottom_end: -629
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  - path:
+    - [-1682, -1040]
+    - [-2024.0, -1040]
+    width: 20
+    depth: 18
+    bottom: -758
+    bottom_end: -629
+    surface:
+      texture: the__abtr
+      size: [96, 96]
+  walls:
+  - wall: west
+    panels:
+    - offset: 152
+      length: 168
+      bottom: 28
+      height: 168
+      surface:
+        texture: the__loft
+        size: [128, 128]
+        fit: true
+    - offset: 412
+      length: 168
+      bottom: 28
+      height: 168
+      surface:
+        texture: the__loft
+        size: [128, 128]
+        fit: true
+  - wall: east
+    panels:
+    - offset: 412
+      length: 168
+      bottom: 28
+      height: 168
+      surface:
+        texture: the__loft
+        size: [128, 128]
+        fit: true
+- id: room:drain
+  name: The drain
+  path:
+  - [-1648, -1440, -960]
+  - [-1360, -1440, -928]
+  - [-1000, -1760, -864]
+  - [-332, -1760, -768]
+  floor: -960
+  ceiling: -750
+  theme: theme:look7
+  section:
+    outline:
+    - [-96, 0]
+    - [96, 0]
+    - [136, 88]
+    - [48, 210]
+    - [-48, 210]
+    - [-136, 88]
+- id: room:cellar
+  name: A cellar
+  outline:
+  - [-300, -1984]
+  - [212, -1984]
+  - [212, -1568]
+  - [-300, -1568]
+  floor: -768
+  ceiling: -536
+  theme: theme:look6
+  ambient: 12
+  beams:
+  - path:
+    - [-129, -1983]
+    - [-129, -1569]
+    width: 24
+    depth: 24
+    bottom: -560
+    surface:
+      texture: bmplnk
+      size: &id006 [256, 256]
+  - path:
+    - [41, -1983]
+    - [41, -1569]
+    width: 24
+    depth: 24
+    bottom: -560
+    surface:
+      texture: bmplnk
+      size: *id006
+openings:
+- {id: 'open:belfry_stair', from: 'room:belfry', to: 'room:stair', shape: section}
+- {id: 'open:warming_stair', from: 'room:warming', to: 'room:stair', shape: section}
+- {id: 'open:warming_walk_n', from: 'room:warming', to: 'room:walk_n', width: 192, height: 200}
+- {id: 'open:arc_n0', from: 'room:garth', to: 'room:walk_n', width: 232, height: 104, along: 0.175, shape: gable, apex: 188, sill: 28}
+- {id: 'open:arc_n1', from: 'room:garth', to: 'room:walk_n', width: 232, height: 120, along: 0.5, shape: arch, apex: 212, sill: 0}
+- {id: 'open:arc_n2', from: 'room:garth', to: 'room:walk_n', width: 232, height: 104, along: 0.825, shape: gable, apex: 188, sill: 28}
+- {id: 'open:arc_s0', from: 'room:garth', to: 'room:walk_s', width: 232, height: 104, along: 0.175, shape: gable, apex: 188, sill: 28}
+- {id: 'open:arc_s1', from: 'room:garth', to: 'room:walk_s', width: 232, height: 120, along: 0.5, shape: arch, apex: 212, sill: 0}
+- {id: 'open:arc_s2', from: 'room:garth', to: 'room:walk_s', width: 232, height: 104, along: 0.825, shape: gable, apex: 188, sill: 28}
+- {id: 'open:arc_w0', from: 'room:garth', to: 'room:walk_w', width: 232, height: 104, along: 0.175, shape: gable, apex: 188, sill: 28}
+- {id: 'open:arc_w1', from: 'room:garth', to: 'room:walk_w', width: 232, height: 120, along: 0.5, shape: arch, apex: 212, sill: 0}
+- {id: 'open:arc_w2', from: 'room:garth', to: 'room:walk_w', width: 232, height: 104, along: 0.825, shape: gable, apex: 188, sill: 28}
+- {id: 'open:arc_e0', from: 'room:garth', to: 'room:walk_e', width: 232, height: 104, along: 0.175, shape: gable, apex: 188, sill: 28}
+- {id: 'open:arc_e1', from: 'room:garth', to: 'room:walk_e', width: 232, height: 120, along: 0.5, shape: arch, apex: 212, sill: 0}
+- {id: 'open:arc_e2', from: 'room:garth', to: 'room:walk_e', width: 232, height: 104, along: 0.825, shape: gable, apex: 188, sill: 28}
+- {id: 'open:walk_n_walk_w', from: 'room:walk_n', to: 'room:walk_w', width: full, height: full}
+- {id: 'open:walk_n_walk_e', from: 'room:walk_n', to: 'room:walk_e', width: full, height: full}
+- {id: 'open:walk_s_walk_w', from: 'room:walk_s', to: 'room:walk_w', width: full, height: full}
+- {id: 'open:walk_s_walk_e', from: 'room:walk_s', to: 'room:walk_e', width: full, height: full}
+- {id: 'open:walk_e_dorter', from: 'room:walk_e', to: 'room:dorter', width: 160, height: 200}
+- {id: 'open:walk_s_frater', from: 'room:walk_s', to: 'room:frater', width: 224, height: 208}
+- {id: 'open:walk_w_library', from: 'room:walk_w', to: 'room:library', width: 160, height: 200}
+- {id: 'open:walk_w_chapter', from: 'room:walk_w', to: 'room:chapter', width: 192, height: 208}
+- {id: 'open:chapter_down', from: 'room:chapter', to: 'room:down', shape: section}
+- {id: 'open:down_crypt', from: 'room:down', to: 'room:crypt', shape: section}
+- {id: 'open:crypt_drain', from: 'room:crypt', to: 'room:drain', shape: section}
+- {id: 'open:drain_cellar', from: 'room:drain', to: 'room:cellar', shape: section}

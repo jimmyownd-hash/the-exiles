@@ -1,0 +1,21 @@
+format: 0
+id: dragon_hoard
+name: The Dragons' Hoard
+world: mm6
+kind: indoor
+profile: dungeon
+units: {plan_grid: 512, snap: 8}
+map_stats:
+  id: 9688
+  reference: 6t1.blv
+  slots:
+    - {monster: Burglar, tier: 1, per_marker: [1, 2], weight: 60}
+    - {monster: Giant Bat, tier: 1, per_marker: [2, 3], weight: 40}
+neighbours:
+  - id: exit:ledge
+    to: gateway.odm
+    kind: door
+    arrival: [-9300, 2048, 910]
+    arrival_hint: On the ledge over the lake.
+    direction: 0
+notes: "Chapter 2 of The Exiles: two dragons, three hundred years of wages, and a contract nobody has read. Take your boots off."

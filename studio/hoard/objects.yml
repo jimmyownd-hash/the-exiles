@@ -1,0 +1,410 @@
+format: 0
+start:
+  room: room:mouth
+  at: [1960, 40]
+  facing: w
+chests:
+- id: chest:nest
+  room: room:nest
+  at: [-560, 1860]
+  kind: ch1
+  treasure_level: 5
+  random_items: 3
+- id: chest:hoard
+  room: room:hoard
+  at: [-1060, -260]
+  kind: ch1
+  treasure_level: 5
+  random_items: 4
+  facing: 77
+monsters:
+- id: mon:elder
+  room: room:hoard
+  monster: 223
+  at: [-2140, -160]
+  hostile: false
+  group: 1
+  npc: 7149
+  immobile: true
+  facing: 30
+- id: mon:m0
+  room: room:crawl
+  monster: 634
+  at: [-20, 900]
+  hostile: true
+  group: 2
+- id: mon:m1
+  room: room:crawl
+  monster: 634
+  at: [-380, 935]
+  hostile: true
+  group: 2
+- id: mon:m2
+  room: room:crawl
+  monster: 634
+  at: [-200, 918]
+  hostile: true
+  group: 2
+- id: mon:m3
+  room: room:throat
+  monster: 482
+  at: [1100, 0]
+  hostile: true
+  group: 3
+- id: mon:m4
+  room: room:gullet
+  monster: 483
+  at: [900, 1380]
+  hostile: true
+  group: 3
+- id: mon:m5
+  room: room:gullet
+  monster: 482
+  at: [600, 1600]
+  hostile: true
+  group: 3
+- id: mon:m6
+  room: room:nest
+  monster: 638
+  at: [-300, 1560]
+  hostile: true
+  group: 4
+- id: mon:m7
+  room: room:nest
+  monster: 637
+  at: [-420, 1760]
+  hostile: true
+  group: 4
+- id: mon:m8
+  room: room:nest
+  monster: 639
+  at: [-120, 1760]
+  hostile: true
+  group: 4
+- id: mon:m9
+  room: room:nest
+  monster: 638
+  at: [-260, 1880]
+  hostile: true
+  group: 4
+- id: mon:m10
+  room: room:nest
+  monster: 639
+  at: [-500, 1700]
+  hostile: true
+  group: 4
+- id: mon:m11
+  room: room:gullet
+  monster: 483
+  at: [760, 1510]
+  hostile: true
+  group: 3
+- id: mon:m12
+  room: room:crawl
+  monster: 635
+  at: [120, 810]
+  hostile: true
+  group: 2
+decorations:
+- id: deco:coin0
+  room: room:hoard
+  decoration: the_exiles_goldchest
+  at: [-1500, 960]
+  facing: 270
+- id: deco:coin1
+  room: room:hoard
+  decoration: the_exiles_goldcups
+  at: [-1240, 760]
+  facing: 30
+- id: deco:coin2
+  room: room:hoard
+  decoration: the_exiles_goldarms
+  at: [-1700, 700]
+  facing: 180
+- id: deco:coin3
+  room: room:hoard
+  decoration: the_exiles_goldcups
+  at: [-1420, 420]
+  facing: 300
+- id: deco:coin4
+  room: room:hoard
+  decoration: the_exiles_goldchest
+  at: [-1120, 300]
+  facing: 90
+- id: deco:coin5
+  room: room:hoard
+  decoration: the_exiles_goldcups
+  at: [-1900, 480]
+  facing: 0
+- id: deco:coin6
+  room: room:hoard
+  decoration: the_exiles_goldarms
+  at: [-1560, 120]
+  facing: 150
+- id: deco:coin7
+  room: room:hoard
+  decoration: the_exiles_goldcups
+  at: [-1300, -120]
+  facing: 330
+- id: deco:coin8
+  room: room:hoard
+  decoration: the_exiles_goldchest
+  at: [-2240, 620]
+  facing: 270
+- id: deco:coin9
+  room: room:hoard
+  decoration: the_exiles_goldcups
+  at: [-1500, -420]
+  facing: 60
+- id: deco:coin10
+  room: room:hoard
+  decoration: the_exiles_goldarms
+  at: [-2380, -520]
+  facing: 300
+- id: deco:coin11
+  room: room:hoard
+  decoration: the_exiles_goldcups
+  at: [-2600, 420]
+  facing: 120
+- id: deco:coin12
+  room: room:hoard
+  decoration: the_exiles_goldchest
+  at: [-1840, -700]
+  facing: 270
+- id: deco:coinf0
+  room: room:fall
+  decoration: the_exiles_goldcups
+  at: [-1050, 1660]
+  facing: 0
+- id: deco:coinf1
+  room: room:fall
+  decoration: the_exiles_goldcups
+  at: [-1350, 1450]
+  facing: 50
+- id: deco:coinf2
+  room: room:nest
+  decoration: the_exiles_goldcups
+  at: [-640, 1560]
+  facing: 0
+- id: deco:d0
+  room: room:mouth
+  decoration: stlmite1
+  at: [1980, -120]
+- id: deco:d1
+  room: room:nest
+  decoration: stlmite1
+  at: [-170, 1450]
+- id: deco:d2
+  room: room:hoard
+  decoration: stlmite2
+  at: [-930, 100]
+- id: deco:d3
+  room: room:hoard
+  decoration: stlmite3
+  at: [-2040, 1020]
+- id: deco:d4
+  room: room:hoard
+  decoration: stlmite1
+  at: [-2760, 330]
+- id: deco:d5
+  room: room:hoard
+  decoration: dec19
+  at: [-1500, 1130]
+- id: deco:nesteggs
+  room: room:nest
+  decoration: the_exiles_haypile
+  at: [-420, 1640]
+  facing: 0
+- id: deco:gc0
+  room: room:crawl
+  decoration: the_exiles_glowcaps
+  at: [-200, 925]
+  facing: 0
+- id: deco:gc1
+  room: room:boots
+  decoration: the_exiles_glowcaps
+  at: [560, 820]
+  facing: 40
+- id: deco:cr0
+  room: room:hoard
+  decoration: the_exiles_crystals
+  at: [-2660, -300]
+  facing: 0
+- id: deco:drip0
+  room: room:hoard
+  decoration: the_exiles_hangrock
+  at: [-1142, 483]
+  facing: 49
+  height: 547
+- id: deco:drip1
+  room: room:hoard
+  decoration: the_exiles_hangrock
+  at: [-2347, 790]
+  facing: 201
+  height: 222
+- id: deco:drip2
+  room: room:hoard
+  decoration: the_exiles_hangrock2
+  at: [-1546, 825]
+  facing: 83
+  height: 540
+- id: deco:drip3
+  room: room:hoard
+  decoration: the_exiles_hangrock
+  at: [-1849, 864]
+  facing: 161
+  height: 458
+- id: deco:drip4
+  room: room:hoard
+  decoration: the_exiles_hangrock
+  at: [-1224, -319]
+  facing: 113
+  height: 411
+- id: deco:drip5
+  room: room:hoard
+  decoration: the_exiles_hangrock2
+  at: [-1514, 172]
+  facing: 14
+  height: 850
+- id: deco:drip6
+  room: room:hoard
+  decoration: the_exiles_hangrock
+  at: [-1240, 848]
+  facing: 88
+  height: 576
+- id: deco:drip7
+  room: room:hoard
+  decoration: the_exiles_hangrock
+  at: [-2010, -656]
+  facing: 34
+  height: 277
+- id: deco:drip8
+  room: room:hoard
+  decoration: the_exiles_hangrock
+  at: [-1609, 1117]
+  facing: 294
+  height: 264
+- id: deco:drip9
+  room: room:hoard
+  decoration: the_exiles_hangrock
+  at: [-2675, 154]
+  facing: 149
+  height: 230
+- id: deco:drip10
+  room: room:hoard
+  decoration: the_exiles_hangrock2
+  at: [-1570, -433]
+  facing: 97
+  height: 452
+- id: deco:drip11
+  room: room:hoard
+  decoration: the_exiles_hangrock
+  at: [-1147, 148]
+  facing: 39
+  height: 569
+- id: deco:drip12
+  room: room:hoard
+  decoration: the_exiles_hangrock2
+  at: [-1682, -131]
+  facing: 335
+  height: 891
+- id: deco:drip13
+  room: room:nest
+  decoration: the_exiles_hangrock
+  at: [-409, 1633]
+  facing: 210
+  height: 307
+- id: deco:oldribs
+  room: room:hoard
+  decoration: the_exiles_oldribs
+  at: [-2480, 690]
+  facing: 30
+- id: deco:cr1
+  room: room:hoard
+  decoration: the_exiles_crystals
+  at: [-2330, -650]
+  facing: 120
+- id: deco:cr2
+  room: room:hoard
+  decoration: the_exiles_crystals
+  at: [-2730, 180]
+  facing: 220
+- id: deco:bootpile
+  room: room:boots
+  decoration: the_exiles_bootheap
+  at: [980, 760]
+  facing: 270
+  floor_height: -96
+  inside: plat:bootpile
+- id: deco:sign
+  room: room:mouth
+  decoration: the_exiles_dutypost
+  at: [1560, 150]
+  facing: 0
+  floor_height: 0
+  inside: plat:sign
+lights:
+- id: light:l0
+  room: room:mouth
+  at: [1860, 20]
+  radius: 1000
+  color: [180, 176, 164]
+- id: light:l1
+  room: room:throat
+  at: [1100, 0]
+  radius: 600
+  color: [60, 55, 49]
+- id: light:l2
+  room: room:boots
+  at: [800, 660]
+  radius: 800
+  color: [93, 71, 44]
+- id: light:l3
+  room: room:crawl
+  at: [-200, 930]
+  radius: 600
+  color: [38, 71, 60]
+- id: light:l4
+  room: room:gullet
+  at: [900, 1420]
+  radius: 700
+  color: [66, 49, 33]
+- id: light:l5
+  room: room:nest
+  at: [-280, 1650]
+  radius: 900
+  color: [93, 66, 38]
+- id: light:l6
+  room: room:fall
+  at: [-1080, 1660]
+  radius: 700
+  color: [104, 82, 38]
+- id: light:l7
+  room: room:hoard
+  at: [-1500, 500]
+  radius: 1500
+  color: [126, 99, 44]
+- id: light:l8
+  room: room:hoard
+  at: [-2200, -200]
+  radius: 1400
+  color: [121, 88, 38]
+- id: light:l9
+  room: room:hoard
+  at: [-1300, -400]
+  radius: 1000
+  color: [110, 82, 38]
+- id: light:lcr
+  room: room:hoard
+  at: [-2560, -330]
+  radius: 900
+  color: [70, 60, 150]
+exits:
+- id: exit:out
+  room: room:mouth
+  wall: 2
+  size: [160, 224]
+  surface:
+    texture: dkwdr
+    size: [160, 208]
+  to: exit:ledge

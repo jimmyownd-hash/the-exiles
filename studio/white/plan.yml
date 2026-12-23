@@ -1,0 +1,29 @@
+format: 0
+level: L1
+pitch: 'Lord Alamar''s country: a dark warm valley, a crack of blue ice up through the wall of the high land, and on top a great bowl of snow round a frozen
+  lake. The tip of a drowned bell tower sticks out of the ice; the black tower looks down on it.'
+datum: sea_level
+spaces:
+- {id: 'zone:valley', name: The warm valley, kind: zone, purpose: The warm valley.}
+- {id: 'zone:springs', name: The hot springs, kind: zone, purpose: The hot springs.}
+- {id: 'zone:crack', name: The blue crack, kind: zone, purpose: The blue crack.}
+- {id: 'zone:ice', name: The frozen lake, kind: zone, purpose: The frozen lake.}
+- {id: 'zone:tower', name: The black tower, kind: zone, purpose: The black tower.}
+- {id: 'zone:glacier', name: The glacier, kind: zone, purpose: The glacier.}
+- {id: 'zone:village', name: The drowned village, kind: zone, purpose: The drowned village.}
+- {id: 'zone:peak', name: The astrologer's peak, kind: zone, purpose: The astrologer's peak.}
+- {id: 'water:spring1', name: Water, kind: water}
+- {id: 'water:spring2', name: Water, kind: water}
+links:
+- {id: 'link:valley', from: 'zone:valley', to: 'zone:crack', kind: path}
+- {id: 'link:crack', from: 'zone:crack', to: 'zone:ice', kind: path}
+- {id: 'link:avenue', from: 'zone:ice', to: 'zone:tower', kind: path}
+- {id: 'link:springs', from: 'zone:valley', to: 'zone:springs', kind: path}
+- {id: 'link:village', from: 'zone:ice', to: 'zone:village', kind: path}
+- {id: 'link:peak', from: 'zone:ice', to: 'zone:peak', kind: path}
+entrances:
+- {id: 'entrance:start', kind: arrival, space: 'zone:valley', facing: w}
+height_bands:
+- id: band:all
+  range: [0, 8160]
+sketch: {file: sketch.yml, grid: 512}

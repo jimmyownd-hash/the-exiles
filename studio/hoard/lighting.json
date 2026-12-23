@@ -1,0 +1,13 @@
+{
+  "world": "mm6",
+  "units_per_texel": 8,
+  "page_size": 2048,
+  "samples": 64,
+  "bounces": 3,
+  "light_size": 20,
+  "direct_scale": 1.32,
+  "bounce_scale": 2.6,
+  "ambient_scale": 0.8,
+  "max_lighting": 2.6,
+  "map": "dragon_hoard.blv"
+}

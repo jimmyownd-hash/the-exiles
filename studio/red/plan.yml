@@ -1,0 +1,32 @@
+format: 0
+level: L1
+pitch: 'Lord Slayer''s country: a river has sawn an S through red table land; the ogres'' town lies on the shelf of the inner bend, a warren of ridges behind
+  it belongs to the goblins, and in the south-east a black cone smokes.'
+datum: sea_level
+spaces:
+- {id: 'zone:north', name: The north rim, kind: zone, purpose: The north rim.}
+- {id: 'zone:town', name: 'Stonefoot, Lord Slayer''s town', kind: zone, purpose: 'Stonefoot, Lord Slayer''s town.'}
+- {id: 'zone:gorge', name: The gorge, kind: zone, purpose: The gorge.}
+- {id: 'zone:warrens', name: The warrens, kind: zone, purpose: The warrens.}
+- {id: 'zone:eastrim', name: The east rim, kind: zone, purpose: The east rim.}
+- {id: 'zone:cone', name: Old Grumbler, kind: zone, purpose: Old Grumbler.}
+- {id: 'zone:southrim', name: The south rim, kind: zone, purpose: The south rim.}
+- {id: 'zone:pyramid', name: The mesa of the pyramid, kind: zone, purpose: The mesa of the pyramid.}
+- {id: 'water:river', name: Water, kind: water}
+links:
+- {id: 'link:north', from: 'zone:north', to: 'zone:town', kind: path}
+- {id: 'link:landing', from: 'zone:town', to: 'zone:gorge', kind: path}
+- {id: 'link:riverside', from: 'zone:gorge', to: 'zone:gorge', kind: path}
+- {id: 'link:rim', from: 'zone:north', to: 'zone:eastrim', kind: path}
+- {id: 'link:cone', from: 'zone:eastrim', to: 'zone:cone', kind: path}
+- {id: 'link:west', from: 'zone:town', to: 'zone:pyramid', kind: path}
+- {id: 'link:southwest', from: 'zone:pyramid', to: 'zone:gorge', kind: path}
+- {id: 'link:southrim', from: 'zone:cone', to: 'zone:southrim', kind: path}
+- {id: 'link:warrens', from: 'zone:town', to: 'zone:warrens', kind: path}
+- {id: 'link:warrens2', from: 'zone:warrens', to: 'zone:north', kind: path}
+entrances:
+- {id: 'entrance:start', kind: arrival, space: 'zone:north', facing: s}
+height_bands:
+- id: band:all
+  range: [0, 8160]
+sketch: {file: sketch.yml, grid: 512}

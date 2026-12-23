@@ -1,0 +1,47 @@
+format: 0
+variables: []
+events:
+- {id: 'evt:exit', preset: exit, source: 'exit:up', title: Up to the bell and out on the ice}
+- id: evt:exit_inn
+  preset: exit
+  source: exit:tally
+  title: A cellar door with a chalk mark
+  effects:
+  - {qbit: 150246}
+  - {text: 'Somebody has kept a tally on the inside: ONE CASK, MONKS. ONE CASK, MONKS. ONE CASK, MONKS. It goes on for a hundred years.'}
+- id: evt:dorter
+  preset: door
+  source: door:dorter
+  title: The dormitory door
+  action: open
+  condition: {qbit: 150245}
+  locked_text: 'Bolted from inside. A small brass plate says: SLEEPERS ONLY. The watchmen see to it.'
+- {id: 'evt:chapter', preset: door, source: 'door:chapter', title: A heavy door, action: open}
+- id: evt:daybook
+  preset: script
+  source: deco:daybook
+  title: The abbot's day-book
+  effects:
+  - {lua: if clo_read then clo_read(1) end}
+- id: evt:chair
+  preset: script
+  source: deco:chair
+  title: The abbot's chair
+  effects:
+  - {lua: if clo_read then clo_read(2) end}
+- id: evt:lastbed
+  preset: script
+  source: deco:lastbed
+  title: The bed by the wall
+  effects:
+  - {lua: if clo_read then clo_read(3) end}
+- {id: 'evt:tomb', preset: text, source: 'plat:tomb', title: The newest stone, text: 'ODO, the last abbot. He counted three hundred and twelve in, and went back up the stair for the three hundred and thirteenth,
+    with a lantern, in the snow. That night the ice came. There is a second, very small stone beside it. It has a paw on it, and no name; only: 313.', window: true}
+- {id: 'evt:beds', preset: text, source: 'deco:bed00', title: 'A bed, made', text: 'The blanket is folded back at one corner, as for a child. It has been folded back every evening for three hundred years.',
+  window: true}
+- {id: 'evt:table', preset: text, source: 'deco:table0', title: A long table, text: 'Bowls, spoons, a crust. Three hundred and thirteen places are laid, and one of them is on the floor.', window: true}
+- {id: 'evt:hearth', preset: text, source: 'plat:hearth', title: The hearth, text: 'Ashes, quite cold. A board over it: THE ONLY FIRE IN THE HOUSE. ONE HOUR EACH. DO NOT STAND STILL IN THE WALKS AFTER DARK;
+    YOU WILL BE PUT TO BED.', window: true}
+- {id: 'evt:chest_library', preset: chest, source: 'chest:library', title: Chest}
+- {id: 'evt:chest_crypt', preset: chest, source: 'chest:crypt', title: Chest}
+- {id: 'evt:chest_cellar', preset: chest, source: 'chest:cellar', title: Chest}

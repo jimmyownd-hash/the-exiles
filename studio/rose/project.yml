@@ -1,0 +1,33 @@
+format: 0
+id: rosewood
+name: The Rosewood
+world: mm6
+kind: outdoor
+profile: odm
+new: true
+units: {plan_grid: 512}
+extent: {terrain_cells: 128}
+map_stats:
+  id: 9689
+  reference: oute3.odm
+  continent: 3
+  encounter_chance: 10
+  treasure_level: 6
+  trap_dice: 2
+  refill_days: 168
+  music: 37
+  slots:
+  - monster: Giant Spider
+    tier: 1
+    per_marker: [2, 3]
+    weight: 40
+  - monster: Pack Leader
+    tier: 1
+    per_marker: [2, 3]
+    weight: 30
+  - monster: Ruffian
+    tier: 1
+    per_marker: [2, 3]
+    weight: 30
+notes: 'Lady Lamanda''s country: red woods on steep banks with sunken ways between them, a town round one enormous tree, white basins of warm water stepping
+  down a hill, a lake with a long white bridge, and a sawmill that should not be there.'

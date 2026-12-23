@@ -1,0 +1,23 @@
+format: 0
+id: gateway
+name: Gateway
+world: mm6
+kind: outdoor
+profile: odm
+new: true
+units: {plan_grid: 512}
+extent: {terrain_cells: 128}
+map_stats:
+  id: 9686
+  reference: oute3.odm
+  continent: 3
+  encounter_chance: 10
+  treasure_level: 6
+  trap_dice: 2
+  refill_days: 168
+  music: 37
+  slots:
+    - {monster: Queen Dragonfly, tier: 1, per_marker: [2, 4], weight: 40}
+    - {monster: Giant Spider, tier: 1, per_marker: [2, 3], weight: 30}
+    - {monster: Dire Wolf Yearling, tier: 1, per_marker: [2, 4], weight: 30}
+notes: "Chapter 2 of The Exiles: the first map of the Heroes of Might and Magic campaign seen from the ground. A marsh in a bowl of mountains, a town no two houses of which are alike on a mound in the middle, two dragons on the crag behind it, and the people of four lords in the four passes."

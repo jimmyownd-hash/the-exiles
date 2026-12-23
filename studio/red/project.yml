@@ -1,0 +1,33 @@
+format: 0
+id: redgorge
+name: The Red Gorge
+world: mm6
+kind: outdoor
+profile: odm
+new: true
+units: {plan_grid: 512}
+extent: {terrain_cells: 128}
+map_stats:
+  id: 9691
+  reference: oute3.odm
+  continent: 3
+  encounter_chance: 10
+  treasure_level: 6
+  trap_dice: 2
+  refill_days: 168
+  music: 37
+  slots:
+  - monster: Goblin Shaman
+    tier: 1
+    per_marker: [2, 3]
+    weight: 40
+  - monster: Dire Wolf
+    tier: 1
+    per_marker: [2, 3]
+    weight: 30
+  - monster: Ogre
+    tier: 1
+    per_marker: [2, 3]
+    weight: 30
+notes: 'Lord Slayer''s country: a river has sawn an S through red table land; the ogres'' town lies on the shelf of the inner bend, a warren of ridges behind
+  it belongs to the goblins, and in the south-east a black cone smokes.'

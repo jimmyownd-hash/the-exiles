@@ -1,0 +1,40 @@
+format: 0
+level: L1
+pitch: 'Lady Lamanda''s country: red woods on steep banks with sunken ways between them, a town round one enormous tree, white basins of warm water stepping
+  down a hill, a lake with a long white bridge, and a sawmill that should not be there.'
+datum: sea_level
+spaces:
+- {id: 'zone:south', name: The south way, kind: zone, purpose: The south way.}
+- {id: 'zone:glade', name: The turning glade, kind: zone, purpose: The turning glade.}
+- {id: 'zone:tree', name: The great tree, kind: zone, purpose: The great tree.}
+- {id: 'zone:lake', name: The lake, kind: zone, purpose: The lake.}
+- {id: 'zone:isle', name: The island, kind: zone, purpose: The island.}
+- {id: 'zone:basins', name: The white basins, kind: zone, purpose: The white basins.}
+- {id: 'zone:mill', name: The sawmill, kind: zone, purpose: The sawmill.}
+- {id: 'zone:gully', name: The spiders' gully, kind: zone, purpose: The spiders' gully.}
+- {id: 'zone:heights', name: The heights, kind: zone, purpose: The heights.}
+- {id: 'water:lake', name: Water, kind: water}
+- {id: 'water:pool1', name: Water, kind: water}
+- {id: 'water:pool2', name: Water, kind: water}
+- {id: 'water:pool3', name: Water, kind: water}
+- {id: 'water:pool4', name: Water, kind: water}
+- {id: 'water:pool5', name: Water, kind: water}
+- {id: 'water:pool6', name: Water, kind: water}
+links:
+- {id: 'link:south', from: 'zone:south', to: 'zone:glade', kind: path}
+- {id: 'link:main', from: 'zone:glade', to: 'zone:tree', kind: path}
+- {id: 'link:east', from: 'zone:glade', to: 'zone:heights', kind: path}
+- {id: 'link:shore', from: 'zone:heights', to: 'zone:lake', kind: path}
+- {id: 'link:mill', from: 'zone:glade', to: 'zone:mill', kind: path}
+- {id: 'link:gully', from: 'zone:mill', to: 'zone:gully', kind: path}
+- {id: 'link:gully2', from: 'zone:gully', to: 'zone:tree', kind: path}
+- {id: 'link:lake1', from: 'zone:tree', to: 'zone:lake', kind: path}
+- {id: 'link:lake2', from: 'zone:tree', to: 'zone:lake', kind: path}
+- {id: 'link:up', from: 'zone:tree', to: 'zone:basins', kind: path}
+- {id: 'link:isle', from: 'zone:lake', to: 'zone:isle', kind: path}
+entrances:
+- {id: 'entrance:start', kind: arrival, space: 'zone:south', facing: n}
+height_bands:
+- id: band:all
+  range: [0, 8160]
+sketch: {file: sketch.yml, grid: 512}

@@ -285,4 +285,26 @@ def wrack():   # the tide line
     for i in range(9): lump(('green', 'bark', 'green')[i % 3], -118 + 29 * i + g.uniform(-9, 9), g.uniform(-20, 20) + 14 * math.sin(i * .8), -6, g.uniform(16, 32), g.uniform(9, 18), g.uniform(9, 14), 520 + i, 8, 40)
     for i in range(12): lump(('bone', 'linen', 'straw')[i % 3], g.uniform(-120, 120), g.uniform(-40, 30), -1, g.uniform(4, 8), g.uniform(3, 7), g.uniform(3, 6), 540 + i, 6, 20)
     beamx('grey', (-70, -24, 3), (-14, -36, 5), 3); beamx('grey', (40, 22, 3), (96, 10, 6), 3.4)
+# ---- chapter 2 (port400.py gives them their rows, after everybody else's numbers)
+T.update({'needle': lambda: lin(256, 256, (38, 62, 50), 91, 40, 5, .9), 'snowy': lambda: stone(256, 256, 92, (226, 234, 242))})
+def _pine(seed, H, R, tiers, bare=0):
+    g = random.Random(seed); drum('m', 'bark', 0, 0, -40, [(0, 15), (H * .5 + 40, 9), (H + 34, 2)], n=7, tile=110)
+    for k in range(tiers):
+        u = k / (tiers - 1); z = H * (.16 + .74 * u); r = R * (1 - u) ** .85 + 16; h = H * .24 * (1 - .45 * u); n = 11; ph = g.uniform(0, 6)
+        tip = V(g.uniform(-3, 3), g.uniform(-3, 3), z + h)
+        rim = [V(r * (1.0 if q % 2 else .70) * g.uniform(.9, 1.1) * math.cos(ph + math.pi * q / n), r * (1.0 if q % 2 else .70) * g.uniform(.9, 1.1) * math.sin(ph + math.pi * q / n), z - (r * .30 if q % 2 else r * .12)) for q in range(2 * n)]
+        for q in range(2 * n):
+            a, b = rim[q], rim[(q + 1) % (2 * n)]; m = (a + b) / 2; out = V(m[0], m[1], r * .5); s0 = g.uniform(.35, .62)
+            a2, b2 = tip + (a - tip) * s0, tip + (b - tip) * s0
+            face('m', 'snowy', [tip, a2, b2], out, None, 80); face('m', 'needle', [a2, a, b, b2], out, None, 80); face('m', 'needle', [tip - V(0, 0, h * .5), b, a], V(m[0], m[1], -r), None, 80)
+            if q % 2 and not bare: lump('snowy', a[0] * .8, a[1] * .8, a[2] + r * .10, r * .15, r * .15, r * .07, 600 + seed * 40 + k * 23 + q, 6, 60)
+@prop()
+def snowpine(): _pine(1, 620, 190, 6); COL['snowpine'] = [(-14, 14, -14, 14, -40, 500)]
+@prop()
+def snowfir(): _pine(2, 860, 175, 8); COL['snowfir'] = [(-15, 15, -15, 15, -40, 700)]
+@prop()
+def snowsap(): _pine(3, 300, 105, 4); COL['snowsap'] = [(-9, 9, -9, 9, -40, 240)]
+COL.update(counter=[(-164, 164, -34, 34, 0, 88)], desk=[(-50, 50, -32, 32, 0, 60)], dicetable=[(-108, 108, -60, 60, 0, 64)], quintain=[(-14, 14, -14, 14, 0, 150)], trough=[(-62, 62, -30, 30, 0, 40)])
+exec(open(HERE + '/tools/props_ch2.py', encoding='utf-8').read())
+GATE = ('snowpine', 'snowfir', 'snowsap') + CH2
 WILD = ['palis', 'hidetent', 'totem', 'spit', 'bcage', 'warflag', 'snest', 'shed', 'serpidol', 'leanto', 'loot', 'lookpost', 'hullribs', 'reedhut', 'fishrack', 'bookpost', 'perch', 'oldgun', 'upboat', 'pithead', 'orecart', 'oreheap', 'sawbuck', 'logstack', 'plankpile', 'ventcone', 'crust', 'wattle', 'thorn', 'reedwall', 'wreckwall', 'screen', 'bedroll', 'washline', 'drift', 'wrack']

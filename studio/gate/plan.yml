@@ -1,0 +1,34 @@
+format: 0
+level: L1
+pitch: "The heart of the island. Four passes come down from four corners into a marsh; in the marsh a mound, on the mound a town that every passing lord has built a house in and none has kept; behind the town a crag with two dragons asleep on it."
+datum: sea_level
+spaces:
+  - {id: zone:town, name: Gateway, kind: zone, purpose: "The town in the middle. No spawns."}
+  - {id: zone:marsh, name: The marsh, kind: zone, purpose: "Round the mound: water, reeds, eels."}
+  - {id: zone:crag, name: The dragons' crag, kind: zone, purpose: "West of the town: the way up, the ledge, the cave."}
+  - {id: zone:southeast, name: Ironfist's picket, kind: zone, purpose: "Where the party comes in."}
+  - {id: zone:northeast, name: The sorceress's grove, kind: zone, purpose: "Lady Lamanda's people."}
+  - {id: zone:northwest, name: The warlock's tower, kind: zone, purpose: "Lord Alamar's apprentice."}
+  - {id: zone:southwest, name: The barbarian camp, kind: zone, purpose: "Lord Slayer's people."}
+  - {id: zone:trail, name: The high trail, kind: zone, purpose: "From the grove to the tower over the north mountains."}
+  - {id: zone:hollow, name: The hollow, kind: zone, purpose: "Behind the reeds in the south: nobody guards it."}
+  - {id: water:lake1, name: The lake, kind: water}
+  - {id: water:lake2, name: The lake, kind: water}
+  - {id: water:tarn, name: The lake, kind: water}
+links:
+  - {id: link:se, from: zone:southeast, to: zone:town, kind: road}
+  - {id: link:ne, from: zone:northeast, to: zone:town, kind: path}
+  - {id: link:nw, from: zone:northwest, to: zone:town, kind: path}
+  - {id: link:sw, from: zone:southwest, to: zone:town, kind: path}
+  - {id: link:sw2, from: zone:crag, to: zone:town, kind: path}
+  - {id: link:ne2, from: zone:northeast, to: zone:town, kind: path}
+  - {id: link:nw2, from: zone:northwest, to: zone:town, kind: path}
+  - {id: link:west, from: zone:crag, to: zone:town, kind: path}
+  - {id: link:ring_n, from: zone:marsh, to: zone:marsh, kind: path}
+  - {id: link:ring_e, from: zone:marsh, to: zone:marsh, kind: path}
+  - {id: link:ring_s, from: zone:marsh, to: zone:marsh, kind: path}
+entrances:
+  - {id: entrance:start, kind: arrival, space: zone:southeast, facing: w}
+height_bands:
+  - {id: band:all, range: [0, 8160]}
+sketch: {file: sketch.yml, grid: 512}

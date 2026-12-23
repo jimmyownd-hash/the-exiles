@@ -1,0 +1,67 @@
+format: 0
+sectors:
+  room:boots: 1
+  room:crawl: 2
+  room:fall: 3
+  room:gullet: 4
+  room:hoard: 5
+  room:mouth: 6
+  room:nest: 7
+  room:throat: 8
+events:
+  evt:bootpile: 3
+  evt:chest_hoard: 6
+  evt:chest_nest: 5
+  evt:contract: 4
+  evt:exit: 1
+  evt:sign: 2
+  evt:studio_peaceful_groups: 7
+containers:
+  chest:hoard: 1
+  chest:nest: 0
+decorations:
+  deco:bootpile: 43
+  deco:coin0: 0
+  deco:coin1: 1
+  deco:coin10: 10
+  deco:coin11: 11
+  deco:coin12: 12
+  deco:coin2: 2
+  deco:coin3: 3
+  deco:coin4: 4
+  deco:coin5: 5
+  deco:coin6: 6
+  deco:coin7: 7
+  deco:coin8: 8
+  deco:coin9: 9
+  deco:coinf0: 13
+  deco:coinf1: 14
+  deco:coinf2: 15
+  deco:cr0: 25
+  deco:cr1: 41
+  deco:cr2: 42
+  deco:d0: 16
+  deco:d1: 17
+  deco:d2: 18
+  deco:d3: 19
+  deco:d4: 20
+  deco:d5: 21
+  deco:drip0: 26
+  deco:drip1: 27
+  deco:drip10: 36
+  deco:drip11: 37
+  deco:drip12: 38
+  deco:drip13: 39
+  deco:drip2: 28
+  deco:drip3: 29
+  deco:drip4: 30
+  deco:drip5: 31
+  deco:drip6: 32
+  deco:drip7: 33
+  deco:drip8: 34
+  deco:drip9: 35
+  deco:gc0: 23
+  deco:gc1: 24
+  deco:nesteggs: 22
+  deco:oldribs: 40
+  deco:sign: 44

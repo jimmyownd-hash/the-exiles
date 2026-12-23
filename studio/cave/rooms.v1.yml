@@ -1,0 +1,80 @@
+format: 0
+themes:
+  - id: theme:cave
+    wall: {texture: d2ceil4, size: [256, 256]}
+    floor: {texture: D2flor5, size: [128, 128]}
+    ceiling: {texture: d2ceil4, size: [256, 256]}
+    notes: "The rock of MM6's own caves (Goblinwatch, the Abandoned Temple)."
+defaults: {theme: theme:cave, ambient: 12}
+rooms:
+  - id: room:mouth
+    name: The mouth
+    outline: [[0, -320], [256, -512], [832, -544], [1280, -384], [1280, 384], [896, 544], [320, 512], [0, 320]]
+    floor: 0
+    ceiling: 416
+    ambient: 20
+  - id: room:throat
+    name: The throat
+    path: [[1344, 0, 0], [1856, 0, -96], [2368, 256, -192], [2880, 256, -256]]
+    floor: 0
+    ceiling: 288
+    section: {outline: [[-96, 0], [96, 0], [160, 128], [96, 288], [-96, 288], [-160, 128]]}
+  - id: room:hall
+    name: The web hall
+    outline: [[2944, -128], [3200, -640], [3968, -640], [4480, -384], [4480, 640], [4096, 1024], [3328, 1024], [2944, 640]]
+    floor: -256
+    ceiling: 192
+    pillars:
+      - {outline: [[3584, 64], [3776, 0], [3904, 192], [3712, 320]]}
+    levels:
+      - {id: level:hall_ledge, outline: [[3072, 480], [3456, 480], [3520, 768], [3392, 928], [3136, 800]], floor: -128, notes: "A rock shelf over the hall: the dead scout's last stand."}
+      - {id: level:hall_pit, outline: [[4096, -288], [4256, -256], [4256, -32], [4144, 16], [4064, -112]], floor: -352, bank: 128, notes: "A web-choked hollow."}
+    flights:
+      - {from: [3264, 240], to: [3264, 480], width: 160}
+  - id: room:store_way
+    name: The store passage
+    path: [[3712, 1088, -256], [3712, 1600, -160]]
+    floor: -256
+    ceiling: 0
+    section: {outline: [[-80, 0], [80, 0], [128, 112], [80, 256], [-80, 256], [-128, 112]]}
+  - id: room:store
+    name: The grain store
+    outline: [[3264, 1664], [4160, 1664], [4352, 1920], [4224, 2496], [3520, 2560], [3200, 2240]]
+    floor: -160
+    ceiling: 224
+    platforms:
+      - {id: plat:grain, at: [3776, 2336], size: [128, 96], rise: 72, surface: {texture: cr64, size: [64, 64]}, notes: "The crate with the lord's sealed sack."}
+      - {id: plat:crate_a, at: [3936, 2336], size: [96, 96], rise: 64, surface: {texture: cr64, size: [64, 64]}}
+      - {id: plat:crate_b, at: [3456, 2144], size: [96, 96], rise: 64, surface: {texture: cr64, size: [64, 64]}}
+  - id: room:descent
+    name: The descent
+    path: [[4544, 128, -256], [5056, 128, -400], [5568, -128, -560], [6080, -128, -640]]
+    floor: -256
+    ceiling: 32
+    section: {outline: [[-112, 0], [112, 0], [176, 128], [112, 288], [-112, 288], [-176, 128]]}
+  - id: room:lair
+    name: The Spider Mother's lair
+    outline: [[6144, -512], [6528, -1152], [7424, -1280], [8192, -896], [8320, 0], [8064, 832], [7296, 1152], [6528, 1024], [6144, 384]]
+    floor: -640
+    ceiling: 64
+    pillars:
+      - {outline: [[6912, -448], [7168, -512], [7232, -256], [7040, -192]]}
+      - {outline: [[7360, 384], [7616, 320], [7680, 576], [7424, 640]]}
+    levels:
+      - {id: level:lair_pit, outline: [[6912, -32], [7232, 0], [7264, 160], [7104, 320], [6848, 288], [6688, 96]], floor: -768, bank: 144, notes: "The Spider Mother's nest, a hollow in the middle of the lair."}
+      - {id: level:lair_gallery, outline: [[7808, -512], [8128, -448], [8192, 0], [8000, 448], [7808, 384]], floor: -448, notes: "The high shelf where her hoard lies."}
+    flights:
+      - {from: [7488, -64], to: [7808, -64], width: 192}
+  - id: room:nook
+    name: The hidden nook
+    outline: [[3328, -1280], [3840, -1280], [3968, -1024], [3840, -704], [3328, -704]]
+    floor: -256
+    ceiling: 0
+openings:
+  - {id: open:mouth_throat, from: room:mouth, to: room:throat, link: link:mouth_throat, shape: section}
+  - {id: open:throat_hall, from: room:throat, to: room:hall, link: link:throat_hall, shape: section}
+  - {id: open:hall_store_way, from: room:hall, to: room:store_way, link: link:hall_store_way, shape: section}
+  - {id: open:store_way_store, from: room:store_way, to: room:store, link: link:store_way_store, shape: section}
+  - {id: open:hall_descent, from: room:hall, to: room:descent, link: link:hall_descent, shape: section}
+  - {id: open:descent_lair, from: room:descent, to: room:lair, link: link:descent_lair, shape: section}
+  - {id: open:hall_nook, from: room:hall, to: room:nook, link: link:hall_nook, width: 128, height: 192}

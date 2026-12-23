@@ -3,7 +3,7 @@
 import json, re
 def _extract():
     S = set()
-    for f in ['out/mods/the_exiles/maps/pillarpass.lua', 'out/mods/the_exiles/maps/foothillcave.lua', 'out/mods/the_exiles/maps/unsworn_hideout.lua', 'out/mods/the_exiles/maps/dragoon_stable.lua', 'out/mods/the_exiles/maps/shepherds_fold.lua']:
+    for f in ['out/mods/the_exiles/maps/pillarpass.lua', 'out/mods/the_exiles/maps/foothillcave.lua', 'out/mods/the_exiles/maps/unsworn_hideout.lua', 'out/mods/the_exiles/maps/dragoon_stable.lua', 'out/mods/the_exiles/maps/shepherds_fold.lua'] + [f for f in ('out/mods/the_exiles/maps/gateway.lua', 'out/mods/the_exiles/maps/rosewood.lua', 'out/mods/the_exiles/maps/whitereach.lua', 'out/mods/the_exiles/maps/redgorge.lua', 'out/mods/the_exiles/maps/sunken_cloister.lua', 'out/mods/the_exiles/maps/dragon_hoard.lua') if __import__('os').path.exists(f)]:
         t = open(f, encoding='utf-8').read()
         for m in re.finditer(r'"((?:[^"\\]|\\.)*)"', t):
             x = m.group(1)
@@ -250,7 +250,7 @@ ZH = {
 }
 import os
 if os.path.exists('studio/hideout/hideout_zh.json'): ZH.update(json.load(open('studio/hideout/hideout_zh.json', encoding='utf-8')))
-for _f in ('studio/stable/zh.json', 'studio/fold/zh.json', 'zh50.json'):
+for _f in ('studio/stable/zh.json', 'studio/fold/zh.json', 'studio/gate/zh.json', 'studio/rose/zh.json', 'studio/white/zh.json', 'studio/red/zh.json', 'studio/cloister/zh.json', 'studio/hoard/zh.json', 'zh50.json'):
     if os.path.exists(_f): ZH.update(json.load(open(_f, encoding='utf-8')))
 missing = [s for s in d['todo'] if s not in ZH and s.replace('\\"', '"') not in ZH]
 assert not missing, missing

@@ -349,7 +349,7 @@ _rep('followers: 1, map_timers: 1}', 'followers: 1, map_timers: 1, npc_dialogue:
 _m = re.sub(r'description: >-\n(?:  .*\n)+', '''description: >-
   A story mod for the Might and Magic VI world. The Seer near Castle Ironfist sends the party back to the first year
   after Lord Ironfist came to Enroth. As his vanguard they help the exiles settle in the valley, join three companies
-  and see what became of them. Based on the letters in the Heroes of Might and Magic manual. Not for the registry.
+  and see what became of them. Based on the letters in the Heroes of Might and Magic manual.
 ''', _m, count=1)
 open(M + 'mod.yml', 'w', encoding='utf-8').write(_m)
 json.dump(ZH, open('/tmp/exiles_zh.json', 'w', encoding='utf-8'), ensure_ascii=False)

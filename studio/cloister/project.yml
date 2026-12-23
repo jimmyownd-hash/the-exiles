@@ -1,0 +1,27 @@
+format: 0
+id: sunken_cloister
+name: The Sunken Cloister
+world: mm6
+kind: indoor
+profile: dungeon
+units: {plan_grid: 512, snap: 8}
+map_stats:
+  id: 9687
+  reference: 6t1.blv
+  slots:
+    - {monster: Skeleton Knight, tier: 1, per_marker: [2, 3], weight: 60}
+    - {monster: Evil Spirit, tier: 1, per_marker: [1, 2], weight: 40}
+neighbours:
+  - id: exit:bell
+    to: whitereach.odm
+    kind: door
+    arrival: [-3328, 2560, 1870]
+    arrival_hint: On the ice before the bell tower.
+    direction: 270
+  - id: exit:inn
+    to: whitereach.odm
+    kind: door
+    arrival: [-13000, -11700, 1990]
+    arrival_hint: Behind the Last Candle.
+    direction: 270
+notes: "Chapter 2 of The Exiles: a cloister at the bottom of a frozen lake. Its stone watchmen have been counting for three hundred years."

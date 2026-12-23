@@ -1,0 +1,7 @@
+format: 0
+sky_theme: frozen
+sky: 6sky10
+fog: {weak_distance: 9000, strong_distance: 36000}
+notes: The same yellow sun as Pillar Pass.
+flags: {always_foggy: true}
+precipitation: snow

@@ -159,7 +159,7 @@ def _kinds(rows):
                        earth_resistance=31, mind_resistance=32, spirit_resistance=33, body_resistance=34, light_resistance=35, dark_resistance=36, physical_resistance=37, special=38).items(): s[k] = _v(c[i])
       for _k in ('attack1_missile', 'attack2_missile'):
           if s[_k] == 'Dagger': s[_k] = 'MM9Knife'   # the thrown knife a mod may name
-      s.update(hp=_hp, experience=s['experience'] * 3, hostility=4, **_more); _st.append(s)
+      s.update(dict(dict(hp=_hp, experience=s['experience'] * 3, hostility=4), **_more)); s['ai_type'] = {'Suicidal': 'Suicide', 'Aggressive': 'Aggress'}.get(s['ai_type'], s['ai_type']); _st.append(s)
       _de.append({'number': _num, 'internal_name': pic, 'height': round(int(d[2]) * _big), 'radius': round(int(d[3]) * min(_big, 1.15)), 'movement_speed': _v(d[4]), 'attack_sound': _v(d[7]), 'death_sound': _v(d[8]), 'wince_sound': _v(d[9]), 'aware_sound': _v(d[10]),
                   **dict(zip(('sprite_standing', 'sprite_walking', 'sprite_attack_melee', 'sprite_attack_ranged', 'sprite_hit', 'sprite_dying', 'sprite_dead', 'sprite_bored'), d[11:19])), 'inspect_y_offset': _v(d[19]), 'inspect_attack_chance': _v(d[20]), 'hit_material': d[22]})
       a = dict(_actors[c[2]]); a.pop('scale_reference', None); a['descriptor'] = pic; a['scale'] = round(a['scale'] * _big, 2); _ac.append(a)

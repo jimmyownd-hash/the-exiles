@@ -1,0 +1,23 @@
+{
+  "world": "mm6",
+  "map": "gateway.odm",
+  "azimuth": 315,
+  "elevation": 45,
+  "samples": 64,
+  "sun_energy": 2.6,
+  "sky_energy": 0.35,
+  "units_per_texel": 32,
+  "building_page_size": 1024,
+  "terrain_size": 1024,
+  "decoration_shadows": true,
+  "preview_position": [
+    0,
+    16000,
+    3400
+  ],
+  "preview_target": [
+    0,
+    19000,
+    3000
+  ]
+}

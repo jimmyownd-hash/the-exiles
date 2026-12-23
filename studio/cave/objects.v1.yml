@@ -1,0 +1,54 @@
+format: 0
+start:
+  room: room:mouth
+  at: [192, 0]
+  facing: e
+doors:
+  - {id: door:nook, opening: open:hall_nook, secret: true, surface: {texture: d2ceil4, size: [256, 256]}, notes: "A slab of the cave's own rock."}
+lights:
+  - {id: light:mouth, room: room:mouth, radius: 1200, color: [200, 205, 190], notes: Daylight from the mouth.}
+  - {id: light:hall_a, room: room:hall, offset: [-320, 256], radius: 900, color: [120, 150, 110], notes: Fungus glow.}
+  - {id: light:hall_b, room: room:hall, offset: [384, -256], radius: 800, color: [120, 150, 110]}
+  - {id: light:store, room: room:store, radius: 800, color: [150, 150, 110]}
+  - {id: light:lair_a, room: room:lair, offset: [-640, 0], radius: 1100, color: [110, 140, 120]}
+  - {id: light:lair_b, room: room:lair, offset: [640, 128], radius: 1100, color: [150, 110, 110], notes: A dull red by the hoard.}
+  - {id: light:nook, room: room:nook, radius: 500, color: [160, 150, 110]}
+chests:
+  - {id: chest:hoard, room: room:lair, at: [8064, -64], kind: ch1, treasure_level: 2, random_items: 4, gold: 300}
+  - {id: chest:cache, room: room:nook, offset: [0, -192], kind: ch1, treasure_level: 2, random_items: 3, gold: 200}
+monsters:
+  - {id: mon:mother, room: room:lair, monster: 636, at: [6976, 144], facing: w, group: 71, hostile: true, hp: 150, name: Spider Mother}
+  - {id: mon:brood_a, room: room:lair, monster: 635, at: [7936, -320], facing: w, group: 71, hostile: true}
+  - {id: mon:brood_b, room: room:lair, monster: 635, at: [7936, 224], facing: w, group: 71, hostile: true}
+spawns:
+  - {id: spawn:mouth_bats_a, room: room:mouth, offset: [128, 192], slot: 1}
+  - {id: spawn:mouth_bats_b, room: room:mouth, offset: [256, -192], slot: 1}
+  - {id: spawn:hall_spiders_a, room: room:hall, at: [3712, 704], slot: 3}
+  - {id: spawn:hall_spiders_b, room: room:hall, at: [4160, 320], slot: 3}
+  - {id: spawn:hall_spiders_c, room: room:hall, at: [3648, -384], slot: 3}
+  - {id: spawn:hall_cobras_a, room: room:hall, at: [3264, -64], slot: 2}
+  - {id: spawn:hall_cobras_b, room: room:hall, at: [4176, -64], slot: 2}
+  - {id: spawn:store_spiders, room: room:store, offset: [128, 128], slot: 3}
+  - {id: spawn:store_cobras, room: room:store, offset: [-192, 256], slot: 2}
+  - {id: spawn:descent_bats, room: room:descent, at: [5056, 128], slot: 1}
+  - {id: spawn:descent_bats_b, room: room:descent, at: [5568, -128], slot: 1}
+  - {id: spawn:lair_spiders_a, room: room:lair, at: [6592, -512], slot: 3}
+  - {id: spawn:lair_spiders_b, room: room:lair, at: [6720, 640], slot: 3}
+  - {id: spawn:lair_cobras, room: room:lair, at: [7360, -896], slot: 2}
+  - {id: spawn:lair_cobras_b, room: room:lair, at: [7104, 832], slot: 2}
+  - {id: spawn:item_hall, room: room:hall, at: [4192, -96], kind: item, treasure_level: 1}
+  - {id: spawn:item_scout, room: room:hall, at: [3232, 672], kind: item, treasure_level: 2}
+  - {id: spawn:item_store, room: room:store, offset: [256, -128], kind: item, treasure_level: 1}
+  - {id: spawn:item_lair_a, room: room:lair, at: [7120, 112], kind: item, treasure_level: 1}
+  - {id: spawn:item_lair_b, room: room:lair, at: [7936, -640], kind: item, treasure_level: 2}
+decorations:
+  - {id: deco:scout, room: room:hall, decoration: dec05, at: [3296, 736]}
+  - {id: deco:bones_hall, room: room:hall, decoration: dec19, at: [4128, -160]}
+  - {id: deco:bones_lair_a, room: room:lair, decoration: dec19, at: [7744, 320]}
+  - {id: deco:bones_lair_b, room: room:lair, decoration: dec19, at: [6464, 0]}
+  - {id: deco:skulls_lair, room: room:lair, decoration: dec19, at: [7936, 352]}
+  - {id: deco:keg, room: room:store, decoration: smlbarel, at: [3936, 1856]}
+  - {id: deco:mushroom_a, room: room:mouth, decoration: mushrm01, at: [960, 384]}
+  - {id: deco:mushroom_b, room: room:hall, decoration: mushrm02, at: [3072, 128]}
+exits:
+  - {id: exit:mouth, room: room:mouth, wall: west, to: exit:pass}

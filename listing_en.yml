@@ -1,9 +1,11 @@
 # How the mod shows on the Mods screen (schema: openyamm-studio/schema/listing.schema.json).
-summary: "Go back to Lord Ironfist's first year in Enroth and help the exiles from Varn settle in a mountain valley."
+summary: "Go back to Lord Ironfist's first two years in Enroth: settle the exiles, then get four lords under one flag."
 description: |
   Near Castle Ironfist the Seer's acolyte sends the party back to the year Lord Morglin Ironfist came through the gate.
 
   As his vanguard you help the exiles' camp take root, and may join the Shadow Guild, the Dragoons and the Brotherhood of Shepherds and rise to their highest rank.
+
+  Chapter two goes west, to a small town with no lord and four who want it. Visit them in the Rosewood, the White Reach and the Red Gorge, then go down under a frozen lake and into a dragons' hoard.
 
   Needs OpenYAMM 3.29 or newer and the Might and Magic VI world. Saves made with 0.5.0 or later go on.
 adds:
@@ -13,6 +15,9 @@ adds:
   - "A main story, side quests, three guilds and the end of the first chapter"
   - "Three guild sets of four pieces, and five leaders with camps and ways of fighting of their own"
   - "Small finds in the wild: shells, pearls, letters in bottles, and a favour for a child"
+  - "Chapter two: Gateway, the Rosewood, the White Reach and the Red Gorge, four outdoor maps"
+  - "Two more dungeons: the Sunken Cloister and the Dragons' Hoard"
+  - "A second ending: the night of four flags"
   - "Chinese translation"
 tags: [quest, map, dungeon, translation]
 preview: listing/preview.png

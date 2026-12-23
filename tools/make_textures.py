@@ -228,7 +228,7 @@ def stars(n=512, seed=71):
         cv2.circle(a, (x, y), 4, (255, 246, 214), -1, cv2.LINE_AA)
     for l in (((92, 118), (180, 392)), ((358, 70), (410, 330)), ((92, 118), (358, 70))): cv2.line(a, l[0], l[1], (72, 74, 120), 1, cv2.LINE_AA)
     return a
-save('stars', stars())
+save('stars', stars()); save('vault', stars(512, 73) * np.array((.8, .62, .5), np.float32))
 def damask(base, ink, gold, seed=81, n=512, motif='eye'):
     im = np.array(base, np.float32) * (.75 + .45 * noise(n, n, 60, 60, seed))[..., None]; im = np.broadcast_to(im, (n, n, 3)).copy()
     for cx, cy in ((128, 128), (384, 384), (384, 128), (128, 384)):
@@ -244,3 +244,103 @@ def damask(base, ink, gold, seed=81, n=512, motif='eye'):
     return im
 save('vdam', damask((58, 34, 78), (98, 62, 124), (206, 162, 78))); save('gdam', damask((38, 58, 44), (62, 92, 66), (206, 162, 78), 91, motif='star'))
 
+def ice(n=512, seed=95):   # the lake from below: light in it, cracks across it; it repeats
+    r = np.random.default_rng(seed); P_ = r.random((14, 2)) * n; yy, xx = np.mgrid[0:n, 0:n].astype(np.float32); d0 = np.full((n, n), 1e9, np.float32); d1 = d0.copy(); wx = xx + 18 * np.sin(yy / n * 2 * np.pi * 2); wy = yy + 18 * np.sin(xx / n * 2 * np.pi * 3)
+    for x, y in P_: q = np.hypot((wx - x + n / 2) % n - n / 2, (wy - y + n / 2) % n - n / 2); d1 = np.minimum(d1, np.maximum(q, d0)); d0 = np.minimum(d0, q)
+    a = pn(n, 60, 400, seed); c = np.exp(-(d1 - d0) / 2.2)[..., None]
+    return np.array((34, 74, 92), np.float32) * (.35 + 1.0 * a)[..., None] + c * np.array((62, 66, 64))
+# ---- chapter 2's dungeons: a house of pale stone under a lake, and a cave with three hundred years of wages in it. All of them repeat.
+def pn(n, lo, hi, seed, flat=1.0):   # periodic noise with features between lo and hi pixels, 0..1; flat > 1: drawn out sideways
+    f = np.fft.fft2(np.random.default_rng(seed).normal(size=(n, n))); ky = np.fft.fftfreq(n)[:, None] / flat; kx = np.fft.fftfreq(n)[None]; k = np.hypot(kx * flat if flat > 1 else kx, ky * flat if flat > 1 else ky) + 1e-9
+    f *= np.where((k > 1 / hi) & (k < 1 / lo), k ** -1.3, 0); a = np.fft.ifft2(f).real.astype(np.float32); return np.clip(.5 + a / (a.std() * 5), 0, 1)
+def relief(h, k): return 1 + k * np.clip((h - np.roll(np.roll(h, 1, 0), 1, 1)) * 14, -1, 1)   # lit from above left
+def ashlar(n=512, seed=300, rows=4):
+    r = np.random.default_rng(seed); H = np.zeros((n, n), np.float32); tone = np.ones((n, n, 3), np.float32); rh = n // rows; fine = pn(n, 3, 40, seed); big = pn(n, 60, 300, seed + 1)
+    for k in range(rows):
+        cuts = sorted((np.array([0, .29, .55, .80]) + r.uniform(-.03, .03, 4) + (.13 if k % 2 else 0)) % 1.0)
+        for i, c in enumerate(cuts):
+            x0 = int(c * n); x1 = int((cuts[(i + 1) % 4] + (1 if i == 3 else 0)) * n); xs = np.arange(x0, x1) % n; w = x1 - x0; ys = np.arange(k * rh, (k + 1) * rh)
+            dx = np.minimum(np.arange(w), w - 1 - np.arange(w))[None]; dy = np.minimum(np.arange(rh), rh - 1 - np.arange(rh))[:, None]; e = np.minimum(dx, dy).astype(np.float32) + 5 * fine[np.ix_(ys, xs)] - 2.5
+            H[np.ix_(ys, xs)] = np.clip((e - 1) / 6, 0, 1); t = r.uniform(.84, 1.08); tone[np.ix_(ys, xs)] = np.array((t, t * r.uniform(.985, 1.02), t * r.uniform(.97, 1.05)))
+    im = np.array((92, 94, 98), np.float32) * tone * (.74 + .26 * fine + .34 * big)[..., None]; im *= relief(cv2.GaussianBlur(H, (0, 0), 1.6) * .5 + fine * .10, .2)[..., None]; im = im * (.42 + .58 * H)[..., None]
+    y = np.arange(n) % rh; frost = np.clip(1 - np.abs(y - (rh - 8)) / 22, 0, 1)[:, None] * np.clip((big - .38) * 4, 0, 1) * (.5 + .8 * fine); return im * (1 - .55 * frost[..., None]) + np.array((150, 172, 186), np.float32) * .55 * frost[..., None]
+save('ice', ice()); save('abst', ashlar())
+def flags(n=512, seed=310):
+    r = np.random.default_rng(seed); g = 4; P_ = (np.stack(np.meshgrid(np.arange(g), np.arange(g)), -1).reshape(-1, 2) + .5 + r.uniform(-.2, .2, (g * g, 2))) * n / g; yy, xx = np.mgrid[0:n, 0:n].astype(np.float32); d0 = np.full((n, n), 1e9, np.float32); d1 = d0.copy(); who = np.zeros((n, n), int)
+    for i, (x, y) in enumerate(P_):   # slabs: a blocky distance keeps the joints straight
+        a = np.abs((xx - x + n / 2) % n - n / 2); b = np.abs((yy - y + n / 2) % n - n / 2); q = np.maximum(a, b) + .25 * np.minimum(a, b); nw = q < d0; d1 = np.where(nw, d0, np.minimum(d1, q)); who[nw] = i; d0 = np.minimum(d0, q)
+    fine = pn(n, 3, 36, seed + 1); big = pn(n, 50, 260, seed + 2); H = np.clip((d1 - d0 + 5 * fine - 5) / 9, 0, 1); t = r.uniform(.82, 1.12, g * g)[who]
+    im = np.array((66, 68, 74), np.float32) * (t * (.7 + .3 * fine + .35 * big))[..., None] * relief(cv2.GaussianBlur(H, (0, 0), 1.6) * .5 + fine * .1, .2)[..., None]; im = im * (.36 + .64 * H)[..., None]; j = np.clip(1 - H, 0, 1) * np.clip((big - .42) * 5, 0, 1); return im * (1 - .5 * j[..., None]) + np.array((120, 138, 150), np.float32) * .5 * j[..., None]
+save('abfl', flags())
+def trim(n=256, seed=320):   # dressed stone: a soft roll at each side, a fine joint every 128
+    fine = pn(n, 3, 30, seed); big = pn(n, 30, 200, seed + 1); x = np.abs(np.arange(n) / n - .5) * 2; roll = 1 - .14 * np.clip((x - .8) / .2, 0, 1) - .1 * np.exp(-((x - .74) / .03) ** 2); im = np.array((122, 120, 114), np.float32) * (.7 + .24 * fine + .32 * big)[..., None] * roll[None, :, None]; y = np.arange(n) % 128; im[y < 3] *= .55; return im
+save('abtr', trim())
+def rock(n=1024, seed=330, base=(104, 86, 72), hot=(126, 92, 62)):   # big soft forms, bedding that wanders, a few cracks: no grain that shouts
+    a = pn(n, 160, 1000, seed); b = pn(n, 30, 260, seed + 1, 2.2); c = pn(n, 4, 40, seed + 2); warp = pn(n, 120, 700, seed + 3); yy = np.mgrid[0:n, 0:n][0].astype(np.float32); bed = .5 + .5 * np.sin(yy / n * 2 * np.pi * 5 + 9 * warp + 3 * b); bed = bed * bed * (3 - 2 * bed)
+    h = cv2.GaussianBlur((.42 * a + .30 * b + .16 * bed + .20 * pn(n, 6, 60, seed + 4) + .07 * pn(n, 2, 12, seed + 5)).astype(np.float32), (0, 0), .7); im = np.array(base, np.float32) * (.46 + .5 * a + .3 * b + .1 * bed + .26 * c)[..., None]; m = np.clip((a - .42) * 3, 0, 1)[..., None] * .4; im = im * (1 - m) + np.array(hot, np.float32) * (.5 + .7 * b)[..., None] * m
+    crack = np.clip(1 - np.abs(warp - .5 + .1 * (b - .5)) * 110, 0, 1) * np.clip((a - .3) * 3, 0, 1); dx = np.roll(h, 2, 0) - np.roll(h, -2, 0) + .6 * (np.roll(h, 2, 1) - np.roll(h, -2, 1)); im *= np.clip(1 - dx * 9, .55, 1.4)[..., None]; return im * (1 - .65 * crack)[..., None]
+save('cvrk', rock()); save('cvdk', rock(1024, 340, (74, 68, 68), (88, 72, 62)))
+def dirt(n=512, seed=350):
+    a = pn(n, 30, 300, seed); c = pn(n, 2, 16, seed + 1); im = np.array((92, 74, 58), np.float32) * (.45 + .6 * a + .35 * c)[..., None]; r = np.random.default_rng(seed)
+    for _ in range(230):
+        x, y, q = r.integers(0, n), r.integers(0, n), int(r.integers(2, 11)); t = float(r.uniform(.7, 1.35))
+        for ox in (-n, 0, n):
+            for oy in (-n, 0, n):
+                if -14 < x + ox < n + 14 and -14 < y + oy < n + 14: cv2.ellipse(im, (int(x + ox + 1), int(y + oy + 2)), (q, max(1, int(q * .7))), 0, 0, 360, (30, 24, 20), -1, cv2.LINE_AA); cv2.ellipse(im, (int(x + ox), int(y + oy)), (q, max(1, int(q * .7))), 0, 0, 360, (112 * t, 96 * t, 80 * t), -1, cv2.LINE_AA)
+    return im * (.8 + .4 * c)[..., None]
+save('cvfl', dirt())
+def coinfloor(n=512, seed=360):
+    r = np.random.default_rng(seed); im = np.full((n, n, 3), (58, 36, 12), np.float32)
+    for k in range(1500):
+        x, y = r.integers(0, n, 2); q = int(r.integers(13, 21)); f = r.uniform(.45, 1); rot = float(r.uniform(0, 180)); t = r.uniform(.6, 1.12); col = np.array((232, 178, 70) if r.random() > .06 else (206, 212, 218), np.float32) * t
+        for ox in (-n, 0, n):
+            for oy in (-n, 0, n):
+                c = (int(x + ox), int(y + oy))
+                if not (-24 < c[0] < n + 24 and -24 < c[1] < n + 24): continue
+                ax = (q, max(3, int(q * f))); cv2.ellipse(im, (c[0] + 2, c[1] + 4), ax, rot, 0, 360, (46, 28, 10), -1, cv2.LINE_AA); cv2.ellipse(im, c, ax, rot, 0, 360, tuple(map(float, col * .72)), -1, cv2.LINE_AA); cv2.ellipse(im, c, (max(2, ax[0] - 3), max(2, ax[1] - 3)), rot, 0, 360, tuple(map(float, col)), -1, cv2.LINE_AA); cv2.ellipse(im, c, (max(1, ax[0] // 2), max(1, ax[1] // 2)), rot, 0, 360, tuple(map(float, col * .82)), 2, cv2.LINE_AA)
+    return im * (.82 + .36 * pn(n, 40, 300, seed + 1))[..., None]
+save('coin', coinfloor())
+def frostpane(n=256, seed=370):   # a window with the lake behind it: leads, and frost ferns from the corners
+    a = pn(n, 20, 200, seed); c = pn(n, 2, 24, seed + 1); im = np.array((70, 140, 176), np.float32) * (.5 + .8 * a)[..., None]; yy, xx = np.mgrid[0:n, 0:n].astype(np.float32); e = np.minimum(np.minimum(xx, n - xx), np.minimum(yy, n - yy)) / (n / 2); fr = np.clip(1.15 - 2.2 * e + 1.1 * (c - .5), 0, 1)[..., None]; im = im * (1 - .7 * fr) + np.array((166, 200, 216), np.float32) * .7 * fr
+    for k in range(-n, 2 * n, 64): cv2.line(im, (k, 0), (k + n, n), (26, 32, 38), 4, cv2.LINE_AA); cv2.line(im, (k + n, 0), (k, n), (26, 32, 38), 4, cv2.LINE_AA)
+    return im
+save('pane', frostpane())
+save('oak', planks(512, 512, 380, (92, 68, 48), 6) * (.75 + .4 * pn(512, 60, 400, 381))[..., None]); save('deep', ice(512, 97) * np.array((.42, .5, .55), np.float32))
+def beamwood(n=512, seed=390):   # one squared timber: the grain runs along it, with checks and a few pegs
+    a = pn(n, 3, 26, seed, 9.0); b = pn(n, 20, 160, seed + 1, 4.0); im = np.array((88, 64, 44), np.float32) * (.46 + .62 * a + .4 * b)[..., None]; r = np.random.default_rng(seed)
+    for _ in range(9):
+        x, y, l = int(r.integers(0, n)), int(r.integers(20, n - 20)), int(r.integers(60, 200)); pts = np.array([(x + k * l // 5, y + int(r.integers(-2, 3))) for k in range(6)], np.int32)
+        for o in (-n, 0): cv2.polylines(im, [pts + (o, 0)], False, (24, 17, 12), 2, cv2.LINE_AA)
+    e = np.minimum(np.arange(n), n - 1 - np.arange(n)); return im * (.55 + .45 * np.clip(e / 26, 0, 1))[:, None, None]
+save('beam', beamwood())
+def slab(n=512, seed=400):   # a grave slab: a sunk border, a lantern on a staff
+    fine = pn(n, 3, 30, seed); big = pn(n, 40, 260, seed + 1); im = np.array((118, 118, 116), np.float32) * (.66 + .24 * fine + .36 * big)[..., None]; e = np.minimum(np.minimum(*np.mgrid[0:n, 0:n]), np.minimum(*(n - 1 - np.mgrid[0:n, 0:n]))); im[(e > 34) & (e < 42)] *= .55; im[(e >= 42) & (e < 46)] *= 1.25; im *= (.6 + .4 * np.clip(e / 12, 0, 1))[..., None]; return im
+save('slab', slab())
+def niches(seed=410):   # the walls of the crypt: shelves cut in the rock, and who lies on them
+    w, h = 512, 512; r = np.random.default_rng(seed); im = np.array((74, 68, 68), np.float32) * (.5 + .5 * pn(512, 20, 200, seed) + .3 * pn(512, 3, 24, seed + 1))[..., None]; im = im.astype(np.float32)
+    for k in range(3):
+        y0, y1 = 28 + 162 * k, 28 + 162 * k + 122; cv2.rectangle(im, (22, y0 - 6), (490, y1 + 8), (104, 98, 94), -1); g = np.linspace(.35, 1, y1 - y0)[:, None, None]; im[y0:y1, 30:482] = np.array((30, 26, 27), np.float32) * g
+        bone = lambda v: (178 * v, 164 * v, 134 * v); base = y1 - 8; cv2.ellipse(im, (256, base + 2), (214, 12), 0, 180, 360, (52, 44, 40), -1, cv2.LINE_AA)
+        if k == 1: # wrapped
+            cv2.ellipse(im, (270, base - 18), (190, 26), 0, 0, 360, (112, 102, 88), -1, cv2.LINE_AA); [cv2.line(im, (100 + 34 * q, base - 40), (92 + 34 * q, base + 4), (76, 68, 58), 3, cv2.LINE_AA) for q in range(1, 11)]; cv2.ellipse(im, (76, base - 20), (28, 25), 0, 0, 360, (124, 114, 98), -1, cv2.LINE_AA)
+        else:
+            f = 1 if k == 0 else -1; X = lambda x: 256 + f * (x - 256)
+            for q in range(8): cv2.ellipse(im, (int(X(150 + 15 * q)), base - 12), (5, 22 - abs(q - 3) * 2), 0, 0, 360, bone(.72), 3, cv2.LINE_AA)
+            cv2.line(im, (int(X(120)), base - 18), (int(X(300)), base - 12), bone(.8), 6, cv2.LINE_AA); cv2.ellipse(im, (int(X(306)), base - 14), (20, 14), 0, 0, 360, bone(.75), -1, cv2.LINE_AA)
+            for d in (0, 13): cv2.line(im, (int(X(318)), base - 16 + d), (int(X(390)), base - 22 + d), bone(.85), 7, cv2.LINE_AA); cv2.line(im, (int(X(390)), base - 22 + d), (int(X(452)), base - 6 + d // 2), bone(.75), 6, cv2.LINE_AA)
+            cx = int(X(84)); cv2.ellipse(im, (cx, base - 24), (29, 25), 0, 0, 360, bone(1), -1, cv2.LINE_AA); cv2.ellipse(im, (cx, base - 4), (17, 11), 0, 0, 360, bone(.9), -1, cv2.LINE_AA); [cv2.ellipse(im, (cx + q, base - 22), (7, 8), 0, 0, 360, (22, 18, 18), -1, cv2.LINE_AA) for q in (-11, 11)]; cv2.ellipse(im, (cx, base - 9), (3, 5), 0, 0, 360, (30, 24, 22), -1, cv2.LINE_AA); [cv2.line(im, (cx - 10 + 5 * q, base - 1), (cx - 10 + 5 * q, base + 5), (48, 40, 36), 1) for q in range(5)]
+    return im * (.8 + .35 * pn(512, 4, 60, seed + 3))[..., None]
+save('loft', niches())
+def tapestry(seed=420):   # three hundred and twelve brothers going home in the snow, and the one who followed them
+    w, h = 1024, 512; r = np.random.default_rng(seed); im = np.zeros((h, w, 3), np.float32); im[:] = (26, 38, 66); im[330:] = (150, 156, 158); pts = np.array([(x, 330 + 16 * math.sin(x / 130) + 7 * math.sin(x / 41)) for x in range(0, w + 16, 16)] + [(w, h), (0, h)], np.int32); cv2.fillPoly(im, [pts], (158, 162, 160), cv2.LINE_AA)
+    for _ in range(150): cv2.circle(im, (int(r.integers(0, w)), int(r.integers(40, 470))), int(r.integers(2, 4)), (186, 192, 194), -1, cv2.LINE_AA)
+    cv2.fillPoly(im, [np.array(((820, 352), (820, 176), (872, 104), (924, 176), (924, 352)), np.int32)], (92, 78, 74), cv2.LINE_AA); cv2.fillPoly(im, [np.array(((850, 352), (850, 280), (872, 250), (894, 280), (894, 352)), np.int32)], (214, 158, 70), cv2.LINE_AA); cv2.circle(im, (872, 196), 15, (196, 150, 76), -1, cv2.LINE_AA)
+    for k in range(9):
+        x = 760 - 72 * k; y = 372 + 10 * math.sin(k * 1.7); s = 1 - .02 * k; c = ((104, 38, 36), (70, 56, 44), (52, 70, 58))[k % 3]
+        cv2.fillPoly(im, [np.array(((x - 24 * s, y), (x - 13 * s, y - 66 * s), (x + 2, y - 92 * s), (x + 14 * s, y - 68 * s), (x + 23 * s, y)), np.int32)], c, cv2.LINE_AA); cv2.ellipse(im, (int(x + 5), int(y - 70 * s)), (7, 10), 0, 0, 360, (30, 24, 24), -1, cv2.LINE_AA); cv2.line(im, (int(x + 14), int(y - 44)), (int(x + 31), int(y - 50)), (60, 44, 30), 3, cv2.LINE_AA)
+        if k % 2 == 0: cv2.circle(im, (int(x + 32), int(y - 40)), 15, (120, 98, 70), -1, cv2.LINE_AA); cv2.circle(im, (int(x + 32), int(y - 40)), 8, (240, 196, 104), -1, cv2.LINE_AA)
+    x, y = 86, 392; cv2.ellipse(im, (x, y - 22), (22, 11), 0, 0, 360, (58, 48, 42), -1, cv2.LINE_AA); cv2.circle(im, (x + 25, y - 34), 9, (58, 48, 42), -1, cv2.LINE_AA); [cv2.line(im, (x + q, y - 16), (x + q + 2, y), (58, 48, 42), 4, cv2.LINE_AA) for q in (-16, -8, 10, 17)]; cv2.line(im, (x - 20, y - 26), (x - 34, y - 42), (58, 48, 42), 4, cv2.LINE_AA)   # 313
+    for m, c in ((0, (112, 34, 34)), (14, (176, 134, 62)), (20, (112, 34, 34))): cv2.rectangle(im, (m, m), (w - 1 - m, h - 1 - m), c, 14 if m == 0 else 5 if m == 14 else 16)
+    for x in range(34, w - 20, 38): [cv2.circle(im, (x, yy_), 5, (176, 134, 62), -1, cv2.LINE_AA) for yy_ in (27, h - 28)]
+    q = np.sin(np.arange(h) * 1.5)[:, None] * .06 + np.sin(np.arange(w) * 1.5)[None] * .06; fold = .9 + .1 * np.sin(np.arange(w) / w * 2 * np.pi * 7)[None]; a = pn(1024, 30, 300, seed + 1)[:h]; return im * (fold * (1 + q) * (.55 + .5 * a))[..., None]
+save('tap', tapestry())

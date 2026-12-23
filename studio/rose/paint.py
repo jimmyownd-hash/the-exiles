@@ -1,0 +1,8 @@
+white = np.zeros((S, S), np.float32)
+for (cx, cy), a, b, h in land.POOLS: q_ = np.hypot((land.xx - cx) / (a + 2.2), (land.yy - cy) / (b + 2.2)); white = np.maximum(white, 1 - ss(.80, 1.12, up(q_, cv2.INTER_LINEAR) + .10 * f + .12 * n(3, 6)))
+white = np.maximum(white, .9 * (1 - ss(1.4, 2.6, up(land.seg(land.curve([(52.4, 32.2), (54.6, 32.4), (58, 30.6), (62, 32.6), (66.6, 32)], 4))[0], cv2.INTER_LINEAR) + .6 * f)))
+floor_ = ss(.0, .42, n(7, 21) + .4 * f); wood = disc(30.5, 88.5, 8.4, 3)
+W = {'moss': np.ones((S, S), np.float32), 'autumn': np.clip(.25 + .75 * floor_, 0, 1) * (1 - .8 * wood), 'soil': np.clip(np.maximum.reduce([tr * .9, verge * .7, wood * .55, ss(.45, .7, n(4, 44) + .3 * f) * .6]), 0, 1), 'white': white, 'shore': ss(-10, 26, 46 - shore + 30 * f + 26 * n(7, 31)) * (1 - white), 'road': road * .92}
+LAYERS = [L('moss', 'grass_meadow', (.52, .66, .44), 380, ns=1.0, cav=.3, mt=(.9, 1.0, .85), cl=(.74, .70, .70), meadow=1.0), L('autumn', 'grass_patchy', (.86, .40, .24), 480, ns=1.0, cav=.35, mb=.24, mt=(1.15, .82, .8), cl=(.74, .68, .68)), L('soil', 'soil', (.74, .56, .46), 520, ns=1.3, cav=.5, cl=(.74, .68, .68)),
+          L('white', 'ground_crust', (1.8, 1.74, 1.62), 700, ns=1.3, cav=.4, mb=.08, cl=(1.5, 1.6, 1.75)), L('shore', 'sand_flat', (.92, .84, .74), 560, ns=1.0, cav=.3), dict(L('road', 'road_pebbles', (.84, .70, .62), 520, hc=.6, ns=1.6, cav=.8), fringe=.5), L('cliff', 'rock_cliff', (.74, .68, .68), 900, hc=.5, ns=1.6, cav=.6, mb=.2)]
+SLOPE = (.42, .74); SHORE = 'shore'; MAPC = [(92, 112, 62), (164, 76, 46), (112, 86, 66), (232, 226, 214), (196, 180, 150), (150, 122, 100)]; CLIFFC = (120, 104, 100)

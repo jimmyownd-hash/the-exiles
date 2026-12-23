@@ -1,0 +1,30 @@
+{
+  "asset_helper_sha256": "e389cdf1a28f6df02011b5971425e4c8e6964b32b109b65fc9ffb8d0fc0e3262",
+  "backend": "5.3.1",
+  "decoration_helper_sha256": "f88e1a6bbacfd2c46dd538555d2adb398c2ce589d9ea5fb72a6ce2a3584ae0a1",
+  "geometry_helper_sha256": "ad6d96bcb290762a5a57b52f62f7b0fbab466e51cf32bad2c327db1a8f1aca81",
+  "producer_sha256": "6d6867a9f561f7b249c4330fb6e5e14926c88414fde5637da439bc72fe08cedb",
+  "profile": {
+    "azimuth": 315,
+    "building_page_size": 1024,
+    "decoration_shadows": true,
+    "elevation": 45,
+    "map": "rosewood.odm",
+    "preview_position": [
+      0,
+      16000,
+      3400
+    ],
+    "preview_target": [
+      0,
+      19000,
+      3000
+    ],
+    "samples": 64,
+    "sky_energy": 0.35,
+    "sun_energy": 2.6,
+    "terrain_size": 1024,
+    "units_per_texel": 32,
+    "world": "mm6"
+  }
+}

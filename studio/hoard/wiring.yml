@@ -1,0 +1,20 @@
+format: 0
+variables: []
+events:
+- {id: 'evt:exit', preset: exit, source: 'exit:out', title: Out on the ledge}
+- {id: 'evt:sign', preset: text, source: 'deco:sign', title: A board on a stake, text: 'PAY DAY: last of the month. Leave gold HERE. Do not go in. If you go in: boots OFF. If you hear breathing, that is
+    good. If you do not hear breathing, that is bad.', window: true}
+- id: evt:bootpile
+  preset: script
+  source: deco:bootpile
+  title: Boots
+  effects:
+  - {lua: if hoard_boots then hoard_boots() end}
+- id: evt:contract
+  preset: script
+  source: plat:stand
+  title: A sheet of paper under a gold cup
+  effects:
+  - {lua: if hoard_paper then hoard_paper() end}
+- {id: 'evt:chest_nest', preset: chest, source: 'chest:nest', title: Chest}
+- {id: 'evt:chest_hoard', preset: chest, source: 'chest:hoard', title: Chest}

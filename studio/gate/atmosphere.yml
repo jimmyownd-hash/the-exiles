@@ -1,0 +1,11 @@
+format: 0
+sky_theme: misty
+sky: 6sky10
+fog: {weak_distance: 11000, strong_distance: 38000}
+notes: "The same yellow sun as Pillar Pass; the marsh breathes a low mist."
+flags: {always_foggy: true}
+mist:
+  volumes:
+    - {position: [5900, 2050, 280], radius: [1700, 3600, 170], color_rgb: [176, 190, 186], visibility: 1500, max_opacity: 0.4, noise: 0.6}
+    - {position: [-1000, -5900, 280], radius: [3000, 1700, 170], color_rgb: [176, 190, 186], visibility: 1500, max_opacity: 0.4, noise: 0.6}
+    - {position: [-2050, 9700, 280], radius: [3300, 1500, 170], color_rgb: [176, 190, 186], visibility: 1500, max_opacity: 0.4, noise: 0.6}

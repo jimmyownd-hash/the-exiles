@@ -1,0 +1,33 @@
+format: 0
+id: whitereach
+name: The White Reach
+world: mm6
+kind: outdoor
+profile: odm
+new: true
+units: {plan_grid: 512}
+extent: {terrain_cells: 128}
+map_stats:
+  id: 9690
+  reference: oute3.odm
+  continent: 3
+  encounter_chance: 10
+  treasure_level: 6
+  trap_dice: 2
+  refill_days: 168
+  music: 37
+  slots:
+  - monster: Dire Wolf
+    tier: 1
+    per_marker: [2, 3]
+    weight: 40
+  - monster: Ghost
+    tier: 1
+    per_marker: [2, 3]
+    weight: 30
+  - monster: Stone Gargoyle
+    tier: 1
+    per_marker: [2, 3]
+    weight: 30
+notes: 'Lord Alamar''s country: a dark warm valley, a crack of blue ice up through the wall of the high land, and on top a great bowl of snow round a frozen
+  lake. The tip of a drowned bell tower sticks out of the ice; the black tower looks down on it.'

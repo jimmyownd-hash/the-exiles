@@ -73,7 +73,7 @@ dump('tables/quests.yml', _q)
 _bm = yaml.safe_load(open(M + 'tables/bolster_maps.yml', encoding='utf-8')); next(r for r in _bm if r['number'] == 9682)['custom_sky'] = '6sky01'   # a clear blue sky
 dump('tables/bolster_maps.yml', _bm)
 _m = open(M + 'mod.yml', encoding='utf-8').read()
-_rep('version: "0.9.0"', 'version: "0.9.2"'); _rep('  decorations: {begin: 5101, end: 5160}\n', '  decorations: {begin: 5101, end: 5199}\n'); _rep('  sprites: {begin: 31001, end: 31060}\n', '  sprites: {begin: 31001, end: 31199}\n')
+_rep('version: "0.9.0"', 'version: "0.9.1"'); _rep('  decorations: {begin: 5101, end: 5160}\n', '  decorations: {begin: 5101, end: 5199}\n'); _rep('  sprites: {begin: 31001, end: 31060}\n', '  sprites: {begin: 31001, end: 31199}\n')
 _rep('  items: {begin: 14101, end: 14139}\n', '  items: {begin: 14101, end: 14159}\n')
 for _x in ('pillarpass.odm', 'unsworn_hideout.blv', 'dragoon_stable.blv', 'shepherds_fold.blv'): _rep('  %s: 2\n' % _x, '  %s: 3\n' % _x)
 open(M + 'mod.yml', 'w', encoding='utf-8').write(_m)
@@ -96,3 +96,4 @@ for _k, (_n, _hint, _mod, _h, _rad) in enumerate((('sack', ('Sack', '粮袋'), '
     _db['decorations'].append({'name': 'the_exiles_' + _n, 'model': 'engine/models/mm6_deco_%s.glb' % _mod, 'height': _h})
 dump('tables/decorations.yml', _dr); dump('models/decorations.yml', _db)
 json.dump(ZH, open('/tmp/exiles_zh.json', 'w', encoding='utf-8'), ensure_ascii=False)
+exec(open('port400.py', encoding='utf-8').read())   # 1.0.0, chapter 2

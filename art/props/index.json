@@ -398,5 +398,225 @@ false
 15.4,
 -6.0,
 false
+],
+"snowpine": [
+679.8,
+-40.0,
+false
+],
+"snowfir": [
+927.5,
+-40.0,
+false
+],
+"snowsap": [
+349.6,
+-40.0,
+false
+],
+"greattree": [
+2642.7,
+-72.2,
+false
+],
+"mushhouse": [
+472.0,
+-30.0,
+false
+],
+"giantcap": [
+637.8,
+-30.0,
+false
+],
+"palecap": [
+455.2,
+-30.0,
+false
+],
+"stump": [
+210.4,
+-40.0,
+false
+],
+"sawmill": [
+405.8,
+-40.0,
+false
+],
+"whitetower": [
+1768.0,
+-60.0,
+false
+],
+"spire": [
+1250.5,
+-120.0,
+false
+],
+"blacktower": [
+2093.2,
+-80.0,
+false
+],
+"iceknight": [
+315.8,
+-21.4,
+false
+],
+"icefangs": [
+359.8,
+-45.2,
+false
+],
+"snowman": [
+170.0,
+-8.0,
+false
+],
+"icehulk": [
+682.1,
+-60.0,
+false
+],
+"skyglass": [
+304.7,
+-20.0,
+false
+],
+"rockarch": [
+914.1,
+-156.4,
+false
+],
+"hoodoo": [
+742.2,
+-94.1,
+false
+],
+"hoodoo2": [
+523.8,
+-90.3,
+false
+],
+"beastskull": [
+959.5,
+-86.8,
+false
+],
+"ribcage": [
+318.0,
+-32.1,
+false
+],
+"ogrehall": [
+762.0,
+-60.8,
+false
+],
+"fumarole": [
+84.0,
+-20.0,
+false
+],
+"darkpine": [
+845.0,
+-40.0,
+false
+],
+"windmill": [
+847.1,
+-60.0,
+false
+],
+"wheatbed": [
+105.9,
+-30.0,
+false
+],
+"cabbagebed": [
+58.0,
+-30.0,
+false
+],
+"scarecrow": [
+230.0,
+-20.0,
+false
+],
+"lavapool": [
+136.2,
+-30.0,
+false
+],
+"dragonmouth": [
+590.0,
+-150.0,
+false
+],
+"goldmound": [
+112.0,
+-14.0,
+false
+],
+"bootheap": [
+42.2,
+-4.7,
+false
+],
+"longtable": [
+91.0,
+0.0,
+false
+],
+"abbotchair": [
+158.0,
+0.0,
+false
+],
+"bookcase": [
+187.0,
+0.0,
+false
+],
+"hangrock": [
+293.0,
+-0.2,
+false
+],
+"hangrock2": [
+490.3,
+-0.0,
+false
+],
+"icicles": [
+115.7,
+8.3,
+false
+],
+"icefount": [
+286.0,
+-24.0,
+false
+],
+"goldchest": [
+86.0,
+-4.0,
+false
+],
+"goldarms": [
+105.1,
+-8.1,
+false
+],
+"goldcups": [
+52.4,
+-5.0,
+false
+],
+"oldribs": [
+159.0,
+-16.0,
+false
 ]
 }
