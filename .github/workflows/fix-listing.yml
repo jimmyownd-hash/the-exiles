@@ -1,0 +1,25 @@
+name: fix listing
+on:
+  push:
+    paths: [.github/workflows/fix-listing.yml]
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      R: ${{ github.repository }}
+    steps:
+      - run: |
+          set -e
+          Z=the_exiles-1.2.0.zip; L=the_exiles/listing.yml
+          gh release download v1.2.0 -R $R -p $Z
+          unzip -q $Z $L
+          sed -i "s/^summary: .*/summary: \"Go back to Lord Ironfist's first years in Enroth, settle the exiles and sail for the islands.\"/" $L
+          sed -i 's/^  - "Chapter two: .*/  - "Chapter two: a town and three lands around it, two dungeons, an ending"/' $L
+          sed -i 's/^  - "Chapter three: .*/  - "Chapter three: a harbour, two islands and a bay without a sea"/' $L
+          sed -i 's/^  - "Four large dungeons: .*/  - "Four large dungeons, among them a castle kept by a dragon"/' $L
+          zip -q $Z $L
+          unzip -tq $Z
+          gh release upload v1.2.0 $Z -R $R --clobber
